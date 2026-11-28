@@ -46,4 +46,4 @@ node scripts/build.mjs
 node scripts/build.mjs --check
 ```
 
-The homepage and previews show [Afghans waiting at Iran’s Dogharoun border crossing in July 2025](https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%88%D8%AC_%D8%A7%D8%AA%D8%A8%D8%A7%D8%B9_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2_-_%D9%85%D8%B1%D8%B2_%D8%AF%D9%88%D8%BA%D8%A7%D8%B1%D9%88%D9%86_29.jpg). Photo by Mohammad Berno / Avash Media, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The photo is resized and cropped for display.
+The homepage and previews show [an Afghan woman looking out of a bus at Iran’s Dogharoun border crossing in July 2025](https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%88%D8%AC_%D8%A7%D8%AA%D8%A8%D8%A7%D8%B9_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2_-_%D9%85%D8%B1%D8%B2_%D8%AF%D9%88%D8%BA%D8%A7%D8%B1%D9%88%D9%86_15.jpg). Photo by Mohammad Berno / Avash Media, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The photo is resized and cropped for display.

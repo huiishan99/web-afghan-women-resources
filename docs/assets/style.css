@@ -124,7 +124,7 @@ button { cursor: pointer; }
   height: auto;
   aspect-ratio: 1.85;
   object-fit: cover;
-  object-position: center bottom;
+  object-position: center 82%;
   border-radius: .78rem;
   border-end-start-radius: 1.7rem;
   background: #55545a;

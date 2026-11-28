@@ -12,27 +12,30 @@ const locales = {
 }
 const localeIds = Object.keys(locales)
 const heroPhoto = {
-  source: 'https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%88%D8%AC_%D8%A7%D8%AA%D8%A8%D8%A7%D8%B9_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2_-_%D9%85%D8%B1%D8%B2_%D8%AF%D9%88%D8%BA%D8%A7%D8%B1%D9%88%D9%86_29.jpg',
+  file: 'dogharoun-bus-window-2025.jpg',
+  width: 1200,
+  height: 857,
+  source: 'https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%88%D8%AC_%D8%A7%D8%AA%D8%A8%D8%A7%D8%B9_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2_-_%D9%85%D8%B1%D8%B2_%D8%AF%D9%88%D8%BA%D8%A7%D8%B1%D9%88%D9%86_15.jpg',
   license: 'https://creativecommons.org/licenses/by/4.0/',
   credit: 'Mohammad Berno / Avash Media',
   en: {
-    alt: 'Women seen from behind stand beside bags and a van at dusk.',
-    caption: 'Afghans wait to return home at Iran’s Dogharoun border crossing, July 2025.',
+    alt: 'A woman looks out of a bus window from behind a blue curtain.',
+    caption: 'An Afghan woman at Iran’s Dogharoun border crossing, July 2025.',
     framing: 'Cropped for display',
   },
   zh: {
-    alt: '暮色中，几名女性背对镜头，站在行李和车辆旁。',
-    caption: '2025 年 7 月，阿富汗返乡人员带着行李，在伊朗多加伦口岸等候。',
+    alt: '一名女性从蓝色窗帘后望向客车窗外。',
+    caption: '2025 年 7 月，伊朗多加伦边境口岸的一名阿富汗女性。',
     framing: '展示时裁切',
   },
   prs: {
-    alt: 'هنگام غروب، چند زن از پشت دیده می‌شوند که کنار بکس‌ها و یک موتر ایستاده‌اند.',
-    caption: 'افغان‌ها در گذرگاه دوغارون ایران منتظر بازگشت به کشورشان اند، جولای ۲۰۲۵.',
+    alt: 'زنی از پشت پردۀ آبی، از پنجرۀ بس به بیرون نگاه می‌کند.',
+    caption: 'یک زن افغان در گذرگاه مرزی دوغارون ایران، جولای ۲۰۲۵.',
     framing: 'برای نمایش برش داده شده',
   },
   ps: {
-    alt: 'د ماښام پر مهال څو ښځې له شا ښکاري چې د بکسونو او یوه موټر تر څنګ ولاړې دي.',
-    caption: 'د ۲۰۲۵ کال په جولای کې افغانان د ایران په دوغارون سرحدي تمځای کې خپل هېواد ته د ستنېدو په تمه دي.',
+    alt: 'یوه ښځه له آبي پردې شاته د بس له کړکۍ بهر ګوري.',
+    caption: 'د ۲۰۲۵ کال په جولای کې د ایران د دوغارون په سرحدي تمځای کې یوه افغانه ښځه.',
     framing: 'د ښودلو لپاره پرې شوی انځور',
   },
 }
@@ -317,7 +320,7 @@ function renderPage(locale) {
   <meta property="og:title" content="${html(text.title)}">
   <meta property="og:description" content="${html(text.description)}">
   <meta property="og:url" content="${baseUrl}${path}">
-  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=dogharoun-2025">
+  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=${heroPhoto.file}">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="Afghan Women Resource Guide homepage with six resource categories">
@@ -359,7 +362,7 @@ function renderPage(locale) {
         </nav>
       </div>
       <figure class="hero-figure">
-        <img class="hero-photo" src="${assets}dogharoun-2025.jpg" width="1200" height="857" alt="${html(photo.alt)}" decoding="async">
+        <img class="hero-photo" src="${assets}${heroPhoto.file}" width="${heroPhoto.width}" height="${heroPhoto.height}" alt="${html(photo.alt)}" decoding="async">
         <figcaption>
           <span>${html(photo.caption)}</span>
           <span><bdi><a href="${heroPhoto.source}" rel="noreferrer">${html(heroPhoto.credit)}</a> · <a href="${heroPhoto.license}" rel="noreferrer">CC BY 4.0</a></bdi> · ${html(photo.framing)}</span>
