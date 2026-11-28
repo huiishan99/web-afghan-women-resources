@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
-import { loadGuides, renderGuideNav, renderGuides } from './guides.mjs'
+import { loadGuides, renderGuides } from './guides.mjs'
 
 const root = new URL('../', import.meta.url)
 const baseUrl = 'https://huiishan99.github.io/web-afghan-women-resources/'
@@ -12,6 +12,7 @@ const locales = {
   ps: { path: 'pashto/', language: 'ps', label: 'پښتو', direction: 'rtl', separator: '، ' },
 }
 const localeIds = Object.keys(locales)
+const routes = { home: '', resources: 'resources/', safety: 'safety/', rights: 'rights/', situation: 'situation/', support: 'support/', books: 'books/' }
 const heroPhoto = {
   file: 'dogharoun-bus-window-2025.jpg',
   width: 1200,
@@ -152,39 +153,65 @@ const copy = {
 }
 
 const catalog = await loadCatalog()
+const siteCopy = JSON.parse(await readFile(new URL('data/guides/site.json', root), 'utf8'))
+for (const locale of localeIds) {
+  for (const field of [...Object.keys(routes), 'navigation', 'headline', 'lead', 'actions', 'actionLead', 'browse', 'booksLead', 'sourceImage', 'openImage', 'openCover', 'independent', 'skip']) {
+    if (!hasText(siteCopy[locale]?.[field])) throw new Error(`Missing ${locale} site copy for ${field}`)
+  }
+}
 const guides = await loadGuides(locales, [
   'directory', ...Object.keys(categories), ...catalog.map(entry => `resource-${entry.id}`),
 ])
 for (const locale of ['prs', 'ps']) {
   copy[locale] = await loadTranslation(locale)
 }
-const assetVersions = Object.fromEntries(await Promise.all(['style.css', 'directory.js'].map(async file => {
+const assetVersions = Object.fromEntries(await Promise.all(['style.css', 'directory.js', 'legacy.js'].map(async file => {
   const content = await readFile(new URL(`docs/assets/${file}`, root))
   return [file, createHash('sha256').update(content).digest('hex').slice(0, 12)]
 })))
-const previewVersions = Object.fromEntries(await Promise.all(catalog.map(async ({ id }) => {
-  const content = await readFile(new URL(`docs/assets/previews/${id}.webp`, root))
-  if (content.toString('ascii', 8, 12) !== 'WEBP' || content.length > 32_000) {
-    throw new Error(`Invalid or oversized preview for ${id}`)
-  }
-  return [id, createHash('sha256').update(content).digest('hex').slice(0, 12)]
-})))
+const media = await loadMedia()
 const check = process.argv.includes('--check')
 for (const locale of localeIds) {
-  const folder = new URL(`docs/${locales[locale].path}`, root)
-  const target = new URL('index.html', folder)
-  const page = renderPage(locale)
-  if (check) {
-    const current = await readFile(target, 'utf8')
-    if (current.replaceAll('\r\n', '\n') !== page) {
-      throw new Error(`Generated page is stale: ${locale}`)
+  for (const [route, routePath] of Object.entries(routes)) {
+    const folder = new URL(`docs/${locales[locale].path}${routePath}`, root)
+    const target = new URL('index.html', folder)
+    const page = renderPage(locale, route)
+    if (check) {
+      const current = await readFile(target, 'utf8')
+      if (current.replaceAll('\r\n', '\n') !== page) {
+        throw new Error(`Generated page is stale: ${locale}/${route}`)
+      }
+    } else {
+      await mkdir(folder, { recursive: true })
+      await writeFile(target, page)
     }
-  } else {
-    await mkdir(folder, { recursive: true })
-    await writeFile(target, page)
   }
 }
-console.log(`${check ? 'Checked' : 'Built'} ${localeIds.length} languages with ${catalog.length} resources each.`)
+console.log(`${check ? 'Checked' : 'Built'} ${localeIds.length * Object.keys(routes).length} pages across ${localeIds.length} languages with ${catalog.length} resources each.`)
+
+async function loadMedia() {
+  const entries = JSON.parse(await readFile(new URL('data/guides/resource-media.json', root), 'utf8'))
+  const approved = new Set(['logo', 'cover', 'photo', 'screen'])
+  const https = value => {
+    const url = new URL(value)
+    return url.protocol === 'https:' && !url.username && !url.password
+  }
+  const expected = new Set(catalog.map(({ id }) => id))
+  for (const id of Object.keys(entries)) if (!expected.has(id)) throw new Error(`Unknown media resource: ${id}`)
+  for (const id of expected) {
+    const entry = entries[id]
+    if (!entry || !approved.has(entry.kind) || !https(entry.source) || !https(entry.original)) throw new Error(`Missing or invalid preview source for ${id}`)
+    if (!entry.file) continue
+    if (!/^[a-z0-9][a-z0-9-]*\.webp$/.test(entry.file) || !https(entry.rights) || (entry.license && !https(entry.license)) || !hasText(entry.credit) || !hasText(entry.note) ||
+      !Number.isInteger(entry.width) || entry.width < 1 || !Number.isInteger(entry.height) || entry.height < 1) {
+      throw new Error(`Invalid local preview for ${id}`)
+    }
+    const content = await readFile(new URL(`docs/assets/previews/${entry.file}`, root))
+    if (content.length > 90_000 || content.toString('ascii', 8, 12) !== 'WEBP') throw new Error(`Oversized or invalid media file for ${id}`)
+    entry.version = createHash('sha256').update(content).digest('hex').slice(0, 12)
+  }
+  return entries
+}
 
 async function loadCatalog() {
   const dataFolder = new URL('data/', root)
@@ -279,44 +306,39 @@ function languageLabel(locale, language) {
   return copy[locale].languages?.[language] ?? languages[language][locale === 'zh' ? 1 : 0]
 }
 
-function renderPage(locale) {
+function renderPage(locale, route) {
   const text = copy[locale]
-  const photo = heroPhoto[locale]
+  const site = siteCopy[locale]
+  const routePath = routes[route]
   const { path, language, direction } = locales[locale]
-  const parent = path ? '../' : './'
+  const parent = '../'.repeat(Number(Boolean(path)) + Number(Boolean(routePath))) || './'
+  const local = routePath ? '../' : './'
   const assets = `${parent}assets/`
   const alternates = localeIds.map(code =>
-    `<link rel="alternate" hreflang="${locales[code].language}" href="${baseUrl}${locales[code].path}">`).join('\n  ')
+    `<link rel="alternate" hreflang="${locales[code].language}" href="${baseUrl}${locales[code].path}${routePath}">`).join('\n  ')
   const languageLinks = localeIds.map(code => {
     const option = locales[code]
     const current = code === locale ? ' aria-current="page"' : ''
-    return `<a href="${parent}${option.path}" lang="${option.language}" hreflang="${option.language}"${current}>${option.label}</a>`
+    return `<a href="${parent}${option.path}${routePath}" lang="${option.language}" hreflang="${option.language}"${current}>${option.label}</a>`
   }).join('\n        ')
-  const quickLinks = Object.keys(categories).map(id => {
-    const [name, , caption] = categoryCopy(locale, id)
-    return `<a class="quick-link tone-${id}" href="#${id}" data-category-jump>
-          <span class="category-mark" aria-hidden="true">${categories[id].symbol}</span>
-          <span class="quick-link-text"><strong>${html(name)}</strong><small>${html(caption)}</small></span>
-        </a>`
-  }).join('\n        ')
-  const sections = Object.keys(categories).map(id => {
-    const [name, description] = categoryCopy(locale, id)
-    return `
-        <section class="category tone-${id}" id="${id}" data-category="${id}" aria-labelledby="${id}-heading" tabindex="-1">
-          <div class="category-heading">
-            <div class="category-mark" aria-hidden="true">${categories[id].symbol}</div>
-            <div>
-              <h3 id="${id}-heading">${html(name)}</h3>
-              <p>${html(description)}</p>
-            </div>
-          </div>
-          <div class="card-grid">
-            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale, assets)).join('\n            ')}
-          </div>
-        </section>`
-  }).join('\n')
-  const options = Object.keys(categories).map(id =>
-    `<option value="${id}">${html(categoryCopy(locale, id)[0])}</option>`).join('\n              ')
+  const linkTo = id => {
+    const item = catalog.find(entry => `resource-${entry.id}` === id)
+    const target = item ? (item.category === 'books' ? 'books' : 'resources')
+      : ({ asylum: 'safety', timeline: 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
+    return `${target === route ? '' : `${local}${routes[target]}`}#${id}`
+  }
+  const nav = Object.entries(routes).map(([name, destination]) =>
+    `<a href="${local}${destination}"${name === route ? ' aria-current="page"' : ''}>${html(site[name])}</a>`).join('\n        ')
+  const title = route === 'home' ? text.title : `${site[route]} · ${text.title}`
+  const isCatalog = route === 'resources' || route === 'books'
+  const script = isCatalog ? 'directory.js' : route === 'home' ? 'legacy.js' : ''
+  const scriptTag = script ? `\n  <script src="${assets}${script}?v=${assetVersions[script]}" defer></script>` : ''
+  const guide = renderGuides(guides, locale, language, route, linkTo, html)
+  const content = route === 'home' ? renderHome(locale, assets, linkTo, guide)
+    : isCatalog ? renderDirectory(locale, route, assets) : `<header class="shell page-intro">
+      <h1>${html(site[route])}</h1>
+    </header>
+    ${guide}`
   const translationNote = text.translationNote ? `\n        <p>${html(text.translationNote)}</p>` : ''
   return `<!doctype html>
 <html lang="${language}" dir="${direction}">
@@ -326,98 +348,49 @@ function renderPage(locale) {
   <meta name="description" content="${html(text.description)}">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
-  <meta name="theme-color" content="#fbf8f3">
-  <title>${html(text.title)}</title>
+  <meta name="theme-color" content="#f7f6f2">
+  <title>${html(title)}</title>
   <meta property="og:type" content="website">
-  <meta property="og:title" content="${html(text.title)}">
+  <meta property="og:title" content="${html(title)}">
   <meta property="og:description" content="${html(text.description)}">
-  <meta property="og:url" content="${baseUrl}${path}">
+  <meta property="og:url" content="${baseUrl}${path}${routePath}">
   <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=${assetVersions['style.css']}">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-  <meta property="og:image:alt" content="Afghan Women Resource Guide with help, support and rights resources">
+  <meta property="og:image:alt" content="Afghan Women Resource Guide with sourced data on rights violations">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="${baseUrl}${path}">
+  <link rel="canonical" href="${baseUrl}${path}${routePath}">
   ${alternates}
-  <link rel="alternate" hreflang="x-default" href="${baseUrl}">
+  <link rel="alternate" hreflang="x-default" href="${baseUrl}${routePath}">
   <link rel="icon" type="image/png" href="${assets}icon.png">
-  <link rel="stylesheet" href="${assets}style.css?v=${assetVersions['style.css']}">
-  <script src="${assets}directory.js?v=${assetVersions['directory.js']}" defer></script>
+  <link rel="stylesheet" href="${assets}style.css?v=${assetVersions['style.css']}">${scriptTag}
 </head>
 <body>
-  <a class="skip-link" href="#directory">${html(text.skip)}</a>
+  <a class="skip-link" href="#main-content">${html(site.skip)}</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <a class="brand" href="${local}">
         <span class="brand-text"><strong>${html(text.brand)}</strong><small>${html(text.brandSubtitle)}</small></span>
       </a>
       <nav class="language-switch" aria-label="${html(text.languageSelection)}">
         ${languageLinks}
       </nav>
     </div>
+    <nav class="site-navigation" aria-label="${html(site.navigation)}">
+      <div class="shell">
+        ${nav}
+      </div>
+    </nav>
   </header>
-  <main>
-    <div class="shell hero">
-      <div class="hero-content">
-        <h1>${html(text.heroStart)}<br><em>${html(text.heroEnd)}</em></h1>
-        <p>${html(text.heroText)}</p>
-        <div class="hero-actions">
-          <a class="primary-action" href="#safety">${html(text.help)}</a>
-          <a class="secondary-action" href="#donate" data-category-jump>${html(text.support)}</a>
-        </div>
-        ${renderGuideNav(guides, locale, html)}
-      </div>
-      <div class="quick-access">
-        <h2 id="quick-heading">${html(text.browse)}</h2>
-        <nav class="quick-links" aria-labelledby="quick-heading">
-          ${quickLinks}
-        </nav>
-      </div>
-      <figure class="hero-figure">
-        <img class="hero-photo" src="${assets}${heroPhoto.file}" width="${heroPhoto.width}" height="${heroPhoto.height}" alt="${html(photo.alt)}" decoding="async">
-        <figcaption>
-          <span><bdi><a href="${heroPhoto.source}" rel="noreferrer">${html(heroPhoto.credit)}</a> · <a href="${heroPhoto.license}" rel="noreferrer">CC BY 4.0</a></bdi> · ${html(photo.framing)}</span>
-        </figcaption>
-      </figure>
-    </div>
-    <div class="directory-band">
-      <div class="shell directory" id="directory" tabindex="-1">
-        <div class="directory-heading">
-          <div>
-            <h2>${html(text.directory)}</h2>
-            <p>${html(text.directoryText)}</p>
-          </div>
-          <div class="search" data-controls hidden>
-            <label class="sr-only" for="resource-search">${html(text.search)}</label>
-            <span class="search-icon" aria-hidden="true"></span>
-            <input id="resource-search" type="search" dir="auto" placeholder="${html(text.placeholder)}" autocomplete="off" spellcheck="false">
-            <button type="button" class="clear-search" data-clear aria-label="${html(text.clear)}" hidden>×</button>
-          </div>
-        </div>
-        <div class="filter-bar" data-controls hidden>
-          <div class="filter-field">
-            <label class="sr-only" for="category-filter">${html(text.categoriesLabel)}</label>
-            <select id="category-filter">
-              <option value="all">${html(text.all)}</option>
-              ${options}
-            </select>
-          </div>
-          <p class="results" role="status" data-format="${html(text.results)}"></p>
-        </div>
-        <div class="empty-state" data-empty hidden>
-          <p>${html(text.empty)}</p>
-          <button type="button" data-reset>${html(text.reset)}</button>
-        </div>${sections}
-      </div>
-    </div>
-    ${renderGuides(guides, locale, language, html)}
+  <main id="main-content" tabindex="-1">
+    ${content}
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner">
       <div>
         <h2>${html(text.about)}</h2>
-        <p>${html(text.aboutText)}</p>${translationNote}
+        <p>${html(text.aboutText)}</p>
+        <p>${html(site.independent)}</p>${translationNote}
         <a href="${repoUrl}" rel="noreferrer">${html(text.source)}</a>
       </div>
       <div>
@@ -431,10 +404,110 @@ function renderPage(locale) {
 `
 }
 
+function renderHome(locale, assets, linkTo, evidence) {
+  const text = copy[locale]
+  const site = siteCopy[locale]
+  const labels = guides.labels[locale]
+  const photo = heroPhoto[locale]
+  const sectionLinks = [
+    ['directory', site.resources], ['safety', site.safety], ['rights', site.rights], ['situation', site.situation],
+    ['support', site.support], ['books', site.books],
+  ].map(([id, label]) => `<a class="home-path" id="${id}" href="${linkTo(id)}" data-legacy>${html(label)}</a>`).join('\n      ')
+  const legacyLinks = [['asylum', labels.asylum], ['timeline', labels.timeline], ...Object.keys(categories)
+    .filter(id => id !== 'books').map(id => [id, categoryCopy(locale, id)[0]])]
+  const anchors = legacyLinks.map(([id, label]) => `<a class="skip-link legacy-card" id="${id}" href="${linkTo(id)}" data-legacy tabindex="-1">${html(label)}</a>`).join('\n      ')
+  const oldCards = catalog.map(entry => {
+    const id = `resource-${entry.id}`
+    const name = (entry[locale] ?? text.entries[entry.id]).name
+    return `<a class="skip-link legacy-card" id="${id}" href="${linkTo(id)}" data-legacy tabindex="-1">${html(name)}</a>`
+  }).join('\n      ')
+  return `<section class="shell home-evidence" aria-labelledby="home-heading">
+      <h1 id="home-heading">${html(site.headline)}</h1>
+      <p class="rights-lead">${html(site.lead)}</p>
+      ${evidence}
+    </section>
+    <div class="shell home-hero">
+      <section class="home-intro" aria-labelledby="home-action-heading">
+        <h2 id="home-action-heading">${html(site.actions)}</h2>
+        <p>${html(site.actionLead)}</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="${linkTo('safety')}">${html(text.help)}</a>
+          <a class="secondary-action" href="${linkTo('support')}">${html(site.support)}</a>
+        </div>
+      </section>
+      <figure class="hero-figure">
+        <img class="hero-photo" src="${assets}${heroPhoto.file}" width="${heroPhoto.width}" height="${heroPhoto.height}" alt="${html(photo.alt)}" decoding="async">
+        <figcaption>
+          <span><bdi><a href="${heroPhoto.source}" rel="noreferrer">${html(heroPhoto.credit)}</a> · <a href="${heroPhoto.license}" rel="noreferrer">CC BY 4.0</a></bdi> · ${html(photo.framing)}</span>
+        </figcaption>
+      </figure>
+    </div>
+    <section class="shell home-links" aria-labelledby="home-links-heading">
+      <h2 id="home-links-heading">${html(site.browse)}</h2>
+      <nav class="home-paths" aria-labelledby="home-links-heading">
+      ${sectionLinks}
+      </nav>
+      ${anchors}
+      ${oldCards}
+    </section>`
+}
+
+function renderDirectory(locale, route, assets) {
+  const text = copy[locale]
+  const site = siteCopy[locale]
+  const booksOnly = route === 'books'
+  const ids = booksOnly ? ['books'] : Object.keys(categories).filter(id => id !== 'books')
+  const links = booksOnly ? '' : `<nav class="category-links" aria-label="${html(text.browse)}">${ids.map(id =>
+    `<a href="#${id}" data-category-jump>${html(categoryCopy(locale, id)[0])}</a>`).join(' ')}</nav>`
+  const sections = ids.map(id => {
+    const [name, description] = categoryCopy(locale, id)
+    return `
+        <section class="category" id="${id}" data-category="${id}" aria-label="${html(name)}" tabindex="-1">${booksOnly ? '' : `\n          <div class="category-heading"><div><h2>${html(name)}</h2><p>${html(description)}</p></div></div>`}
+          <div class="card-grid">
+            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale, assets)).join('\n            ')}
+          </div>
+        </section>`
+  }).join('\n')
+  const options = ids.map(id =>
+    `<option value="${id}">${html(categoryCopy(locale, id)[0])}</option>`).join('\n              ')
+  return `<div class="directory-band">
+      <div class="shell directory" id="directory" tabindex="-1">
+        <div class="directory-heading">
+          <div>
+            <h1>${html(site[route])}</h1>
+            <p>${html(booksOnly ? site.booksLead : text.directoryText)}</p>
+          </div>
+          <div class="search" data-controls hidden>
+            <label class="sr-only" for="resource-search">${html(text.search)}</label>
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="resource-search" type="search" dir="auto" placeholder="${html(text.placeholder)}" autocomplete="off" spellcheck="false">
+            <button type="button" class="clear-search" data-clear aria-label="${html(text.clear)}" hidden>×</button>
+          </div>
+        </div>${links ? `\n        ${links}` : ''}
+        <div class="filter-bar" data-controls hidden>
+          <div class="filter-field"${booksOnly ? ' hidden' : ''}>
+            <label class="sr-only" for="category-filter">${html(text.categoriesLabel)}</label>
+            <select id="category-filter">
+              <option value="all">${html(text.all)}</option>
+              ${options}
+            </select>
+          </div>
+          <p class="results" role="status" data-format="${html(text.results)}"></p>
+        </div>
+        <div class="empty-state" data-empty hidden>
+          <p>${html(text.empty)}</p>
+          <button type="button" data-reset>${html(text.reset)}</button>
+        </div>${sections}
+      </div>
+    </div>`
+}
+
 function renderCard(entry, locale, assets) {
   const text = copy[locale]
   const item = entry[locale] ?? text.entries[entry.id]
   const destination = new URL(entry.localizedUrls?.[locale] ?? entry.url)
+  const preview = media[entry.id]
+  const titleTag = entry.category === 'books' ? 'h2' : 'h3'
   const host = destination.hostname.replace(/^www\./, '')
   const { language, separator } = locales[locale]
   const labels = entry.languages.map(code => languageLabel(locale, code)).join(separator)
@@ -448,18 +521,25 @@ function renderCard(entry, locale, assets) {
     ...entry.languages.flatMap(code => [languageLabel(locale, code), languages[code][0]]),
   ].join(' ')
 
-  return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}">
-              <img class="card-preview" src="${assets}previews/${entry.id}.webp?v=${previewVersions[entry.id]}" width="640" height="280" loading="lazy" decoding="async" alt="">
+  const figure = preview.file ? `
+              <figure class="card-preview card-preview-${preview.kind}">
+                <img src="${assets}previews/${preview.file}?v=${preview.version}" width="${preview.width}" height="${preview.height}" loading="lazy" decoding="async" alt="">
+                <figcaption><a href="${html(preview.source)}" rel="noreferrer">${html(siteCopy[locale].sourceImage)}<span aria-hidden="true"> · </span><bdi>${html(preview.credit)}</bdi></a>${preview.license ? ` · <a href="${html(preview.license)}" rel="noreferrer">CC BY 4.0</a>` : ''}</figcaption>
+              </figure>` : ''
+  const mediaLink = preview.file ? '' : `
+                <a class="card-media-link" href="${html(preview.original)}" rel="noreferrer">${html(siteCopy[locale][preview.kind === 'cover' ? 'openCover' : 'openImage'])}</a>`
+
+  return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}" tabindex="-1">${figure}
               <div class="card-body">
                 <p class="card-scope">${html(item.scope)}</p>
-                <h4 dir="auto">${html(item.name)}</h4>
+                <${titleTag} dir="auto">${html(item.name)}</${titleTag}>
                 <p class="card-summary">${html(item.summary)}</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">${html(text.sourceLanguages)} · ${html(labels)}<br>${html(text.checked)} · <time datetime="${entry.checked}">${html(date)}</time></p>
                 <a href="${html(destination.href)}" rel="noreferrer" aria-label="${html(`${item.action} · ${item.name}`)}">
                   <span>${html(item.action)}</span><small><bdi>${html(host)}</bdi></small>
-                </a>
+                </a>${mediaLink}
               </div>
             </article>`
 }

@@ -69,43 +69,33 @@ export async function loadGuides(locales, anchors) {
   return { labels, rights, paths }
 }
 
-export function renderGuideNav(guides, locale, html) {
-  const { navigation, shortRights, asylum, shortSupport, situation } = guides.labels[locale]
-  return `<nav class="guide-nav" aria-label="${html(navigation)}">
-          <a href="#asylum">${html(asylum)}</a>
-          <a href="#rights">${html(shortRights)}</a>
-          <a href="#situation">${html(situation)}</a>
-          <a href="#support">${html(shortSupport)}</a>
-        </nav>`
-}
-
-export function renderGuides(guides, locale, language, html) {
+export function renderGuides(guides, locale, language, route, linkTo, html) {
   const { rights, paths } = guides
   const labels = guides.labels[locale]
   const formatter = new Intl.DateTimeFormat(language, { dateStyle: 'medium', timeZone: 'UTC', calendar: 'gregory' })
   const date = value => `<time datetime="${value}">${html(formatter.format(new Date(value)))}</time>`
   const link = (href, label) => href.startsWith('#')
-    ? `<a href="${html(href)}" data-category-jump>${html(label)}</a>`
+    ? `<a href="${html(linkTo(href.slice(1)))}">${html(label)}</a>`
     : `<a href="${html(href)}" rel="noreferrer">${html(label)}</a>`
   const actionCard = (title, summary, href, label) => `<li class="guide-card">
           <h3>${html(title)}</h3>
           <p>${html(summary)}</p>
           ${link(href, label)}
         </li>`
-  const actions = actionSections.map(id => {
+  const actions = Object.fromEntries(actionSections.map(id => {
     const lead = labels[`${id}Lead`]
     const cards = paths[id].map(item => {
       const [title, summary, label] = item[locale]
       return actionCard(title, summary, item.localizedUrls?.[locale] ?? item.href, label)
     }).join('\n        ')
-    return `<section class="guide-section shell" id="${id}" tabindex="-1" aria-labelledby="${id}-heading">
+    return [id, `<section class="guide-section shell" id="${id}" tabindex="-1" aria-labelledby="${id}-heading">
       <h2 id="${id}-heading">${html(labels[id])}</h2>${lead ? `\n      <p class="guide-advice">${html(lead)}</p>` : ''}
       <ul class="guide-grid">
         ${cards}
       </ul>
-    </section>`
-  }).join('\n    ')
-  const stats = rights.stats.map(item => {
+    </section>`]
+  }))
+  const stats = rights.stats.slice(0, route === 'home' ? 3 : rights.stats.length).map(item => {
     const [name, note] = item[locale]
     return `<li class="rights-stat">
           <bdi class="stat-value">${html(item.value)}</bdi>
@@ -128,16 +118,16 @@ export function renderGuides(guides, locale, language, html) {
     const [title, summary, source] = item[locale]
     return actionCard(title, summary, item.url, source)
   }).join('\n        ')
-  return `${actions}
-    <section class="rights-band" id="rights" tabindex="-1" aria-labelledby="rights-heading">
+  const statList = `<ul class="rights-stats">
+          ${stats}
+        </ul>
+        <p class="guide-review">${html(labels.reviewed)} · ${date(rights.date)}</p>`
+  const rightsSection = `<section class="rights-band" id="rights" tabindex="-1" aria-labelledby="rights-heading">
       <div class="shell guide-section">
         <h2 id="rights-heading">${html(labels.rights)}</h2>
         <p class="rights-lead">${html(labels.rightsLead)}</p>
         <p class="guide-links">${link(rights.rightsUrl, labels.treaty)} ${link('#timeline', labels.seeRights)}</p>
-        <ul class="rights-stats">
-          ${stats}
-        </ul>
-        <p class="guide-review">${html(labels.reviewed)} · ${date(rights.date)}</p>
+        ${statList}
       </div>
     </section>
     <section class="guide-section shell" id="timeline" tabindex="-1" aria-labelledby="timeline-heading">
@@ -146,12 +136,19 @@ export function renderGuides(guides, locale, language, html) {
       <ol class="policy-timeline">
         ${timeline}
       </ol>
-    </section>
-    <section class="guide-section shell" id="situation" tabindex="-1" aria-labelledby="situation-heading">
+    </section>`
+  const situationSection = `<section class="guide-section shell" id="situation" tabindex="-1" aria-labelledby="situation-heading">
       <h2 id="situation-heading">${html(labels.situation)}</h2>
       <p class="guide-intro">${html(labels.situationLead)}</p>
       <ul class="guide-grid">
         ${monitoring}
       </ul>
     </section>`
+  return {
+    home: statList,
+    safety: `${actions.safety}\n    ${actions.asylum}`,
+    rights: rightsSection,
+    situation: situationSection,
+    support: actions.support,
+  }[route] ?? ''
 }
