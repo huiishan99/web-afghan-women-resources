@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "rightsUrl": "https://www.un.org/womenwatch/daw/cedaw/cedaw.htm",
+  "stats": [
+    {
+      "value": "2,600,000+",
+      "url": "https://www.unicef.org/stories/five-years-girls-afghanistan-are-still-locked-out-learning",
+      "en": ["Girls denied secondary schooling", "UNICEF’s five-year estimate covers the period since 2021."],
+      "zh": ["失去中学就读机会的女孩", "联合国儿童基金会对 2021 年以来五年间的估计。"],
+      "prs": ["دختران محروم از آموزش متوسطه", "برآورد پنج‌سالهٔ یونیسف دورهٔ پس از سال ۲۰۲۱ را در بر می‌گیرد."],
+      "ps": ["له ثانوي زده‌کړو بې‌برخې نجونې", "د یونیسف پنځه کلن اټکل له ۲۰۲۱ کال راهیسې موده رانغاړي."]
+    },
+    {
+      "value": "25,000+",
+      "url": "https://www.unicef.org/afghanistan/press-releases/restrictions-girls-education-and-womens-employment-afghanistan-could-lead-loss-over",
+      "en": ["Female teachers and health workers potentially lost by 2030", "UNICEF’s projection assumes current restrictions continue."],
+      "zh": ["到 2030 年可能流失的女教师和女性医务人员", "联合国儿童基金会在现有限制持续的前提下作出的预测。"],
+      "prs": ["آموزگاران و کارکنان صحی زن که ممکن است تا ۲۰۳۰ از دست بروند", "این پیش‌بینی یونیسف بر فرض ادامهٔ محدودیت‌های کنونی استوار است."],
+      "ps": ["ښځینه ښوونکې او روغتیايي کارکوونکې چې تر ۲۰۳۰ کال پورې ښايي له لاسه ووځي", "د یونیسف دا وړاندوینه د اوسنیو محدودیتونو د دوام پر بنسټ ده."]
+    },
+    {
+      "value": "52+",
+      "url": "https://unama.unmissions.org/en/press-releases/unama-expresses-concern-over-de-facto-authority-arrests-of-afghan-women-and",
+      "en": ["Women arrested or detained in Herat and Kabul", "UNAMA verified these cases and the detention or arrest of one girl between July and September 2026."],
+      "zh": ["在赫拉特和喀布尔遭逮捕或拘留的女性", "联合国阿富汗援助团核实了 2026 年 7 至 9 月间的这些个案，另有一名女孩遭逮捕或拘留。"],
+      "prs": ["زنان بازداشت‌شده در هرات و کابل", "یوناما این موارد و بازداشت یک دختر را در فاصلهٔ جولای تا سپتمبر ۲۰۲۶ تأیید کرده است."],
+      "ps": ["په هرات او کابل کې نیول شوې یا توقیف شوې ښځې", "یوناما د ۲۰۲۶ کال له جولای څخه تر سپتمبر پورې دا پېښې او د یوې نجلۍ نیول یا توقیف تایید کړي دي."]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2021-09-18",
+      "url": "https://afghanistan.un.org/en/199730-one-year-girls-being-excluded-high-school-%E2%80%93-renewed-call-they-be-enabled-return-classroom",
+      "en": ["Secondary schools reopen for boys", "When secondary schools reopened for boys, the de facto authorities told girls in grades 7–12 to stay home.", "UN in Afghanistan"],
+      "zh": ["中学恢复男生入学", "中学恢复男生入学时，事实当局要求七至十二年级的女生留在家中。", "联合国驻阿富汗机构"],
+      "prs": ["مکتب‌های متوسطه به روی پسران باز شد", "هنگام بازگشایی مکتب‌های متوسطه به روی پسران، مقام‌های حاکم به دختران صنف‌های هفتم تا دوازدهم گفتند در خانه بمانند.", "ملل متحد در افغانستان"],
+      "ps": ["ثانوي ښوونځي د هلکانو پر مخ بېرته پرانیستل شول", "کله چې ثانوي ښوونځي د هلکانو پر مخ پرانیستل شول، واکمنو چارواکو د اووم تر دولسم ټولګي نجونو ته وویل چې په کور کې پاتې شي.", "په افغانستان کې ملګري ملتونه"]
+    },
+    {
+      "date": "2022-03-23",
+      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf#page=9",
+      "en": ["Girls’ secondary school reopening halted", "At the start of the new school year, authorities announced that schools for girls above grade 6 would remain closed until further notice.", "UNAMA and UN Human Rights"],
+      "zh": ["女生中学复课被叫停", "新学年开始时，当局宣布六年级以上女校继续关闭，直至另行通知。", "联合国阿富汗援助团与联合国人权办公室"],
+      "prs": ["بازگشایی مکتب‌های متوسطهٔ دخترانه متوقف شد", "در آغاز سال تعلیمی، مقام‌های حاکم اعلام کردند که مکتب‌های دخترانه بالاتر از صنف ششم تا اطلاع بعدی بسته می‌مانند.", "یوناما و دفتر حقوق بشر ملل متحد"],
+      "ps": ["د نجونو د ثانوي ښوونځیو پرانیستل وځنډول شول", "د نوي ښوونیز کال په پیل کې چارواکو اعلان وکړ چې له شپږم ټولګي پورته د نجونو ښوونځي به تر بلې خبرتیا تړلي وي.", "یوناما او د ملګرو ملتونو د بشري حقونو دفتر"]
+    },
+    {
+      "date": "2022-11-10",
+      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf",
+      "en": ["Women barred from parks and gyms", "The de facto ministry responsible for moral oversight barred women from parks, gyms and public baths.", "UNAMA and UN Human Rights"],
+      "zh": ["女性被禁止进入公园和健身房", "负责道德监管的事实当局部门禁止女性进入公园、健身房和公共浴室。", "联合国阿富汗援助团与联合国人权办公室"],
+      "prs": ["ورود زنان به پارک‌ها و ورزشگاه‌ها ممنوع شد", "وزارت امر به معروف و نهی از منکرِ حکومت حاکم ورود زنان به پارک‌ها، سالن‌های ورزشی و حمام‌های عمومی را ممنوع کرد.", "یوناما و دفتر حقوق بشر ملل متحد"],
+      "ps": ["ښځې له پارکونو او ورزشي تالارونو منع شوې", "د واکمنو چارواکو د امر بالمعروف او نهی عن المنکر وزارت ښځې له پارکونو، ورزشي تالارونو او عامه حمامونو منع کړې.", "یوناما او د ملګرو ملتونو د بشري حقونو دفتر"]
+    },
+    {
+      "date": "2022-12-20",
+      "url": "https://unama.unmissions.org/sites/default/files/a77772-s2023151sg_report_on_afghanistan.pdf",
+      "en": ["Universities closed to women", "A letter from the de facto higher education ministry suspended women’s university education until further notice.", "UN Secretary-General’s report"],
+      "zh": ["女性被禁止就读大学", "事实当局高等教育部发函暂停女性接受大学教育，直至另行通知。", "联合国秘书长报告"],
+      "prs": ["دانشگاه‌ها به روی زنان بسته شد", "وزارت تحصیلات عالیِ حکومت حاکم با صدور نامه‌ای تحصیلات دانشگاهی زنان را تا اطلاع بعدی به حالت تعلیق درآورد.", "گزارش سرمنشی ملل متحد"],
+      "ps": ["پوهنتونونه د ښځو پر مخ وتړل شول", "د واکمنو چارواکو د لوړو زده‌کړو وزارت په یوه لیک کې د ښځو پوهنتوني زده‌کړې تر بلې خبرتیا وځنډولې.", "د ملګرو ملتونو د سرمنشي راپور"]
+    },
+    {
+      "date": "2022-12-24",
+      "url": "https://unama.unmissions.org/sites/default/files/a77772-s2023151sg_report_on_afghanistan.pdf",
+      "en": ["NGO employment restricted", "The de facto economy ministry ordered national and international NGOs to stop employing Afghan women.", "UN Secretary-General’s report"],
+      "zh": ["非政府组织就业受限", "事实当局经济部要求国内和国际非政府组织停止雇用阿富汗女性。", "联合国秘书长报告"],
+      "prs": ["کار زنان در نهادهای غیردولتی محدود شد", "وزارت اقتصادِ حکومت حاکم به نهادهای غیردولتی داخلی و بین‌المللی دستور داد کار زنان افغان را متوقف کنند.", "گزارش سرمنشی ملل متحد"],
+      "ps": ["په نادولتي ادارو کې د ښځو کار محدود شو", "د واکمنو چارواکو د اقتصاد وزارت کورنیو او نړیوالو نادولتي ادارو ته امر وکړ چې د افغان ښځو ګومارنه ودروي.", "د ملګرو ملتونو د سرمنشي راپور"]
+    },
+    {
+      "date": "2023-04-05",
+      "url": "https://unama.unmissions.org/en/news/un-protests-order-from-taliban-de-facto-authorities-prohibiting-afghan-women-from",
+      "en": ["Restrictions extended to UN staff", "The UN confirmed it had been notified of an order prohibiting Afghan women from working for the UN in Afghanistan.", "UNAMA"],
+      "zh": ["限制扩大至联合国工作人员", "联合国证实收到命令，禁止阿富汗女性在本国为联合国工作。", "联合国阿富汗援助团"],
+      "prs": ["محدودیت به کارکنان ملل متحد گسترش یافت", "ملل متحد تأیید کرد که دستور منع کار زنان افغان برای این سازمان در افغانستان به آن ابلاغ شده است.", "یوناما"],
+      "ps": ["محدودیت د ملګرو ملتونو پر کارکوونکو هم ولګېد", "ملګرو ملتونو تایید کړه چې په افغانستان کې د دې ادارې لپاره د افغان ښځو د کار د منع امر وررسېدلی دی.", "یوناما"]
+    },
+    {
+      "date": "2024-08-21",
+      "url": "https://unama.unmissions.org/en/node/63865",
+      "en": ["Morality law published", "The law requires women to cover their bodies and faces in public, restricts certain public uses of women’s voices and gives inspectors broad enforcement powers.", "UNAMA enforcement report"],
+      "zh": ["道德法公布", "法律要求女性在公共场合遮盖身体和脸部，限制女性在公共场合的部分发声行为，并赋予执法人员广泛权力。", "联合国阿富汗援助团执行情况报告"],
+      "prs": ["قانون امر به معروف و نهی از منکر منتشر شد", "قانون پوشاندن بدن و چهرهٔ زنان در انظار عمومی را الزامی می‌سازد، برخی موارد استفاده از صدای زنان در فضای عمومی را محدود می‌کند و به مأموران صلاحیت‌های گسترده می‌دهد.", "گزارش یوناما دربارهٔ اجرای قانون"],
+      "ps": ["د امر بالمعروف او نهی عن المنکر قانون خپور شو", "قانون پر ښځو په عامه ځایونو کې د بدن او مخ پټول لازموي، په عامه ځایونو کې د هغوی د غږ ځینې کارونې محدودوي او پلټونکو ته د پلي کولو پراخ واک ورکوي.", "د قانون د پلي کولو په اړه د یوناما راپور"]
+    },
+    {
+      "date": "2024-12-02",
+      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf",
+      "en": ["Medical institutes told to bar women", "UNAMA documented an oral directive effective 3 December barring female students from medical institutes that train nurses, midwives and other health workers.", "UNAMA and UN Human Rights"],
+      "zh": ["医学培训机构被要求禁止女性就读", "联合国阿富汗援助团记录了一项自 12 月 3 日起生效的口头命令，禁止女学生就读培养护士、助产士和其他医务人员的机构。", "联合国阿富汗援助团与联合国人权办公室"],
+      "prs": ["به انستیتوت‌های طبی دستور داده شد زنان را نپذیرند", "یوناما یک دستور شفاهی را ثبت کرد که از ۳ دسمبر محصلان زن را از حضور در انستیتوت‌های آموزشی نرسنگ، قابلگی و دیگر رشته‌های صحی منع می‌کرد.", "یوناما و دفتر حقوق بشر ملل متحد"],
+      "ps": ["طبي انستیتیوتونو ته د ښځو د منع کولو امر وشو", "یوناما یو شفاهي امر ثبت کړ چې د ډسمبر له ۳مې یې ښځینه زده‌کوونکې د نرسانو، قابلو او نورو روغتیايي کارکوونکو د روزنې له انستیتیوتونو منع کړې.", "یوناما او د ملګرو ملتونو د بشري حقونو دفتر"]
+    },
+    {
+      "date": "2025-09-07",
+      "url": "https://unama.unmissions.org/sites/default/files/2026-01/ENGLISH%20-%20UNAMA%20HRS%20Update%20on%20human%20rights%20in%20Afghanistan%20July-Sept%202025_0.pdf",
+      "en": ["UN compound entry blocked", "De facto security forces began blocking Afghan women, including staff, contractors and visitors, from entering UN compounds across the country.", "UNAMA human rights update"],
+      "zh": ["阿富汗女性被拦在联合国办公区外", "事实当局安全部队开始在全国阻止阿富汗女性进入联合国办公区，包括工作人员、承包人员和访客。", "联合国阿富汗援助团人权简报"],
+      "prs": ["ورود زنان افغان به محوطه‌های ملل متحد مسدود شد", "نیروهای امنیتی حکومت حاکم در سراسر کشور مانع ورود زنان افغان، از جمله کارمندان، پیمان‌کاران و مراجعان، به محوطه‌های ملل متحد شدند.", "گزارش تازهٔ حقوق بشر یوناما"],
+      "ps": ["د ملګرو ملتونو ودانیو ته د افغان ښځو د ننوتلو مخه ونیول شوه", "د واکمنو چارواکو امنیتي ځواکونو په ټول هېواد کې د افغان ښځو، د کارکوونکو، قراردادیانو او مراجعینو په ګډون، د ملګرو ملتونو ودانیو ته د ننوتلو مخه ونیوله.", "د یوناما د بشري حقونو تازه راپور"]
+    },
+    {
+      "date": "2026-05-14",
+      "url": "https://dppa.un.org/sites/default/files/2026-05/21_may_2026_-_unama_statement_on_afghanistans_de_facto_authorities_decree_no._18_code_on_judicial_separation_of_spouses_english.pdf",
+      "en": ["Judicial separation decree published", "Decree No. 18 sets restrictive grounds for women to seek separation through a court. Men retain the right to divorce unilaterally.", "UNAMA statement"],
+      "zh": ["司法分居法令公布", "第 18 号法令对女性向法院申请分居设定了严格条件。男性仍可单方面离婚。", "联合国阿富汗援助团声明"],
+      "prs": ["فرمان جدایی قضایی همسران منتشر شد", "فرمان شمارهٔ ۱۸ برای درخواست جدایی از سوی زنان در محکمه شرایط محدودکننده تعیین می‌کند. مردان همچنان حق طلاق یک‌جانبه دارند.", "بیانیهٔ یوناما"],
+      "ps": ["د مېرمنې او مېړه د قضايي بېلتون فرمان خپور شو", "۱۸مه ګڼه فرمان هغو ښځو ته سخت شرطونه ټاکي چې د محکمې له لارې بېلتون غواړي. نارینه لا هم د یو اړخیز طلاق حق لري.", "د یوناما اعلامیه"]
+    },
+    {
+      "date": "2026-10-05",
+      "url": "https://www.icc-cpi.int/news/icc-pre-trial-chamber-ii-unseals-four-arrest-warrants-situation-afghanistan",
+      "en": ["ICC makes four arrest warrants public", "Warrants issued on 8 July and 9 September 2025 concern alleged crimes against humanity involving persecution on gender and political grounds.", "International Criminal Court"],
+      "zh": ["国际刑事法院公开四份逮捕令", "逮捕令分别于 2025 年 7 月 8 日和 9 月 9 日签发，涉及涉嫌基于性别和政治原因实施迫害这一危害人类罪。", "国际刑事法院"],
+      "prs": ["دیوان کیفری بین‌المللی چهار حکم بازداشت را علنی کرد", "احکام صادرشده در ۸ جولای و ۹ سپتمبر ۲۰۲۵ به اتهام ارتکاب جنایت علیه بشریت از طریق آزار و تعقیب بر مبنای جنسیت و دلایل سیاسی مربوط‌اند.", "دیوان کیفری بین‌المللی"],
+      "ps": ["نړیوالې جنايي محکمې د نیولو څلور حکمونه عام کړل", "د ۲۰۲۵ کال د جولای پر ۸مه او د سپتمبر پر ۹مه صادر شوي حکمونه د جنسیت او سیاسي دلایلو پر بنسټ د ځورونې په تړاو د بشریت ضد جرم تورونو پورې اړه لري.", "نړیواله جنايي محکمه"]
+    },
+    {
+      "date": "2026-11-05",
+      "url": "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180fd13d5.pdf",
+      "en": ["Arrest warrants remain in force", "In transferring records to Afghanistan II, the ICC chamber said all four warrants remain in force for those proceedings.", "ICC transfer order"],
+      "zh": ["四份逮捕令继续有效", "国际刑事法院审前分庭将卷宗移交至阿富汗局势第二案卷时确认，四份逮捕令继续在该程序中有效。", "国际刑事法院卷宗移交命令"],
+      "prs": ["احکام بازداشت همچنان نافذ است", "شعبهٔ دیوان کیفری بین‌المللی هنگام انتقال اسناد به پروندهٔ «وضعیت افغانستان ۲» اعلام کرد که هر چهار حکم برای آن رسیدگی‌ها همچنان نافذ است.", "دستور انتقال اسناد دیوان کیفری بین‌المللی"],
+      "ps": ["د نیولو حکمونه لا هم پر ځای دي", "د نړیوالې جنايي محکمې څانګې د «افغانستان دویم وضعیت» دوسیې ته د اسنادو د لېږد پر مهال وویل چې څلور واړه حکمونه د دغې قضايي بهیر لپاره لا هم نافذ دي.", "د نړیوالې جنايي محکمې د اسنادو د لېږد حکم"]
+    }
+  ],
+  "monitoring": [
+    {
+      "url": "https://unama.unmissions.org/en/unama-human-rights-monitoring-and-reporting",
+      "en": ["Human rights monitoring", "Download periodic reports and read what UN monitors verified about enforcement in Afghanistan.", "UNAMA"],
+      "zh": ["人权监测", "查阅定期报告，了解联合国监测人员核实的政策执行情况。", "联合国阿富汗援助团"],
+      "prs": ["نظارت بر حقوق بشر", "گزارش‌های دوره‌ای و یافته‌های تأییدشدهٔ ناظران ملل متحد دربارهٔ اجرای مقررات در افغانستان را بخوانید.", "یوناما"],
+      "ps": ["د بشري حقونو څارنه", "د ملګرو ملتونو د څارونکو دوره‌يي راپورونه او په افغانستان کې د مقرراتو د پلي کېدو په اړه تایید شوې موندنې ولولئ.", "یوناما"]
+    },
+    {
+      "url": "https://transcripts.un.org/en/briefing/sg/2026-08-14",
+      "en": ["Five years of restrictions", "UN Women’s 2026 briefing covers education, work, justice, health and public life.", "UN Women briefing transcript"],
+      "zh": ["五年来的限制", "联合国妇女署 2026 年简报涵盖教育、就业、司法、卫生和公共生活。", "联合国妇女署简报实录"],
+      "prs": ["پنج سال محدودیت", "نشست خبری سال ۲۰۲۶ نهاد زنان ملل متحد به آموزش، کار، عدالت، صحت و زندگی عمومی می‌پردازد.", "متن نشست خبری نهاد زنان ملل متحد"],
+      "ps": ["پنځه کاله محدودیتونه", "د ملګرو ملتونو د ښځو ادارې د ۲۰۲۶ کال خبري غونډه زده‌کړې، کار، عدالت، روغتیا او عامه ژوند رانغاړي.", "د ملګرو ملتونو د ښځو ادارې د خبري غونډې متن"]
+    },
+    {
+      "url": "https://www.unicef.org/innocenti/reports/cost-of-inaction-afghanistan-2026",
+      "en": ["Education and employment evidence", "UNICEF models the effects of restrictions on school participation, essential services and the economy.", "UNICEF Innocenti"],
+      "zh": ["教育与就业研究", "联合国儿童基金会分析限制对入学、基本服务和经济的影响。", "联合国儿童基金会因诺琴蒂研究办公室"],
+      "prs": ["شواهد دربارهٔ آموزش و کار", "بخش پژوهشی یونیسف اثر محدودیت‌ها را بر رفتن به مکتب، خدمات ضروری و اقتصاد بررسی کرده است.", "مرکز پژوهشی اینوچنتی یونیسف"],
+      "ps": ["د زده‌کړو او کار په اړه څېړنه", "یونیسف ښوونځي ته پر تګ، اړینو خدمتونو او اقتصاد د محدودیتونو اغېزې څېړلې دي.", "د یونیسف انوچینتي څېړنیز مرکز"]
+    },
+    {
+      "url": "https://rukhshana.com/en/",
+      "en": ["Afghan women-led reporting", "Rukhshana Media reports on how policies shape the daily lives of Afghan women and girls.", "Rukhshana Media"],
+      "zh": ["阿富汗女性主导的报道", "鲁赫沙娜媒体报道各项政策怎样影响阿富汗女性和女孩的日常生活。", "鲁赫沙娜媒体"],
+      "prs": ["گزارش‌گری به رهبری زنان افغان", "رسانهٔ رخشانه از اثر پالیسی‌ها بر زندگی روزمرهٔ زنان و دختران افغان گزارش می‌دهد.", "رسانهٔ رخشانه"],
+      "ps": ["د افغان ښځو په مشرۍ خبریالي", "رخشانه رسنۍ راپور ورکوي چې پالیسۍ د افغان ښځو او نجونو پر ورځني ژوند څه اغېز لري.", "رخشانه رسنۍ"]
+    }
+  ]
+}

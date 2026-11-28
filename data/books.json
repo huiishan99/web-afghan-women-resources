@@ -1,0 +1,97 @@
+[
+  {
+    "id": "my-pen-wing-of-bird",
+    "category": "books",
+    "url": "https://www.hachettebookgroup.com/titles/afghan-women/my-pen-is-the-wing-of-a-bird/9781538726822/",
+    "checked": "2026-11-29",
+    "languages": ["en"],
+    "en": {
+      "name": "My Pen Is the Wing of a Bird",
+      "summary": "Short fiction by Afghan women, translated into English from Dari and Pashto. The stories explore family, work and everyday life from different perspectives.",
+      "scope": "English edition",
+      "action": "View publisher page"
+    },
+    "zh": {
+      "name": "My Pen Is the Wing of a Bird",
+      "summary": "阿富汗女性创作的短篇小说集，由达里语和普什图语译成英语。故事从不同视角描绘家庭、工作和日常生活。",
+      "scope": "英文版图书",
+      "action": "查看出版社页面"
+    }
+  },
+  {
+    "id": "my-dear-kabul",
+    "category": "books",
+    "url": "https://www.hodder.co.uk/titles/none/my-dear-kabul/9781399728003/",
+    "checked": "2026-11-29",
+    "languages": ["en"],
+    "en": {
+      "name": "My Dear Kabul",
+      "summary": "Twenty-one Afghan women writers kept a collective diary about the fall of Kabul in 2021 and the year that followed. Translated into English from Dari and Pashto.",
+      "scope": "English edition",
+      "action": "View publisher page"
+    },
+    "zh": {
+      "name": "My Dear Kabul",
+      "summary": "二十一位阿富汗女性作家共同写下这部日记，记录 2021 年喀布尔陷落及随后一年的生活。由达里语和普什图语译成英语。",
+      "scope": "英文版图书",
+      "action": "查看出版社页面"
+    }
+  },
+  {
+    "id": "outspoken-sima-samar",
+    "category": "books",
+    "url": "https://www.penguinrandomhouse.ca/books/721723/outspoken-by-sima-samar-with-sally-armstrong/9781039007109",
+    "checked": "2026-11-29",
+    "languages": ["en"],
+    "en": {
+      "name": "Outspoken",
+      "summary": "In this memoir written with Sally Armstrong, Sima Samar recounts her experiences as a doctor, a refugee and an advocate for women’s and girls’ rights.",
+      "scope": "English edition",
+      "action": "View publisher page"
+    },
+    "zh": {
+      "name": "Outspoken",
+      "summary": "西玛·萨马尔（Sima Samar）与萨莉·阿姆斯特朗合写的回忆录，讲述她作为医生、难民和女性与女童权利倡导者的经历。",
+      "scope": "英文版图书",
+      "action": "查看出版社页面"
+    }
+  },
+  {
+    "id": "the-favored-daughter",
+    "category": "books",
+    "url": "https://academic.macmillan.com/academictrade/9780230342026/thefavoreddaughter/",
+    "checked": "2026-11-29",
+    "languages": ["en"],
+    "en": {
+      "name": "The Favored Daughter",
+      "summary": "Fawzia Koofi, writing with Nadene Ghouri, recounts her childhood, education and entry into Afghan politics in this memoir.",
+      "scope": "English edition",
+      "action": "View publisher page"
+    },
+    "zh": {
+      "name": "The Favored Daughter",
+      "summary": "福齐娅·库菲（Fawzia Koofi）与纳丁·古里合写的回忆录，讲述她的童年、求学经历和进入阿富汗政坛的过程。",
+      "scope": "英文版图书",
+      "action": "查看出版社页面"
+    }
+  },
+  {
+    "id": "hair-on-fire",
+    "category": "books",
+    "url": "https://www.twolinespress.com/shop/books/hair-on-fire",
+    "checked": "2026-11-29",
+    "languages": ["en"],
+    "en": {
+      "name": "Hair on Fire: Afghan Women Poets",
+      "summary": "Poems by five Afghan women, translated into English from Dari. The collection explores loss, everyday life and living away from home.",
+      "scope": "English edition",
+      "action": "View publisher page"
+    },
+    "zh": {
+      "name": "Hair on Fire: Afghan Women Poets",
+      "summary": "五位阿富汗女性诗人的作品选集，由达里语译成英语。诗歌写到失去、日常生活和离乡经历。",
+      "scope": "英文版图书",
+      "action": "查看出版社页面"
+    }
+  }
+]

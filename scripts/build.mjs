@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
+import { loadGuides, renderGuideNav, renderGuides } from './guides.mjs'
 
 const root = new URL('../', import.meta.url)
 const baseUrl = 'https://huiishan99.github.io/web-afghan-women-resources/'
@@ -20,22 +21,18 @@ const heroPhoto = {
   credit: 'Mohammad Berno / Avash Media',
   en: {
     alt: 'A woman looks out of a bus window from behind a blue curtain.',
-    caption: 'An Afghan woman at Iran’s Dogharoun border crossing, July 2025.',
     framing: 'Cropped for display',
   },
   zh: {
     alt: '一名女性从蓝色窗帘后望向客车窗外。',
-    caption: '2025 年 7 月，伊朗多加伦边境口岸的一名阿富汗女性。',
     framing: '展示时裁切',
   },
   prs: {
     alt: 'زنی از پشت پردۀ آبی، از پنجرۀ بس به بیرون نگاه می‌کند.',
-    caption: 'یک زن افغان در گذرگاه مرزی دوغارون ایران، جولای ۲۰۲۵.',
     framing: 'برای نمایش برش داده شده',
   },
   ps: {
     alt: 'یوه ښځه له آبي پردې شاته د بس له کړکۍ بهر ګوري.',
-    caption: 'د ۲۰۲۵ کال په جولای کې د ایران د دوغارون په سرحدي تمځای کې یوه افغانه ښځه.',
     framing: 'د ښودلو لپاره پرې شوی انځور',
   },
 }
@@ -71,6 +68,11 @@ const categories = {
     en: ['Information', 'Find broadcasts, research, and advocacy resources.', 'Radio and reports'],
     zh: ['信息渠道', '查找广播、研究与倡议资料。', '广播、数据与倡议'],
   },
+  books: {
+    symbol: '▱',
+    en: ['Books', 'Read memoirs, fiction and short stories by Afghan women.', 'Memoirs and fiction'],
+    zh: ['书单', '阅读阿富汗女性写下的回忆录、小说与短篇故事。', '回忆录与小说'],
+  },
 }
 
 const languages = {
@@ -89,10 +91,10 @@ const copy = {
     title: 'Afghan Women Resource Guide',
     brand: 'Afghan Women',
     brandSubtitle: 'Resource Guide',
-    description: 'Find help, donate, volunteer, learn, and read Afghan-led reporting. A four-language directory of official links for Afghan women and girls.',
+    description: 'Find safety and asylum information, support Afghan women’s work, and see how Taliban policies violate their rights. Official resources in four site languages.',
     heroStart: 'Support Afghan',
     heroEnd: 'women and girls.',
-    heroText: 'Find help, give, or volunteer. Browse free learning resources and Afghan-led news.',
+    heroText: 'The Taliban bar Afghan girls from secondary school. Find protection and learning resources, or support women working to defend their rights.',
     browse: 'Explore by category',
     help: 'Find help',
     support: 'See donation options',
@@ -120,10 +122,10 @@ const copy = {
     title: '阿富汗女性资源指南',
     brand: '阿富汗女性',
     brandSubtitle: '资源指南',
-    description: '为阿富汗女性和女孩整理的四语资源目录。查找官方求助、捐款、志愿、教育和新闻渠道。',
+    description: '查找阿富汗女性的保护、庇护和学习渠道，了解塔利班禁令如何侵犯人权，支持阿富汗女性主导的行动。',
     heroStart: '支持阿富汗',
     heroEnd: '女性和女孩',
-    heroText: '找求助渠道、捐款或做志愿者，也可以查免费课程和阿富汗媒体报道。',
+    heroText: '塔利班禁止阿富汗女孩上中学。在这里查找保护和学习资源，也可以支持阿富汗女性争取自己的权利。',
     browse: '按用途查找',
     help: '寻找帮助',
     support: '查看捐款渠道',
@@ -150,12 +152,22 @@ const copy = {
 }
 
 const catalog = await loadCatalog()
+const guides = await loadGuides(locales, [
+  'directory', ...Object.keys(categories), ...catalog.map(entry => `resource-${entry.id}`),
+])
 for (const locale of ['prs', 'ps']) {
   copy[locale] = await loadTranslation(locale)
 }
 const assetVersions = Object.fromEntries(await Promise.all(['style.css', 'directory.js'].map(async file => {
   const content = await readFile(new URL(`docs/assets/${file}`, root))
   return [file, createHash('sha256').update(content).digest('hex').slice(0, 12)]
+})))
+const previewVersions = Object.fromEntries(await Promise.all(catalog.map(async ({ id }) => {
+  const content = await readFile(new URL(`docs/assets/previews/${id}.webp`, root))
+  if (content.toString('ascii', 8, 12) !== 'WEBP' || content.length > 32_000) {
+    throw new Error(`Invalid or oversized preview for ${id}`)
+  }
+  return [id, createHash('sha256').update(content).digest('hex').slice(0, 12)]
 })))
 const check = process.argv.includes('--check')
 for (const locale of localeIds) {
@@ -299,7 +311,7 @@ function renderPage(locale) {
             </div>
           </div>
           <div class="card-grid">
-            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale)).join('\n            ')}
+            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale, assets)).join('\n            ')}
           </div>
         </section>`
   }).join('\n')
@@ -320,10 +332,10 @@ function renderPage(locale) {
   <meta property="og:title" content="${html(text.title)}">
   <meta property="og:description" content="${html(text.description)}">
   <meta property="og:url" content="${baseUrl}${path}">
-  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=${heroPhoto.file}">
+  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=${assetVersions['style.css']}">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-  <meta property="og:image:alt" content="Afghan Women Resource Guide homepage with six resource categories">
+  <meta property="og:image:alt" content="Afghan Women Resource Guide with help, support and rights resources">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="${baseUrl}${path}">
   ${alternates}
@@ -351,9 +363,10 @@ function renderPage(locale) {
         <h1>${html(text.heroStart)}<br><em>${html(text.heroEnd)}</em></h1>
         <p>${html(text.heroText)}</p>
         <div class="hero-actions">
-          <a class="primary-action" href="#help" data-category-jump>${html(text.help)}</a>
+          <a class="primary-action" href="#safety">${html(text.help)}</a>
           <a class="secondary-action" href="#donate" data-category-jump>${html(text.support)}</a>
         </div>
+        ${renderGuideNav(guides, locale, html)}
       </div>
       <div class="quick-access">
         <h2 id="quick-heading">${html(text.browse)}</h2>
@@ -364,7 +377,6 @@ function renderPage(locale) {
       <figure class="hero-figure">
         <img class="hero-photo" src="${assets}${heroPhoto.file}" width="${heroPhoto.width}" height="${heroPhoto.height}" alt="${html(photo.alt)}" decoding="async">
         <figcaption>
-          <span>${html(photo.caption)}</span>
           <span><bdi><a href="${heroPhoto.source}" rel="noreferrer">${html(heroPhoto.credit)}</a> · <a href="${heroPhoto.license}" rel="noreferrer">CC BY 4.0</a></bdi> · ${html(photo.framing)}</span>
         </figcaption>
       </figure>
@@ -399,6 +411,7 @@ function renderPage(locale) {
         </div>${sections}
       </div>
     </div>
+    ${renderGuides(guides, locale, language, html)}
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner">
@@ -418,7 +431,7 @@ function renderPage(locale) {
 `
 }
 
-function renderCard(entry, locale) {
+function renderCard(entry, locale, assets) {
   const text = copy[locale]
   const item = entry[locale] ?? text.entries[entry.id]
   const destination = new URL(entry.localizedUrls?.[locale] ?? entry.url)
@@ -436,6 +449,7 @@ function renderCard(entry, locale) {
   ].join(' ')
 
   return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}">
+              <img class="card-preview" src="${assets}previews/${entry.id}.webp?v=${previewVersions[entry.id]}" width="640" height="280" loading="lazy" decoding="async" alt="">
               <div class="card-body">
                 <p class="card-scope">${html(item.scope)}</p>
                 <h4 dir="auto">${html(item.name)}</h4>

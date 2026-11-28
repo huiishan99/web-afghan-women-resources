@@ -1,0 +1,139 @@
+{
+  "safety": [
+    {
+      "href": "#resource-awaaz-afghanistan",
+      "en": ["Find local help with Awaaz", "Within Afghanistan, call 410 for free, confidential information about humanitarian aid and possible referrals. Female and male operators answer daily from 7 a.m. to 7 p.m. local time.", "See Awaaz hotline details"],
+      "zh": ["通过 Awaaz 查找当地援助", "在阿富汗境内拨打 410，可免费、保密地咨询人道援助及转介渠道。热线每天当地时间早上 7 点至晚上 7 点开放，有女性和男性接线员。", "查看 Awaaz 热线详情"],
+      "prs": ["کمک‌های نزدیک خود را از راه آواز پیدا کنید", "در داخل افغانستان به شمارۀ ۴۱۰ زنگ بزنید تا دربارۀ کمک‌های بشردوستانه و راه‌های معرفی به خدمات، رایگان و به‌صورت محرمانه معلومات بگیرید. کارمندان زن و مرد هر روز از ۷ صبح تا ۷ شام به وقت افغانستان پاسخ می‌دهند.", "جزئیات خط تماس آواز را ببینید"],
+      "ps": ["له اواز سره په اړیکه کې سیمه‌ییزه مرسته ومومئ", "د افغانستان دننه ۴۱۰ ته زنګ ووهئ او د بشري مرستو او اړوندو خدمتونو ته د ورپېژندنې په اړه وړیا او محرم معلومات ترلاسه کړئ. ښځینه او نارینه کارکوونکي هره ورځ د افغانستان پر وخت د سهار له ۷ څخه د ماښام تر ۷ بجو ځواب ورکوي.", "د اواز د مرستې کرښې معلومات وګورئ"]
+    },
+    {
+      "href": "#resource-unhcr-afghanistan-protection",
+      "en": ["Seek protection support", "If you are in Afghanistan and face threats, violence or forced marriage, or are worried about a child’s safety, use UNHCR’s official contacts. You can ask to speak to a woman staff member.", "Find UNHCR protection contacts"],
+      "zh": ["寻求安全保护", "如果你在阿富汗境内遭遇威胁、暴力或强迫婚姻，或担心儿童安全，可通过官方渠道联系联合国难民署，并可要求与女性工作人员交谈。", "查看难民署保护渠道"],
+      "prs": ["برای حفاظت و امنیت کمک بگیرید", "اگر در افغانستان با تهدید، خشونت یا ازدواج اجباری روبه‌رو هستید، یا نگران امنیت طفلی هستید، از راه‌های رسمی با کمیشنری عالی سازمان ملل متحد در امور پناهندگان تماس بگیرید. می‌توانید بخواهید با یک کارمند زن صحبت کنید.", "راه‌های تماس برای کمک حفاظتی"],
+      "ps": ["د خوندیتوب لپاره مرسته وغواړئ", "که په افغانستان کې له ګواښ، تاوتریخوالي یا جبري واده سره مخ یاست، یا د یوه ماشوم د خوندیتوب په اړه اندېښنه لرئ، د کډوالو لپاره د ملګرو ملتونو له ادارې سره له رسمي لارو اړیکه ونیسئ. کولای شئ له ښځینه کارکوونکې سره د خبرو غوښتنه وکړئ.", "د خوندیتوب لپاره د اړیکې لارې وګورئ"]
+    },
+    {
+      "href": "https://help.unhcr.org/afghanistan/support/food-shelter-and-other-assistance/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/afghanistan/fa-af/support/food-shelter-and-other-assistance/",
+        "ps": "https://help.unhcr.org/afghanistan/ps/support/food-shelter-and-other-assistance/"
+      },
+      "en": ["Food, shelter and essentials", "This UNHCR page lists World Food Programme contacts for food assistance and explains how to ask about shelter or basic supplies. Shelter and supplies depend on assessment and availability.", "See food and shelter contacts"],
+      "zh": ["粮食、住所和基本物资", "难民署页面列出世界粮食计划署的粮食援助联系方式，以及咨询住所和基本物资的途径。住所和物资援助需经评估，并视供应情况而定。", "查看粮食与住所援助渠道"],
+      "prs": ["غذا، سرپناه و لوازم ضروری", "این صفحۀ کمیشنری راه تماس با برنامۀ جهانی غذا را برای کمک غذایی و راه درخواست معلومات دربارۀ سرپناه و لوازم ضروری نشان می‌دهد. کمک برای سرپناه و لوازم به بررسی وضعیت و امکانات موجود بستگی دارد.", "راه‌های تماس برای غذا و سرپناه"],
+      "ps": ["خواړه، سرپناه او اړین توکي", "د ملګرو ملتونو د کډوالو ادارې دا پاڼه د خوراکي مرستې لپاره د خوړو نړیوال پروګرام د اړیکې لارې ښيي او د سرپناه او اړینو توکو په اړه د پوښتنې لار بیانوي. د سرپناه او توکو مرسته د اړتیا په ارزونه او شته امکاناتو پورې تړلې ده.", "د خوړو او سرپناه لپاره د اړیکې لارې"]
+    },
+    {
+      "href": "https://www.info-res.org/afghan-witness/reports/a-guide-on-digital-safety-for-women-and-girls/",
+      "localizedUrls": {
+        "prs": "https://www.info-res.org/app/uploads/2026/03/AW-Guidance-Farsi-Dari-Women-Girls-Digital-Security.pdf",
+        "ps": "https://www.info-res.org/app/uploads/2026/03/AW-Guidance-Pastho-Women-Girls-Digital-Security.pdf"
+      },
+      "en": ["Protect your privacy online", "Afghan Witness explains how to assess digital risks and protect accounts and devices. If someone else can access your device, consider whether opening or downloading a guide is safe for you.", "Open the digital safety guide"],
+      "zh": ["保护上网隐私", "Afghan Witness 的指南介绍如何判断数字风险并保护账号和设备。如果别人可以使用你的设备，请先考虑打开或下载指南是否安全。", "打开数字安全指南"],
+      "prs": ["از حریم خصوصی خود در انترنت محافظت کنید", "رهنمای افغان ویتنس توضیح می‌دهد چگونه خطرهای دیجیتلی را بسنجید و از حساب‌ها و دستگاه‌های خود محافظت کنید. اگر کس دیگری به دستگاه‌تان دسترسی دارد، اول فکر کنید که باز کردن یا دانلود رهنما برای‌تان امن است یا خیر.", "رهنمای امنیت دیجیتلی را باز کنید"],
+      "ps": ["په انټرنېټ کې خپل محرمیت وساتئ", "د افغان ویټنس لارښود ښيي چې څنګه ډیجیټلي خطرونه وارزوئ او خپل حسابونه او وسایل خوندي کړئ. که بل څوک مو وسیلې ته لاسرسی لري، لومړی په پام کې ونیسئ چې د لارښود پرانیستل یا ښکته کول درته خوندي دي که نه.", "د ډیجیټلي خوندیتوب لارښود پرانیزئ"]
+    },
+    {
+      "href": "#resource-access-now-helpline",
+      "en": ["Get help with a digital threat", "Access Now offers free, 24/7 technical help for eligible journalists, activists and other civil society groups. Read its contact instructions before sharing sensitive details.", "See Access Now’s contact options"],
+      "zh": ["遇到数字威胁时求助", "Access Now 全天候为符合条件的记者、倡议者及其他公民社会组织提供免费技术支持。分享敏感信息前，请先阅读该机构的联系说明。", "查看 Access Now 联系方式"],
+      "prs": ["در برابر تهدید دیجیتلی کمک بگیرید", "اکسس ناو به خبرنگاران، فعالان و گروه‌های واجد شرایط جامعۀ مدنی در هر ساعت شب و روز کمک تخنیکی رایگان می‌دهد. پیش از شریک ساختن معلومات حساس، رهنمای تماس این نهاد را بخوانید.", "راه‌های تماس با اکسس ناو"],
+      "ps": ["د ډیجیټلي ګواښ پر مهال مرسته وغواړئ", "اېکسېس ناو وړ خبریالانو، فعالانو او د مدني ټولنې نورو ډلو ته شپه او ورځ وړیا تخنیکي مرسته ورکوي. د حساسو معلوماتو تر شریکولو مخکې د ادارې د اړیکې لارښوونې ولولئ.", "د اېکسېس ناو د اړیکې لارې"]
+    }
+  ],
+  "asylum": [
+    {
+      "href": "https://help.unhcr.org/afghanistan/relocation/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/afghanistan/fa-af/relocation/",
+        "ps": "https://help.unhcr.org/afghanistan/ps/relocation/"
+      },
+      "en": ["If you are in Afghanistan", "UNHCR Afghanistan cannot arrange evacuation, travel or refugee registration for Afghans inside Afghanistan. For any relocation programme, check eligibility and availability with the relevant government.", "Read UNHCR’s relocation information"],
+      "zh": ["如果你在阿富汗境内", "联合国难民署无法为阿富汗境内的阿富汗人安排撤离、旅行或难民登记。具体转移安置项目的资格与开放情况，请向负责该项目的政府确认。", "阅读难民署迁移说明"],
+      "prs": ["اگر در داخل افغانستان هستید", "کمیشنری در داخل افغانستان برای شهروندان افغانستان تخلیه، سفر یا ثبت‌نام به‌عنوان پناهنده را انجام داده نمی‌تواند. شرایط و فعال بودن هر برنامۀ انتقال را از دولت مسئول آن برنامه بررسی کنید.", "معلومات کمیشنری دربارۀ انتقال"],
+      "ps": ["که د افغانستان دننه یاست", "د ملګرو ملتونو د کډوالو اداره په افغانستان کې د افغانانو د ایستلو، سفر یا د کډوال په توګه د نوم‌لیکنې چارې نه شي ترسره کولای. د لېږد د هر پروګرام شرایط او د غوښتنلیکونو منل د اړوند هېواد له حکومت څخه وپوښتئ.", "د لېږد په اړه د ادارې معلومات"]
+    },
+    {
+      "href": "https://help.unhcr.org/pakistan/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/pakistan/fa-af/",
+        "ps": "https://help.unhcr.org/pakistan/ps/"
+      },
+      "en": ["If you are in Pakistan", "UNHCR Pakistan lists local partners for asylum appointment requests and legal assistance, including contacts for people facing arrest or detention. Use the current instructions for your location.", "Open UNHCR Pakistan"],
+      "zh": ["如果你在巴基斯坦", "联合国难民署巴基斯坦站列出各地可联系的合作机构，供你申请庇护预约或查询法律援助，包括面临逮捕或拘留时的联系方式。请查看你所在地的最新说明。", "打开难民署巴基斯坦站"],
+      "prs": ["اگر در پاکستان هستید", "کمیشنری در پاکستان نهادهای همکار محلی را برای درخواست وقت پناهندگی و کمک حقوقی معرفی می‌کند. راه‌های تماس در صورت بازداشت نیز در این صفحه آمده است. رهنمای تازه برای محل خود را بررسی کنید.", "صفحۀ کمیشنری در پاکستان"],
+      "ps": ["که په پاکستان کې یاست", "په پاکستان کې د ملګرو ملتونو د کډوالو اداره د پناه غوښتنې د وخت اخیستلو او حقوقي مرستې لپاره سیمه‌ییز همکاران درپېژني. د نیولو یا توقیف پر مهال هم د اړیکې لارې پکې شته. د خپلې سیمې تازه لارښوونې وګورئ.", "د پاکستان د کډوالو ادارې پاڼه"]
+    },
+    {
+      "href": "https://help.unhcr.org/iran/en/contact/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/iran/contact/"
+      },
+      "en": ["If you are in Iran", "Use UNHCR Iran’s official contact page to ask about protection or services. You may have to wait for a reply. An enquiry does not register you as a refugee or guarantee assistance.", "Open UNHCR Iran’s contacts"],
+      "zh": ["如果你在伊朗", "通过联合国难民署伊朗站的官方联系页面咨询保护或其他服务。回复可能需要等待。提交咨询不等于办理难民登记，也不保证获得援助。", "查看难民署伊朗联系方式"],
+      "prs": ["اگر در ایران هستید", "از صفحۀ رسمی تماس کمیشنری در ایران برای پرسش دربارۀ حفاظت یا خدمات استفاده کنید. شاید برای پاسخ منتظر بمانید. فرستادن پرسش به معنی ثبت‌نام به‌عنوان پناهنده یا تضمین کمک نیست.", "راه‌های تماس کمیشنری در ایران"],
+      "ps": ["که په ایران کې یاست", "د خوندیتوب یا نورو خدمتونو په اړه د پوښتنې لپاره په ایران کې د ملګرو ملتونو د کډوالو ادارې د اړیکې رسمي پاڼه وکاروئ. ښايي ځواب وخت ونیسي. د پوښتنې استول د کډوال په توګه نوم‌لیکنه نه ده او مرسته نه تضمینوي.", "په ایران کې د ادارې د اړیکې لارې"]
+    },
+    {
+      "href": "https://help.unhcr.org/centralasia/tajikistan/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/centralasia/fa-af/tajikistan/"
+      },
+      "en": ["If you are in Tajikistan", "UNHCR lists free legal and social support from local partners. The Tajik authorities handle asylum applications and make decisions.", "Open UNHCR Tajikistan"],
+      "zh": ["如果你在塔吉克斯坦", "联合国难民署列出当地合作机构提供的免费法律援助和社会支持。庇护申请由塔吉克斯坦当局受理和决定。", "打开难民署塔吉克斯坦站"],
+      "prs": ["اگر در تاجیکستان هستید", "کمیشنری راه‌های دریافت کمک حقوقی و اجتماعی رایگان از نهادهای همکار محلی را نشان می‌دهد. مقامات تاجیکستان درخواست‌های پناهندگی را بررسی می‌کنند و تصمیم می‌گیرند.", "صفحۀ کمیشنری در تاجیکستان"],
+      "ps": ["که په تاجکستان کې یاست", "د ملګرو ملتونو د کډوالو اداره د سیمه‌ییزو همکارانو وړیا حقوقي او ټولنیزې مرستې درښيي. د تاجکستان چارواکي د پناه غوښتنلیکونه څېړي او پرېکړه یې کوي.", "د تاجکستان د کډوالو ادارې پاڼه"]
+    },
+    {
+      "href": "#resource-unhcr-help-by-country",
+      "en": ["If you are in another country", "Choose the country you are in to find official information on asylum, legal help and other services. Check local rules and available languages on the country page.", "Find your country’s help page"],
+      "zh": ["如果你在其他国家", "选择你现在所在的国家，查找有关庇护、法律援助和其他服务的官方信息，并核对当地规定与可用语言。", "查找所在国家的求助页面"],
+      "prs": ["اگر در کشور دیگری هستید", "کشوری را که اکنون در آن هستید انتخاب کنید تا معلومات رسمی دربارۀ پناهندگی، کمک حقوقی و خدمات دیگر را پیدا کنید. مقررات محلی و زبان‌های موجود را در صفحۀ همان کشور بررسی کنید.", "صفحۀ کمک کشور خود را پیدا کنید"],
+      "ps": ["که په بل هېواد کې یاست", "هغه هېواد وټاکئ چې اوس پکې یاست، څو د پناه غوښتنې، حقوقي مرستې او نورو خدمتونو رسمي معلومات ومومئ. د هماغه هېواد په پاڼه کې سیمه‌ییزې لارښوونې او شته ژبې وګورئ.", "د خپل اوسني هېواد د مرستې پاڼه ومومئ"]
+    },
+    {
+      "href": "https://help.unhcr.org/global/resettlement/",
+      "localizedUrls": {
+        "prs": "https://help.unhcr.org/global/fa/resettlement/",
+        "ps": "https://help.unhcr.org/global/ps/resettlement/"
+      },
+      "en": ["Resettlement and fraud", "UNHCR resettlement is limited, with no direct application. Receiving countries make the final decision. All UNHCR services are free. Avoid paying or sending documents to anyone who promises resettlement through unofficial channels.", "Read how UNHCR resettlement works"],
+      "zh": ["难民安置与防骗", "联合国难民署的第三国安置名额有限，个人无法直接申请。最终决定由接收国作出。难民署所有服务均免费。请勿向通过非官方渠道承诺安置的人付款或发送证件。", "了解难民署安置流程"],
+      "prs": ["اسکان مجدد و کلاهبرداری", "فرصت‌های اسکان مجدد از راه کمیشنری محدود است و درخواست مستقیم پذیرفته نمی‌شود. تصمیم نهایی را کشور پذیرنده می‌گیرد. تمام خدمات کمیشنری رایگان است. به کسانی که از راه‌های غیررسمی وعدۀ اسکان مجدد می‌دهند، پول یا اسناد نفرستید.", "روند اسکان مجدد کمیشنری"],
+      "ps": ["بیا مېشتېدنه او درغلي", "د ملګرو ملتونو د کډوالو ادارې د بیا مېشتېدنې فرصتونه محدود دي او مستقیم غوښتنلیک نه مني. وروستۍ پرېکړه منونکی هېواد کوي. د ادارې ټول خدمتونه وړیا دي. هغه چا ته پیسې یا اسناد مه لېږئ چې له غیررسمي لارو د بیا مېشتېدنې ژمنه کوي.", "د بیا مېشتېدنې بهیر ولولئ"]
+    }
+  ],
+  "support": [
+    {
+      "href": "#resource-learn-afghan-donate",
+      "en": ["Give through official channels", "Read what an appeal funds and follow the organization’s own giving link. LEARN Afghan is one option for supporting education for girls in Afghanistan.", "See the LEARN Afghan listing"],
+      "zh": ["通过官方渠道捐助", "先了解善款用途，再使用机构自己的捐款入口。LEARN Afghan 是支持阿富汗境内女孩教育的一个渠道。", "查看 LEARN Afghan 条目"],
+      "prs": ["از راه‌های رسمی کمک مالی کنید", "نخست بررسی کنید که کمک‌ها به چه مصرف می‌رسد، بعد از پیوند خود نهاد استفاده کنید. لرن افغان یکی از راه‌های حمایت از آموزش دختران در افغانستان است.", "معلومات لرن افغان را ببینید"],
+      "ps": ["له رسمي لارو مالي مرسته وکړئ", "لومړی وګورئ چې بسپنه پر څه لګېږي، بیا د ادارې خپله د بسپنې پاڼه وکاروئ. لِرن افغان په افغانستان کې د نجونو له زده‌کړو سره د مرستې یوه لار ده.", "د لِرن افغان معلومات وګورئ"]
+    },
+    {
+      "href": "https://www.rescue.org/volunteer",
+      "en": ["Volunteer through an organization", "Offer tutoring, language or other skills through an established program. The International Rescue Committee lists U.S. opportunities, with requirements and availability by location.", "Browse IRC volunteer roles"],
+      "zh": ["通过机构参加志愿服务", "通过正式志愿项目提供辅导、语言支持或其他技能。国际救援委员会列出美国各地的机会，报名条件和岗位视地点而定。", "查看国际救援委员会志愿岗位"],
+      "prs": ["از راه یک نهاد داوطلب شوید", "از راه یک برنامۀ معتبر در تدریس، کمک زبانی یا مهارت‌های دیگر همکاری کنید. کمیتۀ بین‌المللی نجات فرصت‌های داوطلبی در امریکا را با شرایط هر محل فهرست می‌کند.", "فرصت‌های داوطلبی کمیتۀ نجات"],
+      "ps": ["د یوې ادارې له لارې رضاکار شئ", "د یوه باوري پروګرام له لارې په ښوونه، ژبنۍ مرسته یا نورو مهارتونو کې همکاري وکړئ. د ژغورنې نړیواله کمېټه په امریکا کې د رضاکارۍ فرصتونه او د هرې سیمې شرایط ښيي.", "د ژغورنې کمېټې د رضاکارۍ فرصتونه"]
+    },
+    {
+      "href": "#resource-right-to-learn-advocacy",
+      "en": ["Advocate for access to education", "Use Right to Learn Afghanistan’s fact sheets and campaign materials when raising awareness or contacting your representatives.", "See the advocacy toolkit listing"],
+      "zh": ["为受教育权发声", "向公众介绍问题或联系民意代表时，可使用 Right to Learn Afghanistan 的事实资料与倡议材料。", "查看教育倡议工具条目"],
+      "prs": ["از حق آموزش دادخواهی کنید", "هنگام آگاهی‌دهی یا تماس با نمایندگان خود، از معلومات و مواد کارزار نهاد حق آموزش افغانستان استفاده کنید.", "معلومات ابزارهای دادخواهی"],
+      "ps": ["د زده‌کړې له حق څخه ملاتړ وکړئ", "د پوهاوي لوړولو یا له خپلو استازو سره د اړیکې پر مهال، د افغانستان د زده‌کړې حق ادارې معلوماتي پاڼې او د کمپاین مواد وکاروئ.", "د ملاتړ وسایل وګورئ"]
+    },
+    {
+      "href": "https://www.unhcr.org/publications/unhcr-ethical-communications-guidelines",
+      "en": ["Share information without exposing people", "Share official service links and published reporting. Ask for informed consent before sharing someone’s personal story or image. Keep details private when they could put anyone at risk.", "Read UNHCR’s ethical sharing guidance"],
+      "zh": ["安全分享信息", "可以分享官方求助链接和已发表的报道。分享个人经历或照片前，请先征得当事人的知情同意。可能危及任何人安全的信息应保密。", "阅读难民署传播伦理指南"],
+      "prs": ["معلومات را بدون به خطر انداختن دیگران شریک کنید", "پیوندهای رسمی خدمات و گزارش‌های نشرشده را شریک کنید. پیش از نشر داستان شخصی یا عکس کسی، رضایت آگاهانهٔ او را بگیرید. معلوماتی را که ممکن است کسی را به خطر بیندازد محرمانه نگه دارید.", "رهنمای کمیشنری برای نشر مسئولانه"],
+      "ps": ["معلومات داسې شریک کړئ چې خلک له خطر سره مخ نه شي", "د خدمتونو رسمي لینکونه او خپاره شوي راپورونه شریک کړئ. د چا د شخصي کیسې یا انځور له شریکولو مخکې د هغه باخبره رضایت واخلئ. هغه معلومات پټ وساتئ چې څوک له خطر سره مخ کولای شي.", "د مسوولانه خپرولو لپاره د ادارې لارښود"]
+    }
+  ]
+}

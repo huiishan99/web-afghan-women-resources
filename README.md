@@ -1,19 +1,22 @@
 # Afghan Women Resource Guide · 阿富汗女性资源指南
 
-**Find help. Give directly. Get involved.**
+**Find protection. Defend the right to learn. Support Afghan women’s work.**
 
-One directory for people looking for services and learning resources, and for people who want to support Afghan women and girls.
+The Taliban have barred Afghan girls from secondary school and imposed restrictions on women’s work, movement and public life. This guide brings together practical help, a sourced timeline of those policies, and concrete ways to support Afghan women and girls. [Read the human rights evidence](https://huiishan99.github.io/web-afghan-women-resources/#rights).
 
-一个可以直接分享的四语入口，让阿富汗女性和女孩更容易找到求助与学习资源，也让愿意支持她们的人找到捐款和志愿机会。每张资源卡都直达机构或媒体官网。
+塔利班禁止阿富汗女孩上中学，并限制女性工作、出行及参与公共生活。这里汇集了求助与庇护指引、带原始来源的政策时间线、阿富汗女性的作品，以及普通人能采取的行动。 [查看中文人权与时间线栏目](https://huiishan99.github.io/web-afghan-women-resources/zh/#rights)。
 
 **[English](https://huiishan99.github.io/web-afghan-women-resources/) · [简体中文](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [دری](https://huiishan99.github.io/web-afghan-women-resources/dari/) · [پښتو](https://huiishan99.github.io/web-afghan-women-resources/pashto/)**
 
-[![Website preview showing Find help, Donate, Volunteer, Education, News, and Information](docs/assets/site-preview.jpg)](https://huiishan99.github.io/web-afghan-women-resources/)
+[![Website home page showing practical help, guides and resource categories](docs/assets/site-preview.jpg)](https://huiishan99.github.io/web-afghan-women-resources/)
+
+**[Get help · 保护与求助](https://huiishan99.github.io/web-afghan-women-resources/#safety) · [Asylum · 庇护与安置](https://huiishan99.github.io/web-afghan-women-resources/#asylum) · [How to help · 可以怎样帮忙](https://huiishan99.github.io/web-afghan-women-resources/#support) · [Policy timeline · 政策时间线](https://huiishan99.github.io/web-afghan-women-resources/#timeline)**
 
 <details>
-<summary>中文桌面与达里语手机预览</summary>
+<summary>资源卡、中文首页与达里语手机预览</summary>
 
-<a href="https://huiishan99.github.io/web-afghan-women-resources/zh/"><img src="preview/zh-desktop.png" width="620" alt="简体中文桌面页面，展示六个资源入口和搜索"></a>
+<a href="https://huiishan99.github.io/web-afghan-women-resources/zh/#learn"><img src="preview/zh-resources.jpg" width="760" alt="简体中文教育栏目，展示课程、视频和图书馆的资源卡预览"></a>
+<a href="https://huiishan99.github.io/web-afghan-women-resources/zh/"><img src="preview/zh-desktop.png" width="620" alt="简体中文桌面页面，展示求助、庇护、人权与资源目录入口"></a>
 <a href="https://huiishan99.github.io/web-afghan-women-resources/dari/"><img src="preview/dari-mobile.png" width="230" alt="Dari mobile homepage with right-to-left text and resource categories"></a>
 
 </details>
@@ -28,6 +31,8 @@ One directory for people looking for services and learning resources, and for pe
 | [Education · 教育资源](https://huiishan99.github.io/web-afghan-women-resources/#learn) | Free courses, videos, and digital libraries |
 | [News · 新闻](https://huiishan99.github.io/web-afghan-women-resources/#news) | Reporting by Afghan-led newsrooms |
 | [Information · 信息渠道](https://huiishan99.github.io/web-afghan-women-resources/#information) | Radio, research, and advocacy materials |
+| [Books · 书单](https://huiishan99.github.io/web-afghan-women-resources/#books) | Diaries, memoirs, short stories and poetry by Afghan women |
+| [Follow the situation · 追踪现状](https://huiishan99.github.io/web-afghan-women-resources/#situation) | UN monitoring, research reports and Afghan women-led journalism |
 
 ## Help the directory reach more people · 一起完善目录
 
@@ -39,7 +44,9 @@ One directory for people looking for services and learning resources, and for pe
 
 The directory publishes provider links with scope, resource languages, and a review date. Search runs in the browser without accounts or tracking. Provider pages govern program availability and eligibility. Dari and Pashto copy is machine-assisted and awaits independent local review.
 
-Update entries in `data/` and translations in `data/locales/`. Regenerate all four pages and commit them together. GitHub Pages serves `main:/docs`. The [specification](SPEC.md) has the editorial and verification requirements.
+Update directory entries in `data/`, directory translations in `data/locales/`, and sourced guides and timeline in `data/guides/`. Each directory entry uses an original thematic image at `docs/assets/previews/<id>.webp`. The illustrations depict the type of resource and are created for this guide. To update them, run `python scripts/draw-previews.py` with Pillow installed and Georgia and Arial available, or supply font paths using the script’s options.
+
+Regenerate all four pages and commit them together. GitHub Pages serves `main:/docs`. See the [specification](SPEC.md) for editorial and verification requirements.
 
 ```sh
 node scripts/build.mjs
