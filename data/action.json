@@ -1,0 +1,173 @@
+[
+  {
+    "id": "victory-afghanistan-volunteer",
+    "category": "volunteer",
+    "url": "https://www.victoryafghanistan.org/team",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Victory Afghanistan",
+      "summary": "Apply to teach English online to Afghan girls and women. The role requires strong English, reliable internet and about four hours a week during a 16-week term.",
+      "scope": "Remote · English teaching",
+      "action": "View volunteer roles"
+    },
+    "zh": {
+      "name": "Victory Afghanistan",
+      "summary": "申请为阿富汗女孩和女性在线教授英语。志愿者需熟练使用英语、具备稳定网络，每期 16 周，每周投入约 4 小时。",
+      "scope": "远程 · 英语教学",
+      "action": "查看志愿岗位"
+    }
+  },
+  {
+    "id": "women-for-afghan-women-volunteer",
+    "category": "volunteer",
+    "url": "https://womenforafghanwomen.org/volunteer-opportunities/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Women for Afghan Women",
+      "summary": "Submit the volunteer interest form to offer English tutoring, career support or other skills to community programs for Afghan women, girls and families.",
+      "scope": "New York City and Alexandria, Virginia, USA",
+      "action": "See ways to volunteer"
+    },
+    "zh": {
+      "name": "Women for Afghan Women",
+      "summary": "通过志愿者意向表报名，为服务阿富汗女性、女孩及其家庭的社区项目提供英语辅导、就业支持或其他技能。",
+      "scope": "美国纽约市及弗吉尼亚州亚历山德里亚",
+      "action": "查看志愿方式"
+    }
+  },
+  {
+    "id": "right-to-learn-translation",
+    "category": "volunteer",
+    "url": "https://righttolearn.ca/volunteer-opportunities/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Right to Learn Afghanistan",
+      "summary": "The Darakht-e Danesh Library lists a volunteer translation role for applicants fluent in English and at least one Afghan language. The official listings show which roles are accepting applications.",
+      "scope": "Remote translation · worldwide",
+      "action": "Check current openings"
+    },
+    "zh": {
+      "name": "Right to Learn Afghanistan",
+      "summary": "Darakht-e Danesh 图书馆招募教育资料翻译志愿者，要求熟练掌握英语及至少一种阿富汗语言。可在机构页面确认岗位是否仍接受申请。",
+      "scope": "全球 · 远程翻译",
+      "action": "查看当前岗位"
+    }
+  },
+  {
+    "id": "zan-times",
+    "category": "news",
+    "url": "https://zantimes.com/",
+    "languages": ["en", "prs"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Zan Times",
+      "summary": "An Afghan women-led newsroom publishing investigations, interviews and first-person accounts about the rights and daily lives of women in Afghanistan and in exile.",
+      "scope": "Afghanistan and diaspora",
+      "action": "Read Zan Times"
+    },
+    "zh": {
+      "name": "Zan Times",
+      "summary": "由阿富汗女性主导的新闻编辑室，发布调查、访谈与亲历叙述，记录阿富汗境内及流亡女性的权利和日常生活。",
+      "scope": "阿富汗境内与海外社群",
+      "action": "阅读 Zan Times"
+    }
+  },
+  {
+    "id": "rukhshana-media",
+    "category": "news",
+    "url": "https://rukhshana.com/en/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Rukhshana Media",
+      "summary": "Afghan women journalists report on issues such as access to education, employment and health care. The site links to its Dari and Pashto editions.",
+      "scope": "Reporting on Afghan women",
+      "action": "Read the coverage"
+    },
+    "zh": {
+      "name": "Rukhshana Media",
+      "summary": "阿富汗女性记者报道女性接受教育、就业和就医的处境。网站提供达里语和普什图语版本入口。",
+      "scope": "聚焦阿富汗女性",
+      "action": "阅读报道"
+    }
+  },
+  {
+    "id": "the-afghan-times",
+    "category": "news",
+    "url": "https://theafghantimes.com/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "The Afghan Times",
+      "summary": "An independent, women-led Afghan newspaper with English-language reporting and longer features centering women and children.",
+      "scope": "Afghanistan and diaspora",
+      "action": "Read the newspaper"
+    },
+    "zh": {
+      "name": "The Afghan Times",
+      "summary": "由女性主导的阿富汗独立媒体，发布英文新闻和深度专题，关注女性和儿童的处境。",
+      "scope": "阿富汗境内与海外社群",
+      "action": "阅读新闻与专题"
+    }
+  },
+  {
+    "id": "radio-begum",
+    "category": "information",
+    "url": "https://www.begum.fm/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Radio Begum",
+      "summary": "Radio and online audio produced by Afghan women, including school lessons and health programs. The audio is in Dari and Pashto.",
+      "scope": "Afghanistan · online listening",
+      "action": "Browse radio programs"
+    },
+    "zh": {
+      "name": "Radio Begum 电台",
+      "summary": "由阿富汗女性制作的广播及网络音频，涵盖学校课程与健康节目。音频使用达里语和普什图语。",
+      "scope": "阿富汗 · 可在线收听",
+      "action": "浏览广播节目"
+    }
+  },
+  {
+    "id": "un-women-afghanistan-data",
+    "category": "information",
+    "url": "https://data.unwomen.org/country/afghanistan",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "UN Women Afghanistan Data",
+      "summary": "Explore country-level gender indicators and see where data is missing. The fact sheet covers economic, social and political indicators, which have different reporting years.",
+      "scope": "Afghanistan country data",
+      "action": "Explore the data"
+    },
+    "zh": {
+      "name": "联合国妇女署阿富汗数据",
+      "summary": "查询阿富汗的性别相关指标及数据缺口。资料涵盖经济、社会和政治，各指标的数据年份有所不同。",
+      "scope": "阿富汗全国数据",
+      "action": "查看数据"
+    }
+  },
+  {
+    "id": "right-to-learn-advocacy",
+    "category": "information",
+    "url": "https://righttolearn.ca/advocate-now/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Right to Learn Advocacy Toolkit",
+      "summary": "Find fact sheets, a higher education toolkit and campaign material for people advocating for Afghan girls’ and women’s right to education.",
+      "scope": "Education advocacy resources",
+      "action": "Explore advocacy tools"
+    },
+    "zh": {
+      "name": "Right to Learn 教育倡议工具",
+      "summary": "查看专题资料、高等教育倡议工具和活动材料，了解如何为阿富汗女孩和女性的受教育权发声。",
+      "scope": "教育倡议资源",
+      "action": "查看倡议工具"
+    }
+  }
+]

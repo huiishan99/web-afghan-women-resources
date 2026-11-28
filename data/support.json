@@ -1,0 +1,192 @@
+[
+  {
+    "id": "awaaz-afghanistan",
+    "category": "help",
+    "url": "https://awaazaf.org/HowWeWork/Helpline410",
+    "languages": ["en", "prs", "ps", "ur", "ar"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Awaaz Afghanistan",
+      "summary": "Call 410 from within Afghanistan for free, confidential information about humanitarian services and possible referrals. The hotline has female and male operators.",
+      "scope": "Within Afghanistan",
+      "action": "See hotline details"
+    },
+    "zh": {
+      "name": "Awaaz 阿富汗人道援助热线",
+      "summary": "在阿富汗境内拨打 410，可免费、保密地咨询人道援助服务，并了解可获得的转介。热线有女性和男性接线员。",
+      "scope": "阿富汗境内",
+      "action": "查看热线详情"
+    }
+  },
+  {
+    "id": "unhcr-afghanistan-protection",
+    "category": "help",
+    "url": "https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "UNHCR Afghanistan Protection Support",
+      "summary": "Find ways to reach UNHCR in Afghanistan about violence, threats, forced marriage or concerns for a child's safety. The page has Dari and Pashto versions.",
+      "scope": "Within Afghanistan",
+      "action": "Find protection contacts"
+    },
+    "zh": {
+      "name": "联合国难民署阿富汗保护援助",
+      "summary": "在阿富汗境内遭遇暴力、威胁、强迫婚姻，或担心儿童安全时，可在此查找联合国难民署的联系方式。页面提供达里语和普什图语版本。",
+      "scope": "阿富汗境内",
+      "action": "查看求助方式"
+    }
+  },
+  {
+    "id": "unhcr-help-by-country",
+    "category": "help",
+    "url": "https://help.unhcr.org/",
+    "languages": ["en", "ar", "fr", "es"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "UNHCR Help by Country",
+      "summary": "Choose the country you are in to find local information about asylum, legal help and other refugee services. Services and languages vary by country.",
+      "scope": "Refugees and asylum seekers worldwide",
+      "action": "Find your country"
+    },
+    "zh": {
+      "name": "联合国难民署各国求助指南",
+      "summary": "选择你目前所在的国家，查询当地的庇护程序、法律援助及其他难民服务。服务内容与可用语言因国家而异。",
+      "scope": "全球难民及寻求庇护者",
+      "action": "查找所在国家"
+    }
+  },
+  {
+    "id": "access-now-helpline",
+    "category": "help",
+    "url": "https://www.accessnow.org/help/",
+    "languages": ["en", "ar"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Access Now Digital Security Helpline",
+      "summary": "Free 24/7 technical help with digital threats for eligible activists, journalists and human rights defenders, including help securing accounts or devices.",
+      "scope": "Worldwide · Civil society at risk",
+      "action": "See how to get help"
+    },
+    "zh": {
+      "name": "Access Now 数字安全求助服务",
+      "summary": "为符合条件的社会活动人士、记者和人权捍卫者提供全天候免费技术支持，帮助应对数字威胁并保护账号和设备。",
+      "scope": "全球面临风险的公民社会人士",
+      "action": "了解如何求助"
+    }
+  },
+  {
+    "id": "solax",
+    "category": "learn",
+    "url": "https://www.solax.org/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "SOLAx",
+      "summary": "Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access.",
+      "scope": "Afghan girls worldwide",
+      "action": "Explore SOLAx courses"
+    },
+    "zh": {
+      "name": "SOLAx 在线课程",
+      "summary": "面向阿富汗女孩的免费七至十二年级自主学习课程。学习者需要智能手机和网络，并通过 WhatsApp 或 Telegram 注册。",
+      "scope": "全球阿富汗女孩",
+      "action": "查看 SOLAx 课程"
+    }
+  },
+  {
+    "id": "begum-academy",
+    "category": "learn",
+    "url": "https://begum-academy.org/en/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Begum Academy",
+      "summary": "Free video lessons covering Afghanistan's school curriculum for grades 7 to 12. Lessons are in Dari and Pashto, with offline access available through the mobile app.",
+      "scope": "Online · Grades 7–12",
+      "action": "Browse video lessons"
+    },
+    "zh": {
+      "name": "Begum Academy 免费中学课程",
+      "summary": "提供覆盖阿富汗七至十二年级课程的免费视频。课程使用达里语和普什图语，移动应用支持离线学习。",
+      "scope": "线上 · 七至十二年级",
+      "action": "浏览视频课程"
+    }
+  },
+  {
+    "id": "darakht-e-danesh",
+    "category": "learn",
+    "url": "https://righttolearn.ca/dda/",
+    "languages": ["en", "prs", "ps"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Darakht-e Danesh Academi",
+      "summary": "Right to Learn Afghanistan links to a free digital library and self-paced courses for Afghan learners. The linked courses include materials in Dari, Pashto and English.",
+      "scope": "Online · Afghan learners",
+      "action": "Explore the learning resources"
+    },
+    "zh": {
+      "name": "Darakht-e Danesh 在线学习资源",
+      "summary": "Right to Learn Afghanistan 汇集了面向阿富汗学习者的免费数字图书馆和自主学习课程。课程资源涵盖达里语、普什图语和英语。",
+      "scope": "线上 · 阿富汗学习者",
+      "action": "查看学习资源"
+    }
+  },
+  {
+    "id": "afghanaid-donate",
+    "category": "donate",
+    "url": "https://www.afghanaid.org.uk/Appeal/donate",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Afghanaid",
+      "summary": "This general appeal supports aid and long-term livelihoods across Afghanistan. Afghanaid’s work includes skills training, literacy classes and peer support groups for women.",
+      "scope": "Community aid in Afghanistan",
+      "action": "See giving options"
+    },
+    "zh": {
+      "name": "Afghanaid 阿富汗援助募捐",
+      "summary": "这项综合募捐用于阿富汗境内的援助和长期生计项目。Afghanaid 的工作包括为女性提供技能培训、识字课程和互助小组。",
+      "scope": "支持阿富汗境内社区",
+      "action": "查看捐款方式"
+    }
+  },
+  {
+    "id": "learn-afghan-donate",
+    "category": "donate",
+    "url": "https://learnafghan.org/donate/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "LEARN Afghan",
+      "summary": "This women-led Afghan organization raises funds to support teachers and keep education accessible to girls inside Afghanistan.",
+      "scope": "Girls’ education in Afghanistan",
+      "action": "Visit the donation page"
+    },
+    "zh": {
+      "name": "LEARN Afghan 女孩教育捐助",
+      "summary": "这家由阿富汗女性领导的机构筹集善款，用于支持教师，帮助阿富汗境内的女孩继续学习。",
+      "scope": "支持阿富汗境内女孩教育",
+      "action": "前往捐款页面"
+    }
+  },
+  {
+    "id": "women-for-afghan-women-donate",
+    "category": "donate",
+    "url": "https://womenforafghanwomen.org/",
+    "languages": ["en"],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Women for Afghan Women",
+      "summary": "Donations support this organization’s work with Afghan women, girls and families, including protection services in Afghanistan and legal aid in the United States.",
+      "scope": "Programs in Afghanistan and the U.S.",
+      "action": "See giving options"
+    },
+    "zh": {
+      "name": "Women for Afghan Women 捐助",
+      "summary": "捐款支持该机构为阿富汗女性、女孩和家庭开展的工作，包括阿富汗境内的保护服务和美国的法律援助。",
+      "scope": "支持阿富汗和美国的项目",
+      "action": "查看捐款方式"
+    }
+  }
+]
