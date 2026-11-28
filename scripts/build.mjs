@@ -1,8 +1,8 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 
 const root = new URL('../', import.meta.url)
-const baseUrl = 'https://huiishan99.github.io/afghan-women-resources/'
-const repoUrl = 'https://github.com/huiishan99/afghan-women-resources'
+const baseUrl = 'https://huiishan99.github.io/web-afghan-women-resources/'
+const repoUrl = 'https://github.com/huiishan99/web-afghan-women-resources'
 
 const categories = {
   help: ['Get help', '寻求帮助', 'Humanitarian information and support, by location.', '按所在地查找人道援助与社区支持。'],

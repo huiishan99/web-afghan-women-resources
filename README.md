@@ -2,8 +2,8 @@
 
 A bilingual directory of official resources for Afghan women and girls and for people who want to support them.
 
-- [English](https://huiishan99.github.io/afghan-women-resources/)
-- [简体中文](https://huiishan99.github.io/afghan-women-resources/zh/)
+- [English](https://huiishan99.github.io/web-afghan-women-resources/)
+- [简体中文](https://huiishan99.github.io/web-afghan-women-resources/zh/)
 
 ## Maintain the directory
 
