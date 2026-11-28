@@ -233,10 +233,13 @@ button { cursor: pointer; }
 }
 @media (max-width: 23rem) {
   .header-inner { gap: .5rem; }
+  .brand-mark { display: none; }
   .brand-text { white-space: nowrap; }
   .brand-text strong { font-size: .94rem; }
   .brand-text small { letter-spacing: .05em; }
   .language-switch a { padding-inline: .4rem; }
+  .hero-actions { gap: .6rem; }
+  .hero-actions a { padding-inline: .8rem; font-size: .95rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

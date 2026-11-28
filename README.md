@@ -17,3 +17,5 @@ node scripts/build.mjs --check
 Serve `docs/` using any static file server for a local preview. GitHub Pages serves `main:/docs`. Commit the catalog and its two generated pages together. The CSS and browser search code live in `docs/assets/`.
 
 Review the official destination and its actual purpose before changing an entry's check date. Pay particular attention to enrollment dates, geography, contact routes, and redirects. Keep support requests and identifying information out of the repository.
+
+The [cover](docs/assets/cover.jpg) is an ImageGen still life of an open notebook, a woven textile, and a dried sprig on clay-colored plaster.
