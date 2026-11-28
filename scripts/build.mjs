@@ -11,6 +11,31 @@ const locales = {
   ps: { path: 'pashto/', language: 'ps', label: 'پښتو', direction: 'rtl', separator: '، ' },
 }
 const localeIds = Object.keys(locales)
+const heroPhoto = {
+  source: 'https://commons.wikimedia.org/wiki/File:Burkha_clad_Afghan_woman_begs_by_the_side_of_the_road.jpg',
+  license: 'https://creativecommons.org/licenses/by/2.0/',
+  credit: 'The Road · Todd Huffman',
+  en: {
+    alt: 'A woman in blue sits on rough asphalt with a hand extended.',
+    caption: 'A woman sits on a damaged road in Afghanistan, 2009.',
+    framing: 'Cropped for display',
+  },
+  zh: {
+    alt: '一名身穿蓝衣的女性坐在碎裂的路面上，伸出一只手。',
+    caption: '2009 年，阿富汗一名女性坐在破损的道路上。',
+    framing: '展示时裁切',
+  },
+  prs: {
+    alt: 'زنی با لباس آبی روی سرک ناهموار نشسته و یک دستش را دراز کرده است.',
+    caption: 'زنی روی سرکی آسیب‌دیده در افغانستان نشسته است، ۲۰۰۹.',
+    framing: 'برای نمایش برش داده شده',
+  },
+  ps: {
+    alt: 'یوه ښځه په آبي جامو کې پر ناهمواره سړک ناسته ده او یو لاس یې غځولی دی.',
+    caption: 'یوه ښځه د افغانستان پر یوه زیانمن شوي سړک ناسته ده، ۲۰۰۹.',
+    framing: 'د ښودلو لپاره پرې شوی انځور',
+  },
+}
 
 const categories = {
   help: {
@@ -241,6 +266,7 @@ function languageLabel(locale, language) {
 
 function renderPage(locale) {
   const text = copy[locale]
+  const photo = heroPhoto[locale]
   const { path, language, direction } = locales[locale]
   const parent = path ? '../' : './'
   const assets = `${parent}assets/`
@@ -291,7 +317,7 @@ function renderPage(locale) {
   <meta property="og:title" content="${html(text.title)}">
   <meta property="og:description" content="${html(text.description)}">
   <meta property="og:url" content="${baseUrl}${path}">
-  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg">
+  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=the-road">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="Afghan Women Resource Guide homepage with six resource categories">
@@ -326,13 +352,22 @@ function renderPage(locale) {
           <a class="secondary-action" href="#donate" data-category-jump>${html(text.support)}</a>
         </div>
       </div>
-      <div class="hero-image" aria-hidden="true"></div>
-    </div>
-    <div class="shell quick-access">
-      <h2 id="quick-heading">${html(text.browse)}</h2>
-      <nav class="quick-links" aria-labelledby="quick-heading">
-        ${quickLinks}
-      </nav>
+      <div class="quick-access">
+        <h2 id="quick-heading">${html(text.browse)}</h2>
+        <nav class="quick-links" aria-labelledby="quick-heading">
+          ${quickLinks}
+        </nav>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-frame">
+          <img class="hero-photo" src="${assets}the-road.jpg" width="1160" height="937" alt="${html(photo.alt)}" decoding="async">
+          <span class="hero-book" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span>${html(photo.caption)}</span>
+          <span><bdi><a href="${heroPhoto.source}" rel="noreferrer">${html(heroPhoto.credit)}</a> · <a href="${heroPhoto.license}" rel="noreferrer">CC BY 2.0</a></bdi> · ${html(photo.framing)}</span>
+        </figcaption>
+      </figure>
     </div>
     <div class="directory-band">
       <div class="shell directory" id="directory" tabindex="-1">

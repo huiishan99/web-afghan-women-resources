@@ -46,4 +46,4 @@ node scripts/build.mjs
 node scripts/build.mjs --check
 ```
 
-The [cover](docs/assets/cover.jpg) is an ImageGen still life of an open notebook, a woven textile, and a dried sprig on clay-colored plaster.
+The homepage and previews show Todd Huffman’s [The Road](https://commons.wikimedia.org/wiki/File:Burkha_clad_Afghan_woman_begs_by_the_side_of_the_road.jpg), an archival photograph from Afghanistan in 2009, under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The photo is resized and cropped for display. The [notebook inset](docs/assets/cover.jpg) is an ImageGen still life.
