@@ -22,6 +22,10 @@
     "id": "unhcr-afghanistan-protection",
     "category": "help",
     "url": "https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/",
+    "localizedUrls": {
+      "prs": "https://help.unhcr.org/afghanistan/fa-af/support/help-for-women-children-and-people-with-specific-needs/",
+      "ps": "https://help.unhcr.org/afghanistan/ps/support/help-for-women-children-and-people-with-specific-needs/"
+    },
     "languages": ["en", "prs", "ps"],
     "checked": "2026-11-29",
     "en": {
@@ -98,6 +102,10 @@
     "id": "begum-academy",
     "category": "learn",
     "url": "https://begum-academy.org/en/",
+    "localizedUrls": {
+      "prs": "https://begum-academy.org/fa/",
+      "ps": "https://begum-academy.org/ps/"
+    },
     "languages": ["en", "prs", "ps"],
     "checked": "2026-11-29",
     "en": {

@@ -4,7 +4,8 @@
   const reset = document.querySelector('[data-reset]')
   const empty = document.querySelector('[data-empty]')
   const status = document.querySelector('[role="status"]')
-  const filters = [...document.querySelectorAll('[data-filter]')]
+  const filter = document.querySelector('#category-filter')
+  const formatCount = new Intl.NumberFormat(document.documentElement.lang)
   const groups = [...document.querySelectorAll('[data-category]')].map(section => ({
     section,
     cards: [...section.querySelectorAll('[data-search]')].map(element => ({
@@ -13,15 +14,9 @@
     })),
   }))
   const total = groups.reduce((sum, group) => sum + group.cards.length, 0)
-  let category = 'all'
 
   for (const element of document.querySelectorAll('[data-controls]')) element.hidden = false
-  for (const filter of filters) {
-    filter.addEventListener('click', () => {
-      category = filter.dataset.filter
-      update()
-    })
-  }
+  filter.addEventListener('change', update)
   search.addEventListener('input', update)
   clear.addEventListener('click', () => {
     search.value = ''
@@ -29,25 +24,25 @@
     search.focus()
   })
   reset.addEventListener('click', () => {
-    search.value = ''
-    category = 'all'
-    update()
+    resetFilters()
     search.focus()
   })
-  document.querySelector('.secondary-action').addEventListener('click', () => {
-    if (category !== 'all' || search.value !== '') {
-      search.value = ''
-      category = 'all'
-      update()
-    }
-  })
+  for (const link of document.querySelectorAll('[data-category-jump]')) {
+    link.addEventListener('click', resetFilters)
+  }
   update()
+
+  function resetFilters() {
+    search.value = ''
+    filter.value = 'all'
+    update()
+  }
 
   function update() {
     const terms = normalize(search.value).split(/\s+/).filter(Boolean)
     let visible = 0
     for (const { section, cards } of groups) {
-      const categoryMatches = category === 'all' || category === section.dataset.category
+      const categoryMatches = filter.value === 'all' || filter.value === section.dataset.category
       let sectionMatches = false
       for (const { element, text } of cards) {
         const matches = categoryMatches && terms.every(term => text.includes(term))
@@ -59,15 +54,16 @@
       }
       section.hidden = !sectionMatches
     }
-    for (const filter of filters) {
-      filter.setAttribute('aria-pressed', String(filter.dataset.filter === category))
-    }
     clear.hidden = search.value === ''
     empty.hidden = visible !== 0
-    status.textContent = status.dataset.format.replace('{shown}', visible).replace('{total}', total)
+    status.textContent = status.dataset.format.replace('{shown}', formatCount.format(visible))
+      .replace('{total}', formatCount.format(total))
   }
 
   function normalize(text) {
     return text.normalize('NFKC').toLowerCase()
+      .replace(/[\u0660-\u0669]/g, digit => String(digit.charCodeAt(0) - 0x0660))
+      .replace(/[\u06f0-\u06f9]/g, digit => String(digit.charCodeAt(0) - 0x06f0))
+      .replaceAll('ي', 'ی').replaceAll('ك', 'ک')
   }
 })()

@@ -1,16 +1,48 @@
+import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 
 const root = new URL('../', import.meta.url)
 const baseUrl = 'https://huiishan99.github.io/web-afghan-women-resources/'
 const repoUrl = 'https://github.com/huiishan99/web-afghan-women-resources'
+const locales = {
+  en: { path: '', language: 'en', label: 'English', direction: 'ltr', separator: ', ' },
+  zh: { path: 'zh/', language: 'zh-Hans', label: '简体中文', direction: 'ltr', separator: '、' },
+  prs: { path: 'dari/', language: 'fa-AF', label: 'دری', direction: 'rtl', separator: '، ' },
+  ps: { path: 'pashto/', language: 'ps', label: 'پښتو', direction: 'rtl', separator: '، ' },
+}
+const localeIds = Object.keys(locales)
 
 const categories = {
-  help: ['Get help', '寻求帮助', 'Humanitarian information and support, by location.', '按所在地查找人道援助与社区支持。'],
-  donate: ['Donate', '捐款', 'Give through the organizations that run the programs.', '通过项目主办机构的官方渠道捐款。'],
-  volunteer: ['Volunteer', '志愿服务', 'Contribute your time, language skills, or expertise.', '投入时间，贡献语言能力或专业技能。'],
-  news: ['News', '新闻', 'Reporting from Afghan journalists and newsrooms.', '关注阿富汗记者和媒体的报道。'],
-  information: ['Information', '信息渠道', 'Find research, monitoring, and advocacy resources.', '查找研究、人权监测与倡议资料。'],
-  learn: ['Education', '教育资源', 'Explore courses and learning materials for Afghan women and girls.', '查找面向阿富汗女性和女孩的课程与学习资料。'],
+  help: {
+    symbol: '+',
+    en: ['Get help', 'Humanitarian and community support by location.', 'Services and hotlines'],
+    zh: ['寻求帮助', '按所在地查找人道援助与社区支持。', '热线与援助服务'],
+  },
+  donate: {
+    symbol: '♡',
+    en: ['Donate', 'Give through the organizations that run the programs.', 'Official giving pages'],
+    zh: ['捐款', '通过项目主办机构的官方渠道捐款。', '机构官方募捐'],
+  },
+  volunteer: {
+    symbol: '✋︎',
+    en: ['Volunteer', 'Contribute your time, language skills, or expertise.', 'Find a role'],
+    zh: ['志愿服务', '投入时间，贡献语言能力或专业技能。', '远程与社区岗位'],
+  },
+  learn: {
+    symbol: '📖︎',
+    en: ['Education', 'Find courses and learning materials for Afghan women and girls.', 'Courses and libraries'],
+    zh: ['教育资源', '查找面向阿富汗女性和女孩的课程与学习资料。', '免费课程与图书馆'],
+  },
+  news: {
+    symbol: '▤',
+    en: ['News', 'Reporting from Afghan journalists and newsrooms.', 'Afghan-led coverage'],
+    zh: ['新闻', '关注阿富汗记者和媒体的报道。', '阿富汗媒体报道'],
+  },
+  information: {
+    symbol: 'ⓘ',
+    en: ['Information', 'Find broadcasts, research, and advocacy resources.', 'Radio and reports'],
+    zh: ['信息渠道', '查找广播、研究与倡议资料。', '广播、数据与倡议'],
+  },
 }
 
 const languages = {
@@ -29,19 +61,20 @@ const copy = {
     title: 'Afghan Women Resource Guide',
     brand: 'Afghan Women',
     brandSubtitle: 'Resource Guide',
-    description: 'A bilingual directory of official resources for Afghan women and girls and for people who want to support them.',
-    heroStart: 'A guide to supporting',
-    heroEnd: 'Afghan women.',
-    heroText: 'Find places to give, ways to volunteer, and resources for Afghan women and girls. Read Afghan-led reporting and go directly to the organizations behind the work.',
-    browse: 'Browse resources',
+    description: 'Find help, donate, volunteer, learn, and read Afghan-led reporting. A four-language directory of official links for Afghan women and girls.',
+    heroStart: 'Support Afghan',
+    heroEnd: 'women and girls.',
+    heroText: 'Find help, give, or volunteer. Browse free learning resources and Afghan-led news.',
+    browse: 'Explore by category',
     help: 'Find help',
+    support: 'See donation options',
     directory: 'Resource directory',
     directoryText: 'Explore official links by category, or search by name, language, or location.',
     search: 'Search resources',
     placeholder: 'Search, e.g. Dari or education',
     clear: 'Clear search',
     all: 'All resources',
-    categories: 'Filter by category',
+    categoriesLabel: 'Filter by category',
     sourceLanguages: 'Languages include',
     checked: 'Checked',
     results: '{shown} of {total} resources',
@@ -59,19 +92,20 @@ const copy = {
     title: '阿富汗女性资源指南',
     brand: '阿富汗女性',
     brandSubtitle: '资源指南',
-    description: '为阿富汗女性、女孩及愿意提供支持的人整理的中英双语官方资源目录。',
-    heroStart: '支持阿富汗女性',
-    heroEnd: '从这里开始。',
-    heroText: '查找捐款渠道、志愿机会，以及阿富汗女性和女孩可以使用的资源。阅读阿富汗媒体的报道，直接访问提供服务的机构。',
-    browse: '浏览资源',
+    description: '为阿富汗女性和女孩整理的四语资源目录。查找官方求助、捐款、志愿、教育和新闻渠道。',
+    heroStart: '支持阿富汗',
+    heroEnd: '女性和女孩',
+    heroText: '找求助渠道、捐款或做志愿者，也可以查免费课程和阿富汗媒体报道。',
+    browse: '按用途查找',
     help: '寻找帮助',
+    support: '查看捐款渠道',
     directory: '资源目录',
     directoryText: '按类别浏览官方链接，也可以用名称、语言或地区搜索。',
     search: '搜索资源',
     placeholder: '搜索，例如「达里语」或「教育」',
     clear: '清除搜索',
     all: '全部资源',
-    categories: '按类别筛选',
+    categoriesLabel: '按类别筛选',
     sourceLanguages: '可用语言包括',
     checked: '核对日期',
     results: '显示 {shown} 条，共 {total} 条资源',
@@ -88,9 +122,16 @@ const copy = {
 }
 
 const catalog = await loadCatalog()
+for (const locale of ['prs', 'ps']) {
+  copy[locale] = await loadTranslation(locale)
+}
+const assetVersions = Object.fromEntries(await Promise.all(['style.css', 'directory.js'].map(async file => {
+  const content = await readFile(new URL(`docs/assets/${file}`, root))
+  return [file, createHash('sha256').update(content).digest('hex').slice(0, 12)]
+})))
 const check = process.argv.includes('--check')
-for (const locale of ['en', 'zh']) {
-  const folder = new URL(locale === 'en' ? 'docs/' : 'docs/zh/', root)
+for (const locale of localeIds) {
+  const folder = new URL(`docs/${locales[locale].path}`, root)
   const target = new URL('index.html', folder)
   const page = renderPage(locale)
   if (check) {
@@ -103,7 +144,7 @@ for (const locale of ['en', 'zh']) {
     await writeFile(target, page)
   }
 }
-console.log(`${check ? 'Checked' : 'Built'} both languages with ${catalog.length} resources.`)
+console.log(`${check ? 'Checked' : 'Built'} ${localeIds.length} languages with ${catalog.length} resources each.`)
 
 async function loadCatalog() {
   const dataFolder = new URL('data/', root)
@@ -123,8 +164,15 @@ async function loadCatalog() {
     }
     if (!Object.hasOwn(categories, category)) throw new Error(`Invalid category for ${id}`)
     const destination = new URL(url)
+    for (const [locale, value] of Object.entries(entry.localizedUrls ?? {})) {
+      const alternate = new URL(value)
+      if (!localeIds.includes(locale) || !entry.languages?.includes(locale) ||
+          alternate.origin !== destination.origin || alternate.username || alternate.password) {
+        throw new Error(`Invalid ${locale} destination for ${id}`)
+      }
+    }
     if (destination.protocol !== 'https:' || destination.username || destination.password || urls.has(destination.href)) {
-      throw new Error(`Invalid or duplicate destination for ${id}`)
+      throw new Error(`Invalid or duplicate primary destination for ${id}`)
     }
     const date = new Date(checked)
     if (!/^\d{4}-\d{2}-\d{2}$/.test(checked) || !Number.isFinite(+date) || date.toISOString().slice(0, 10) !== checked) {
@@ -136,11 +184,7 @@ async function loadCatalog() {
       throw new Error(`Invalid resource languages for ${id}`)
     }
     for (const locale of ['en', 'zh']) {
-      for (const field of ['name', 'summary', 'scope', 'action']) {
-        if (typeof entry[locale]?.[field] !== 'string' || !entry[locale][field].trim()) {
-          throw new Error(`Missing ${locale}.${field} on ${id}`)
-        }
-      }
+      validateEntryCopy(locale, id, entry[locale])
     }
     ids.add(id)
     urls.add(destination.href)
@@ -152,29 +196,89 @@ async function loadCatalog() {
   return records
 }
 
+async function loadTranslation(locale) {
+  const text = JSON.parse(await readFile(new URL(`data/locales/${locale}.json`, root), 'utf8'))
+  const expectedKeys = [...Object.keys(copy.en), 'translationNote']
+  for (const field of expectedKeys) {
+    if (!hasText(text[field])) throw new Error(`Missing ${locale}.${field}`)
+  }
+  if (!text.results.includes('{shown}') || !text.results.includes('{total}')) {
+    throw new Error(`Invalid ${locale} result count template`)
+  }
+  for (const id of Object.keys(categories)) {
+    const category = text.categories?.[id]
+    if (!Array.isArray(category) || category.length !== 3 || !category.every(hasText)) {
+      throw new Error(`Missing ${locale} category copy for ${id}`)
+    }
+  }
+  for (const language of Object.keys(languages)) {
+    if (!hasText(text.languages?.[language])) throw new Error(`Missing ${locale} language label for ${language}`)
+  }
+  for (const { id } of catalog) validateEntryCopy(locale, id, text.entries?.[id])
+  for (const id of Object.keys(text.entries)) {
+    if (!catalog.some(entry => entry.id === id)) throw new Error(`Unknown ${locale} entry ${id}`)
+  }
+  return text
+}
+
+function validateEntryCopy(locale, id, entry) {
+  for (const field of ['name', 'summary', 'scope', 'action']) {
+    if (!hasText(entry?.[field])) throw new Error(`Missing ${locale}.${field} on ${id}`)
+  }
+}
+
+function hasText(value) {
+  return typeof value === 'string' && value.trim() !== ''
+}
+
+function categoryCopy(locale, id) {
+  return categories[id][locale] ?? copy[locale].categories[id]
+}
+
+function languageLabel(locale, language) {
+  return copy[locale].languages?.[language] ?? languages[language][locale === 'zh' ? 1 : 0]
+}
+
 function renderPage(locale) {
   const text = copy[locale]
-  const chinese = locale === 'zh'
-  const langIndex = chinese ? 1 : 0
-  const languageTag = chinese ? 'zh-Hans' : 'en'
-  const assets = chinese ? '../assets/' : './assets/'
-  const sections = Object.entries(categories).map(([id, names]) => `
-        <section class="category" id="${id}" data-category="${id}" aria-labelledby="${id}-heading">
+  const { path, language, direction } = locales[locale]
+  const parent = path ? '../' : './'
+  const assets = `${parent}assets/`
+  const alternates = localeIds.map(code =>
+    `<link rel="alternate" hreflang="${locales[code].language}" href="${baseUrl}${locales[code].path}">`).join('\n  ')
+  const languageLinks = localeIds.map(code => {
+    const option = locales[code]
+    const current = code === locale ? ' aria-current="page"' : ''
+    return `<a href="${parent}${option.path}" lang="${option.language}" hreflang="${option.language}"${current}>${option.label}</a>`
+  }).join('\n        ')
+  const quickLinks = Object.keys(categories).map(id => {
+    const [name, , caption] = categoryCopy(locale, id)
+    return `<a class="quick-link tone-${id}" href="#${id}" data-category-jump>
+          <span class="category-mark" aria-hidden="true">${categories[id].symbol}</span>
+          <span class="quick-link-text"><strong>${html(name)}</strong><small>${html(caption)}</small></span>
+        </a>`
+  }).join('\n        ')
+  const sections = Object.keys(categories).map(id => {
+    const [name, description] = categoryCopy(locale, id)
+    return `
+        <section class="category tone-${id}" id="${id}" data-category="${id}" aria-labelledby="${id}-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">${categories[id].symbol}</div>
             <div>
-              <h3 id="${id}-heading">${html(names[langIndex])}</h3>
-              <p>${html(names[langIndex + 2])}</p>
+              <h3 id="${id}-heading">${html(name)}</h3>
+              <p>${html(description)}</p>
             </div>
           </div>
           <div class="card-grid">
-            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale, langIndex)).join('\n            ')}
+            ${catalog.filter(entry => entry.category === id).map(entry => renderCard(entry, locale)).join('\n            ')}
           </div>
-        </section>`).join('\n')
-  const buttons = Object.entries(categories).map(([id, names]) =>
-    `<button type="button" data-filter="${id}" aria-pressed="false">${html(names[langIndex])}</button>`).join('\n              ')
+        </section>`
+  }).join('\n')
+  const options = Object.keys(categories).map(id =>
+    `<option value="${id}">${html(categoryCopy(locale, id)[0])}</option>`).join('\n              ')
+  const translationNote = text.translationNote ? `\n        <p>${html(text.translationNote)}</p>` : ''
   return `<!doctype html>
-<html lang="${languageTag}">
+<html lang="${language}" dir="${direction}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -183,12 +287,21 @@ function renderPage(locale) {
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="theme-color" content="#fbf8f3">
   <title>${html(text.title)}</title>
-  <link rel="canonical" href="${baseUrl}${chinese ? 'zh/' : ''}">
-  <link rel="alternate" hreflang="en" href="${baseUrl}">
-  <link rel="alternate" hreflang="zh-Hans" href="${baseUrl}zh/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${html(text.title)}">
+  <meta property="og:description" content="${html(text.description)}">
+  <meta property="og:url" content="${baseUrl}${path}">
+  <meta property="og:image" content="${baseUrl}assets/site-preview.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Afghan Women Resource Guide homepage with six resource categories">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="${baseUrl}${path}">
+  ${alternates}
+  <link rel="alternate" hreflang="x-default" href="${baseUrl}">
   <link rel="icon" type="image/png" href="${assets}icon.png">
-  <link rel="stylesheet" href="${assets}style.css">
-  <script src="${assets}directory.js" defer></script>
+  <link rel="stylesheet" href="${assets}style.css?v=${assetVersions['style.css']}">
+  <script src="${assets}directory.js?v=${assetVersions['directory.js']}" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#directory">${html(text.skip)}</a>
@@ -199,8 +312,7 @@ function renderPage(locale) {
         <span class="brand-text"><strong>${html(text.brand)}</strong><small>${html(text.brandSubtitle)}</small></span>
       </a>
       <nav class="language-switch" aria-label="${html(text.languageSelection)}">
-        <a href="${chinese ? '../' : './'}" lang="en" hreflang="en"${chinese ? '' : ' aria-current="page"'}>English</a>
-        <a href="${chinese ? './' : './zh/'}" lang="zh-Hans" hreflang="zh-Hans"${chinese ? ' aria-current="page"' : ''}>简体中文</a>
+        ${languageLinks}
       </nav>
     </div>
   </header>
@@ -210,13 +322,17 @@ function renderPage(locale) {
         <h1>${html(text.heroStart)}<br><em>${html(text.heroEnd)}</em></h1>
         <p>${html(text.heroText)}</p>
         <div class="hero-actions">
-          <a class="primary-action" href="#directory">${html(text.browse)}</a>
-          <a class="secondary-action" href="#help">${html(text.help)}</a>
+          <a class="primary-action" href="#help" data-category-jump>${html(text.help)}</a>
+          <a class="secondary-action" href="#donate" data-category-jump>${html(text.support)}</a>
         </div>
       </div>
-      <div class="hero-image" aria-hidden="true">
-        <img src="${assets}cover.jpg" alt="" width="1080" height="720" fetchpriority="high">
-      </div>
+      <div class="hero-image" aria-hidden="true"></div>
+    </div>
+    <div class="shell quick-access">
+      <h2 id="quick-heading">${html(text.browse)}</h2>
+      <nav class="quick-links" aria-labelledby="quick-heading">
+        ${quickLinks}
+      </nav>
     </div>
     <div class="directory-band">
       <div class="shell directory" id="directory" tabindex="-1">
@@ -228,14 +344,17 @@ function renderPage(locale) {
           <div class="search" data-controls hidden>
             <label class="sr-only" for="resource-search">${html(text.search)}</label>
             <span class="search-icon" aria-hidden="true"></span>
-            <input id="resource-search" type="search" placeholder="${html(text.placeholder)}" autocomplete="off" spellcheck="false">
+            <input id="resource-search" type="search" dir="auto" placeholder="${html(text.placeholder)}" autocomplete="off" spellcheck="false">
             <button type="button" class="clear-search" data-clear aria-label="${html(text.clear)}" hidden>×</button>
           </div>
         </div>
         <div class="filter-bar" data-controls hidden>
-          <div class="filters" role="group" aria-label="${html(text.categories)}">
-            <button type="button" data-filter="all" aria-pressed="true">${html(text.all)}</button>
-            ${buttons}
+          <div class="filter-field">
+            <label class="sr-only" for="category-filter">${html(text.categoriesLabel)}</label>
+            <select id="category-filter">
+              <option value="all">${html(text.all)}</option>
+              ${options}
+            </select>
           </div>
           <p class="results" role="status" data-format="${html(text.results)}"></p>
         </div>
@@ -250,7 +369,7 @@ function renderPage(locale) {
     <div class="shell footer-inner">
       <div>
         <h2>${html(text.about)}</h2>
-        <p>${html(text.aboutText)}</p>
+        <p>${html(text.aboutText)}</p>${translationNote}
         <a href="${repoUrl}" rel="noreferrer">${html(text.source)}</a>
       </div>
       <div>
@@ -264,31 +383,33 @@ function renderPage(locale) {
 `
 }
 
-function renderCard(entry, locale, langIndex) {
+function renderCard(entry, locale) {
   const text = copy[locale]
-  const item = entry[locale]
-  const destination = new URL(entry.url)
+  const item = entry[locale] ?? text.entries[entry.id]
+  const destination = new URL(entry.localizedUrls?.[locale] ?? entry.url)
   const host = destination.hostname.replace(/^www\./, '')
-  const labels = entry.languages.map(language => languages[language][langIndex]).join(locale === 'en' ? ', ' : '、')
-  const date = new Intl.DateTimeFormat(locale === 'en' ? 'en' : 'zh-CN', {
-    dateStyle: 'medium', timeZone: 'UTC',
+  const { language, separator } = locales[locale]
+  const labels = entry.languages.map(code => languageLabel(locale, code)).join(separator)
+  const date = new Intl.DateTimeFormat(language, {
+    dateStyle: 'medium', timeZone: 'UTC', calendar: 'gregory',
   }).format(new Date(entry.checked))
   const searchText = [
-    ...Object.values(entry.en), ...Object.values(entry.zh), host,
-    ...categories[entry.category].slice(0, 2),
-    ...entry.languages.flatMap(language => languages[language]),
+    ...new Set([item, entry.en, entry.zh].flatMap(translation => Object.values(translation))),
+    host,
+    ...categoryCopy(locale, entry.category),
+    ...entry.languages.flatMap(code => [languageLabel(locale, code), languages[code][0]]),
   ].join(' ')
 
   return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}">
               <div class="card-body">
                 <p class="card-scope">${html(item.scope)}</p>
-                <h4>${html(item.name)}</h4>
+                <h4 dir="auto">${html(item.name)}</h4>
                 <p class="card-summary">${html(item.summary)}</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">${html(text.sourceLanguages)} · ${html(labels)}<br>${html(text.checked)} · <time datetime="${entry.checked}">${html(date)}</time></p>
                 <a href="${html(destination.href)}" rel="noreferrer" aria-label="${html(`${item.action} · ${item.name}`)}">
-                  <span>${html(item.action)}</span><small>${html(host)}</small>
+                  <span>${html(item.action)}</span><small><bdi>${html(host)}</bdi></small>
                 </a>
               </div>
             </article>`

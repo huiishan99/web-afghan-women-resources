@@ -1,19 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A bilingual directory of official resources for Afghan women and girls and for people who want to support them.">
+  <meta name="description" content="Find help, donate, volunteer, learn, and read Afghan-led reporting. A four-language directory of official links for Afghan women and girls.">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="theme-color" content="#fbf8f3">
   <title>Afghan Women Resource Guide</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Afghan Women Resource Guide">
+  <meta property="og:description" content="Find help, donate, volunteer, learn, and read Afghan-led reporting. A four-language directory of official links for Afghan women and girls.">
+  <meta property="og:url" content="https://huiishan99.github.io/web-afghan-women-resources/">
+  <meta property="og:image" content="https://huiishan99.github.io/web-afghan-women-resources/assets/site-preview.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Afghan Women Resource Guide homepage with six resource categories">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://huiishan99.github.io/web-afghan-women-resources/">
   <link rel="alternate" hreflang="en" href="https://huiishan99.github.io/web-afghan-women-resources/">
   <link rel="alternate" hreflang="zh-Hans" href="https://huiishan99.github.io/web-afghan-women-resources/zh/">
+  <link rel="alternate" hreflang="fa-AF" href="https://huiishan99.github.io/web-afghan-women-resources/dari/">
+  <link rel="alternate" hreflang="ps" href="https://huiishan99.github.io/web-afghan-women-resources/pashto/">
+  <link rel="alternate" hreflang="x-default" href="https://huiishan99.github.io/web-afghan-women-resources/">
   <link rel="icon" type="image/png" href="./assets/icon.png">
-  <link rel="stylesheet" href="./assets/style.css">
-  <script src="./assets/directory.js" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=18c4db8ded00">
+  <script src="./assets/directory.js?v=edb407b7b5aa" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#directory">Skip to resources</a>
@@ -26,22 +38,51 @@
       <nav class="language-switch" aria-label="Site language">
         <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
         <a href="./zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="./dari/" lang="fa-AF" hreflang="fa-AF">دری</a>
+        <a href="./pashto/" lang="ps" hreflang="ps">پښتو</a>
       </nav>
     </div>
   </header>
   <main>
     <div class="shell hero">
       <div class="hero-content">
-        <h1>A guide to supporting<br><em>Afghan women.</em></h1>
-        <p>Find places to give, ways to volunteer, and resources for Afghan women and girls. Read Afghan-led reporting and go directly to the organizations behind the work.</p>
+        <h1>Support Afghan<br><em>women and girls.</em></h1>
+        <p>Find help, give, or volunteer. Browse free learning resources and Afghan-led news.</p>
         <div class="hero-actions">
-          <a class="primary-action" href="#directory">Browse resources</a>
-          <a class="secondary-action" href="#help">Find help</a>
+          <a class="primary-action" href="#help" data-category-jump>Find help</a>
+          <a class="secondary-action" href="#donate" data-category-jump>See donation options</a>
         </div>
       </div>
-      <div class="hero-image" aria-hidden="true">
-        <img src="./assets/cover.jpg" alt="" width="1080" height="720" fetchpriority="high">
-      </div>
+      <div class="hero-image" aria-hidden="true"></div>
+    </div>
+    <div class="shell quick-access">
+      <h2 id="quick-heading">Explore by category</h2>
+      <nav class="quick-links" aria-labelledby="quick-heading">
+        <a class="quick-link tone-help" href="#help" data-category-jump>
+          <span class="category-mark" aria-hidden="true">+</span>
+          <span class="quick-link-text"><strong>Get help</strong><small>Services and hotlines</small></span>
+        </a>
+        <a class="quick-link tone-donate" href="#donate" data-category-jump>
+          <span class="category-mark" aria-hidden="true">♡</span>
+          <span class="quick-link-text"><strong>Donate</strong><small>Official giving pages</small></span>
+        </a>
+        <a class="quick-link tone-volunteer" href="#volunteer" data-category-jump>
+          <span class="category-mark" aria-hidden="true">✋︎</span>
+          <span class="quick-link-text"><strong>Volunteer</strong><small>Find a role</small></span>
+        </a>
+        <a class="quick-link tone-learn" href="#learn" data-category-jump>
+          <span class="category-mark" aria-hidden="true">📖︎</span>
+          <span class="quick-link-text"><strong>Education</strong><small>Courses and libraries</small></span>
+        </a>
+        <a class="quick-link tone-news" href="#news" data-category-jump>
+          <span class="category-mark" aria-hidden="true">▤</span>
+          <span class="quick-link-text"><strong>News</strong><small>Afghan-led coverage</small></span>
+        </a>
+        <a class="quick-link tone-information" href="#information" data-category-jump>
+          <span class="category-mark" aria-hidden="true">ⓘ</span>
+          <span class="quick-link-text"><strong>Information</strong><small>Radio and reports</small></span>
+        </a>
+      </nav>
     </div>
     <div class="directory-band">
       <div class="shell directory" id="directory" tabindex="-1">
@@ -53,19 +94,22 @@
           <div class="search" data-controls hidden>
             <label class="sr-only" for="resource-search">Search resources</label>
             <span class="search-icon" aria-hidden="true"></span>
-            <input id="resource-search" type="search" placeholder="Search, e.g. Dari or education" autocomplete="off" spellcheck="false">
+            <input id="resource-search" type="search" dir="auto" placeholder="Search, e.g. Dari or education" autocomplete="off" spellcheck="false">
             <button type="button" class="clear-search" data-clear aria-label="Clear search" hidden>×</button>
           </div>
         </div>
         <div class="filter-bar" data-controls hidden>
-          <div class="filters" role="group" aria-label="Filter by category">
-            <button type="button" data-filter="all" aria-pressed="true">All resources</button>
-            <button type="button" data-filter="help" aria-pressed="false">Get help</button>
-              <button type="button" data-filter="donate" aria-pressed="false">Donate</button>
-              <button type="button" data-filter="volunteer" aria-pressed="false">Volunteer</button>
-              <button type="button" data-filter="news" aria-pressed="false">News</button>
-              <button type="button" data-filter="information" aria-pressed="false">Information</button>
-              <button type="button" data-filter="learn" aria-pressed="false">Education</button>
+          <div class="filter-field">
+            <label class="sr-only" for="category-filter">Filter by category</label>
+            <select id="category-filter">
+              <option value="all">All resources</option>
+              <option value="help">Get help</option>
+              <option value="donate">Donate</option>
+              <option value="volunteer">Volunteer</option>
+              <option value="learn">Education</option>
+              <option value="news">News</option>
+              <option value="information">Information</option>
+            </select>
           </div>
           <p class="results" role="status" data-format="{shown} of {total} resources"></p>
         </div>
@@ -73,319 +117,319 @@
           <p>No resources match your search.</p>
           <button type="button" data-reset>Reset filters</button>
         </div>
-        <section class="category" id="help" data-category="help" aria-labelledby="help-heading">
+        <section class="category tone-help" id="help" data-category="help" aria-labelledby="help-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">+</div>
             <div>
               <h3 id="help-heading">Get help</h3>
-              <p>Humanitarian information and support, by location.</p>
+              <p>Humanitarian and community support by location.</p>
             </div>
           </div>
           <div class="card-grid">
-            <article class="card" id="resource-awaaz-afghanistan" data-search="Awaaz Afghanistan Call 410 from within Afghanistan for free, confidential information about humanitarian services and possible referrals. The hotline has female and male operators. Within Afghanistan See hotline details Awaaz 阿富汗人道援助热线 在阿富汗境内拨打 410，可免费、保密地咨询人道援助服务，并了解可获得的转介。热线有女性和男性接线员。 阿富汗境内 查看热线详情 awaazaf.org Get help 寻求帮助 English 英语 Dari 达里语 Pashto 普什图语 Urdu 乌尔都语 Arabic 阿拉伯语">
+            <article class="card" id="resource-awaaz-afghanistan" data-search="Awaaz Afghanistan Call 410 from within Afghanistan for free, confidential information about humanitarian services and possible referrals. The hotline has female and male operators. Within Afghanistan See hotline details Awaaz 阿富汗人道援助热线 在阿富汗境内拨打 410，可免费、保密地咨询人道援助服务，并了解可获得的转介。热线有女性和男性接线员。 阿富汗境内 查看热线详情 awaazaf.org Get help Humanitarian and community support by location. Services and hotlines English English Dari Dari Pashto Pashto Urdu Urdu Arabic Arabic">
               <div class="card-body">
                 <p class="card-scope">Within Afghanistan</p>
-                <h4>Awaaz Afghanistan</h4>
+                <h4 dir="auto">Awaaz Afghanistan</h4>
                 <p class="card-summary">Call 410 from within Afghanistan for free, confidential information about humanitarian services and possible referrals. The hotline has female and male operators.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Dari, Pashto, Urdu, Arabic<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://awaazaf.org/HowWeWork/Helpline410" rel="noreferrer" aria-label="See hotline details · Awaaz Afghanistan">
-                  <span>See hotline details</span><small>awaazaf.org</small>
+                  <span>See hotline details</span><small><bdi>awaazaf.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-unhcr-afghanistan-protection" data-search="UNHCR Afghanistan Protection Support Find ways to reach UNHCR in Afghanistan about violence, threats, forced marriage or concerns for a child&#39;s safety. The page has Dari and Pashto versions. Within Afghanistan Find protection contacts 联合国难民署阿富汗保护援助 在阿富汗境内遭遇暴力、威胁、强迫婚姻，或担心儿童安全时，可在此查找联合国难民署的联系方式。页面提供达里语和普什图语版本。 阿富汗境内 查看求助方式 help.unhcr.org Get help 寻求帮助 English 英语 Dari 达里语 Pashto 普什图语">
+            <article class="card" id="resource-unhcr-afghanistan-protection" data-search="UNHCR Afghanistan Protection Support Find ways to reach UNHCR in Afghanistan about violence, threats, forced marriage or concerns for a child&#39;s safety. The page has Dari and Pashto versions. Within Afghanistan Find protection contacts 联合国难民署阿富汗保护援助 在阿富汗境内遭遇暴力、威胁、强迫婚姻，或担心儿童安全时，可在此查找联合国难民署的联系方式。页面提供达里语和普什图语版本。 阿富汗境内 查看求助方式 help.unhcr.org Get help Humanitarian and community support by location. Services and hotlines English English Dari Dari Pashto Pashto">
               <div class="card-body">
                 <p class="card-scope">Within Afghanistan</p>
-                <h4>UNHCR Afghanistan Protection Support</h4>
+                <h4 dir="auto">UNHCR Afghanistan Protection Support</h4>
                 <p class="card-summary">Find ways to reach UNHCR in Afghanistan about violence, threats, forced marriage or concerns for a child&#39;s safety. The page has Dari and Pashto versions.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/" rel="noreferrer" aria-label="Find protection contacts · UNHCR Afghanistan Protection Support">
-                  <span>Find protection contacts</span><small>help.unhcr.org</small>
+                  <span>Find protection contacts</span><small><bdi>help.unhcr.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-unhcr-help-by-country" data-search="UNHCR Help by Country Choose the country you are in to find local information about asylum, legal help and other refugee services. Services and languages vary by country. Refugees and asylum seekers worldwide Find your country 联合国难民署各国求助指南 选择你目前所在的国家，查询当地的庇护程序、法律援助及其他难民服务。服务内容与可用语言因国家而异。 全球难民及寻求庇护者 查找所在国家 help.unhcr.org Get help 寻求帮助 English 英语 Arabic 阿拉伯语 French 法语 Spanish 西班牙语">
+            <article class="card" id="resource-unhcr-help-by-country" data-search="UNHCR Help by Country Choose the country you are in to find local information about asylum, legal help and other refugee services. Services and languages vary by country. Refugees and asylum seekers worldwide Find your country 联合国难民署各国求助指南 选择你目前所在的国家，查询当地的庇护程序、法律援助及其他难民服务。服务内容与可用语言因国家而异。 全球难民及寻求庇护者 查找所在国家 help.unhcr.org Get help Humanitarian and community support by location. Services and hotlines English English Arabic Arabic French French Spanish Spanish">
               <div class="card-body">
                 <p class="card-scope">Refugees and asylum seekers worldwide</p>
-                <h4>UNHCR Help by Country</h4>
+                <h4 dir="auto">UNHCR Help by Country</h4>
                 <p class="card-summary">Choose the country you are in to find local information about asylum, legal help and other refugee services. Services and languages vary by country.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Arabic, French, Spanish<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://help.unhcr.org/" rel="noreferrer" aria-label="Find your country · UNHCR Help by Country">
-                  <span>Find your country</span><small>help.unhcr.org</small>
+                  <span>Find your country</span><small><bdi>help.unhcr.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-access-now-helpline" data-search="Access Now Digital Security Helpline Free 24/7 technical help with digital threats for eligible activists, journalists and human rights defenders, including help securing accounts or devices. Worldwide · Civil society at risk See how to get help Access Now 数字安全求助服务 为符合条件的社会活动人士、记者和人权捍卫者提供全天候免费技术支持，帮助应对数字威胁并保护账号和设备。 全球面临风险的公民社会人士 了解如何求助 accessnow.org Get help 寻求帮助 English 英语 Arabic 阿拉伯语">
+            <article class="card" id="resource-access-now-helpline" data-search="Access Now Digital Security Helpline Free 24/7 technical help with digital threats for eligible activists, journalists and human rights defenders, including help securing accounts or devices. Worldwide · Civil society at risk See how to get help Access Now 数字安全求助服务 为符合条件的社会活动人士、记者和人权捍卫者提供全天候免费技术支持，帮助应对数字威胁并保护账号和设备。 全球面临风险的公民社会人士 了解如何求助 accessnow.org Get help Humanitarian and community support by location. Services and hotlines English English Arabic Arabic">
               <div class="card-body">
                 <p class="card-scope">Worldwide · Civil society at risk</p>
-                <h4>Access Now Digital Security Helpline</h4>
+                <h4 dir="auto">Access Now Digital Security Helpline</h4>
                 <p class="card-summary">Free 24/7 technical help with digital threats for eligible activists, journalists and human rights defenders, including help securing accounts or devices.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Arabic<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://www.accessnow.org/help/" rel="noreferrer" aria-label="See how to get help · Access Now Digital Security Helpline">
-                  <span>See how to get help</span><small>accessnow.org</small>
+                  <span>See how to get help</span><small><bdi>accessnow.org</bdi></small>
                 </a>
               </div>
             </article>
           </div>
         </section>
 
-        <section class="category" id="donate" data-category="donate" aria-labelledby="donate-heading">
+        <section class="category tone-donate" id="donate" data-category="donate" aria-labelledby="donate-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">♡</div>
             <div>
               <h3 id="donate-heading">Donate</h3>
               <p>Give through the organizations that run the programs.</p>
             </div>
           </div>
           <div class="card-grid">
-            <article class="card" id="resource-afghanaid-donate" data-search="Afghanaid This general appeal supports aid and long-term livelihoods across Afghanistan. Afghanaid’s work includes skills training, literacy classes and peer support groups for women. Community aid in Afghanistan See giving options Afghanaid 阿富汗援助募捐 这项综合募捐用于阿富汗境内的援助和长期生计项目。Afghanaid 的工作包括为女性提供技能培训、识字课程和互助小组。 支持阿富汗境内社区 查看捐款方式 afghanaid.org.uk Donate 捐款 English 英语">
+            <article class="card" id="resource-afghanaid-donate" data-search="Afghanaid This general appeal supports aid and long-term livelihoods across Afghanistan. Afghanaid’s work includes skills training, literacy classes and peer support groups for women. Community aid in Afghanistan See giving options Afghanaid 阿富汗援助募捐 这项综合募捐用于阿富汗境内的援助和长期生计项目。Afghanaid 的工作包括为女性提供技能培训、识字课程和互助小组。 支持阿富汗境内社区 查看捐款方式 afghanaid.org.uk Donate Give through the organizations that run the programs. Official giving pages English English">
               <div class="card-body">
                 <p class="card-scope">Community aid in Afghanistan</p>
-                <h4>Afghanaid</h4>
+                <h4 dir="auto">Afghanaid</h4>
                 <p class="card-summary">This general appeal supports aid and long-term livelihoods across Afghanistan. Afghanaid’s work includes skills training, literacy classes and peer support groups for women.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://www.afghanaid.org.uk/Appeal/donate" rel="noreferrer" aria-label="See giving options · Afghanaid">
-                  <span>See giving options</span><small>afghanaid.org.uk</small>
+                  <span>See giving options</span><small><bdi>afghanaid.org.uk</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-learn-afghan-donate" data-search="LEARN Afghan This women-led Afghan organization raises funds to support teachers and keep education accessible to girls inside Afghanistan. Girls’ education in Afghanistan Visit the donation page LEARN Afghan 女孩教育捐助 这家由阿富汗女性领导的机构筹集善款，用于支持教师，帮助阿富汗境内的女孩继续学习。 支持阿富汗境内女孩教育 前往捐款页面 learnafghan.org Donate 捐款 English 英语">
+            <article class="card" id="resource-learn-afghan-donate" data-search="LEARN Afghan This women-led Afghan organization raises funds to support teachers and keep education accessible to girls inside Afghanistan. Girls’ education in Afghanistan Visit the donation page LEARN Afghan 女孩教育捐助 这家由阿富汗女性领导的机构筹集善款，用于支持教师，帮助阿富汗境内的女孩继续学习。 支持阿富汗境内女孩教育 前往捐款页面 learnafghan.org Donate Give through the organizations that run the programs. Official giving pages English English">
               <div class="card-body">
                 <p class="card-scope">Girls’ education in Afghanistan</p>
-                <h4>LEARN Afghan</h4>
+                <h4 dir="auto">LEARN Afghan</h4>
                 <p class="card-summary">This women-led Afghan organization raises funds to support teachers and keep education accessible to girls inside Afghanistan.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://learnafghan.org/donate/" rel="noreferrer" aria-label="Visit the donation page · LEARN Afghan">
-                  <span>Visit the donation page</span><small>learnafghan.org</small>
+                  <span>Visit the donation page</span><small><bdi>learnafghan.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-women-for-afghan-women-donate" data-search="Women for Afghan Women Donations support this organization’s work with Afghan women, girls and families, including protection services in Afghanistan and legal aid in the United States. Programs in Afghanistan and the U.S. See giving options Women for Afghan Women 捐助 捐款支持该机构为阿富汗女性、女孩和家庭开展的工作，包括阿富汗境内的保护服务和美国的法律援助。 支持阿富汗和美国的项目 查看捐款方式 womenforafghanwomen.org Donate 捐款 English 英语">
+            <article class="card" id="resource-women-for-afghan-women-donate" data-search="Women for Afghan Women Donations support this organization’s work with Afghan women, girls and families, including protection services in Afghanistan and legal aid in the United States. Programs in Afghanistan and the U.S. See giving options Women for Afghan Women 捐助 捐款支持该机构为阿富汗女性、女孩和家庭开展的工作，包括阿富汗境内的保护服务和美国的法律援助。 支持阿富汗和美国的项目 查看捐款方式 womenforafghanwomen.org Donate Give through the organizations that run the programs. Official giving pages English English">
               <div class="card-body">
                 <p class="card-scope">Programs in Afghanistan and the U.S.</p>
-                <h4>Women for Afghan Women</h4>
+                <h4 dir="auto">Women for Afghan Women</h4>
                 <p class="card-summary">Donations support this organization’s work with Afghan women, girls and families, including protection services in Afghanistan and legal aid in the United States.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://womenforafghanwomen.org/" rel="noreferrer" aria-label="See giving options · Women for Afghan Women">
-                  <span>See giving options</span><small>womenforafghanwomen.org</small>
+                  <span>See giving options</span><small><bdi>womenforafghanwomen.org</bdi></small>
                 </a>
               </div>
             </article>
           </div>
         </section>
 
-        <section class="category" id="volunteer" data-category="volunteer" aria-labelledby="volunteer-heading">
+        <section class="category tone-volunteer" id="volunteer" data-category="volunteer" aria-labelledby="volunteer-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">✋︎</div>
             <div>
               <h3 id="volunteer-heading">Volunteer</h3>
               <p>Contribute your time, language skills, or expertise.</p>
             </div>
           </div>
           <div class="card-grid">
-            <article class="card" id="resource-victory-afghanistan-volunteer" data-search="Victory Afghanistan Apply to teach English online to Afghan girls and women. The role requires strong English, reliable internet and about four hours a week during a 16-week term. Remote · English teaching View volunteer roles Victory Afghanistan 申请为阿富汗女孩和女性在线教授英语。志愿者需熟练使用英语、具备稳定网络，每期 16 周，每周投入约 4 小时。 远程 · 英语教学 查看志愿岗位 victoryafghanistan.org Volunteer 志愿服务 English 英语">
+            <article class="card" id="resource-victory-afghanistan-volunteer" data-search="Victory Afghanistan Apply to teach English online to Afghan girls and women. The role requires strong English, reliable internet and about four hours a week during a 16-week term. Remote · English teaching View volunteer roles 申请为阿富汗女孩和女性在线教授英语。志愿者需熟练使用英语、具备稳定网络，每期 16 周，每周投入约 4 小时。 远程 · 英语教学 查看志愿岗位 victoryafghanistan.org Volunteer Contribute your time, language skills, or expertise. Find a role English English">
               <div class="card-body">
                 <p class="card-scope">Remote · English teaching</p>
-                <h4>Victory Afghanistan</h4>
+                <h4 dir="auto">Victory Afghanistan</h4>
                 <p class="card-summary">Apply to teach English online to Afghan girls and women. The role requires strong English, reliable internet and about four hours a week during a 16-week term.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://www.victoryafghanistan.org/team" rel="noreferrer" aria-label="View volunteer roles · Victory Afghanistan">
-                  <span>View volunteer roles</span><small>victoryafghanistan.org</small>
+                  <span>View volunteer roles</span><small><bdi>victoryafghanistan.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-women-for-afghan-women-volunteer" data-search="Women for Afghan Women Submit the volunteer interest form to offer English tutoring, career support or other skills to community programs for Afghan women, girls and families. New York City and Alexandria, Virginia, USA See ways to volunteer Women for Afghan Women 通过志愿者意向表报名，为服务阿富汗女性、女孩及其家庭的社区项目提供英语辅导、就业支持或其他技能。 美国纽约市及弗吉尼亚州亚历山德里亚 查看志愿方式 womenforafghanwomen.org Volunteer 志愿服务 English 英语">
+            <article class="card" id="resource-women-for-afghan-women-volunteer" data-search="Women for Afghan Women Submit the volunteer interest form to offer English tutoring, career support or other skills to community programs for Afghan women, girls and families. New York City and Alexandria, Virginia, USA See ways to volunteer 通过志愿者意向表报名，为服务阿富汗女性、女孩及其家庭的社区项目提供英语辅导、就业支持或其他技能。 美国纽约市及弗吉尼亚州亚历山德里亚 查看志愿方式 womenforafghanwomen.org Volunteer Contribute your time, language skills, or expertise. Find a role English English">
               <div class="card-body">
                 <p class="card-scope">New York City and Alexandria, Virginia, USA</p>
-                <h4>Women for Afghan Women</h4>
+                <h4 dir="auto">Women for Afghan Women</h4>
                 <p class="card-summary">Submit the volunteer interest form to offer English tutoring, career support or other skills to community programs for Afghan women, girls and families.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://womenforafghanwomen.org/volunteer-opportunities/" rel="noreferrer" aria-label="See ways to volunteer · Women for Afghan Women">
-                  <span>See ways to volunteer</span><small>womenforafghanwomen.org</small>
+                  <span>See ways to volunteer</span><small><bdi>womenforafghanwomen.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-right-to-learn-translation" data-search="Right to Learn Afghanistan The Darakht-e Danesh Library lists a volunteer translation role for applicants fluent in English and at least one Afghan language. The official listings show which roles are accepting applications. Remote translation · worldwide Check current openings Right to Learn Afghanistan Darakht-e Danesh 图书馆招募教育资料翻译志愿者，要求熟练掌握英语及至少一种阿富汗语言。可在机构页面确认岗位是否仍接受申请。 全球 · 远程翻译 查看当前岗位 righttolearn.ca Volunteer 志愿服务 English 英语">
+            <article class="card" id="resource-right-to-learn-translation" data-search="Right to Learn Afghanistan The Darakht-e Danesh Library lists a volunteer translation role for applicants fluent in English and at least one Afghan language. The official listings show which roles are accepting applications. Remote translation · worldwide Check current openings Darakht-e Danesh 图书馆招募教育资料翻译志愿者，要求熟练掌握英语及至少一种阿富汗语言。可在机构页面确认岗位是否仍接受申请。 全球 · 远程翻译 查看当前岗位 righttolearn.ca Volunteer Contribute your time, language skills, or expertise. Find a role English English">
               <div class="card-body">
                 <p class="card-scope">Remote translation · worldwide</p>
-                <h4>Right to Learn Afghanistan</h4>
+                <h4 dir="auto">Right to Learn Afghanistan</h4>
                 <p class="card-summary">The Darakht-e Danesh Library lists a volunteer translation role for applicants fluent in English and at least one Afghan language. The official listings show which roles are accepting applications.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://righttolearn.ca/volunteer-opportunities/" rel="noreferrer" aria-label="Check current openings · Right to Learn Afghanistan">
-                  <span>Check current openings</span><small>righttolearn.ca</small>
+                  <span>Check current openings</span><small><bdi>righttolearn.ca</bdi></small>
                 </a>
               </div>
             </article>
           </div>
         </section>
 
-        <section class="category" id="news" data-category="news" aria-labelledby="news-heading">
+        <section class="category tone-learn" id="learn" data-category="learn" aria-labelledby="learn-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">📖︎</div>
+            <div>
+              <h3 id="learn-heading">Education</h3>
+              <p>Find courses and learning materials for Afghan women and girls.</p>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card" id="resource-solax" data-search="SOLAx Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access. Afghan girls worldwide Explore SOLAx courses SOLAx 在线课程 面向阿富汗女孩的免费七至十二年级自主学习课程。学习者需要智能手机和网络，并通过 WhatsApp 或 Telegram 注册。 全球阿富汗女孩 查看 SOLAx 课程 solax.org Education Find courses and learning materials for Afghan women and girls. Courses and libraries English English Dari Dari Pashto Pashto">
+              <div class="card-body">
+                <p class="card-scope">Afghan girls worldwide</p>
+                <h4 dir="auto">SOLAx</h4>
+                <p class="card-summary">Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access.</p>
+              </div>
+              <div class="card-footer">
+                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
+                <a href="https://www.solax.org/" rel="noreferrer" aria-label="Explore SOLAx courses · SOLAx">
+                  <span>Explore SOLAx courses</span><small><bdi>solax.org</bdi></small>
+                </a>
+              </div>
+            </article>
+            <article class="card" id="resource-begum-academy" data-search="Begum Academy Free video lessons covering Afghanistan&#39;s school curriculum for grades 7 to 12. Lessons are in Dari and Pashto, with offline access available through the mobile app. Online · Grades 7–12 Browse video lessons Begum Academy 免费中学课程 提供覆盖阿富汗七至十二年级课程的免费视频。课程使用达里语和普什图语，移动应用支持离线学习。 线上 · 七至十二年级 浏览视频课程 begum-academy.org Education Find courses and learning materials for Afghan women and girls. Courses and libraries English English Dari Dari Pashto Pashto">
+              <div class="card-body">
+                <p class="card-scope">Online · Grades 7–12</p>
+                <h4 dir="auto">Begum Academy</h4>
+                <p class="card-summary">Free video lessons covering Afghanistan&#39;s school curriculum for grades 7 to 12. Lessons are in Dari and Pashto, with offline access available through the mobile app.</p>
+              </div>
+              <div class="card-footer">
+                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
+                <a href="https://begum-academy.org/en/" rel="noreferrer" aria-label="Browse video lessons · Begum Academy">
+                  <span>Browse video lessons</span><small><bdi>begum-academy.org</bdi></small>
+                </a>
+              </div>
+            </article>
+            <article class="card" id="resource-darakht-e-danesh" data-search="Darakht-e Danesh Academi Right to Learn Afghanistan links to a free digital library and self-paced courses for Afghan learners. The linked courses include materials in Dari, Pashto and English. Online · Afghan learners Explore the learning resources Darakht-e Danesh 在线学习资源 Right to Learn Afghanistan 汇集了面向阿富汗学习者的免费数字图书馆和自主学习课程。课程资源涵盖达里语、普什图语和英语。 线上 · 阿富汗学习者 查看学习资源 righttolearn.ca Education Find courses and learning materials for Afghan women and girls. Courses and libraries English English Dari Dari Pashto Pashto">
+              <div class="card-body">
+                <p class="card-scope">Online · Afghan learners</p>
+                <h4 dir="auto">Darakht-e Danesh Academi</h4>
+                <p class="card-summary">Right to Learn Afghanistan links to a free digital library and self-paced courses for Afghan learners. The linked courses include materials in Dari, Pashto and English.</p>
+              </div>
+              <div class="card-footer">
+                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
+                <a href="https://righttolearn.ca/dda/" rel="noreferrer" aria-label="Explore the learning resources · Darakht-e Danesh Academi">
+                  <span>Explore the learning resources</span><small><bdi>righttolearn.ca</bdi></small>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="category tone-news" id="news" data-category="news" aria-labelledby="news-heading" tabindex="-1">
+          <div class="category-heading">
+            <div class="category-mark" aria-hidden="true">▤</div>
             <div>
               <h3 id="news-heading">News</h3>
               <p>Reporting from Afghan journalists and newsrooms.</p>
             </div>
           </div>
           <div class="card-grid">
-            <article class="card" id="resource-zan-times" data-search="Zan Times An Afghan women-led newsroom publishing investigations, interviews and first-person accounts about the rights and daily lives of women in Afghanistan and in exile. Afghanistan and diaspora Read Zan Times Zan Times 由阿富汗女性主导的新闻编辑室，发布调查、访谈与亲历叙述，记录阿富汗境内及流亡女性的权利和日常生活。 阿富汗境内与海外社群 阅读 Zan Times zantimes.com News 新闻 English 英语 Dari 达里语">
+            <article class="card" id="resource-zan-times" data-search="Zan Times An Afghan women-led newsroom publishing investigations, interviews and first-person accounts about the rights and daily lives of women in Afghanistan and in exile. Afghanistan and diaspora Read Zan Times 由阿富汗女性主导的新闻编辑室，发布调查、访谈与亲历叙述，记录阿富汗境内及流亡女性的权利和日常生活。 阿富汗境内与海外社群 阅读 Zan Times zantimes.com News Reporting from Afghan journalists and newsrooms. Afghan-led coverage English English Dari Dari">
               <div class="card-body">
                 <p class="card-scope">Afghanistan and diaspora</p>
-                <h4>Zan Times</h4>
+                <h4 dir="auto">Zan Times</h4>
                 <p class="card-summary">An Afghan women-led newsroom publishing investigations, interviews and first-person accounts about the rights and daily lives of women in Afghanistan and in exile.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Dari<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://zantimes.com/" rel="noreferrer" aria-label="Read Zan Times · Zan Times">
-                  <span>Read Zan Times</span><small>zantimes.com</small>
+                  <span>Read Zan Times</span><small><bdi>zantimes.com</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-rukhshana-media" data-search="Rukhshana Media Afghan women journalists report on issues such as access to education, employment and health care. The site links to its Dari and Pashto editions. Reporting on Afghan women Read the coverage Rukhshana Media 阿富汗女性记者报道女性接受教育、就业和就医的处境。网站提供达里语和普什图语版本入口。 聚焦阿富汗女性 阅读报道 rukhshana.com News 新闻 English 英语 Dari 达里语 Pashto 普什图语">
+            <article class="card" id="resource-rukhshana-media" data-search="Rukhshana Media Afghan women journalists report on issues such as access to education, employment and health care. The site links to its Dari and Pashto editions. Reporting on Afghan women Read the coverage 阿富汗女性记者报道女性接受教育、就业和就医的处境。网站提供达里语和普什图语版本入口。 聚焦阿富汗女性 阅读报道 rukhshana.com News Reporting from Afghan journalists and newsrooms. Afghan-led coverage English English Dari Dari Pashto Pashto">
               <div class="card-body">
                 <p class="card-scope">Reporting on Afghan women</p>
-                <h4>Rukhshana Media</h4>
+                <h4 dir="auto">Rukhshana Media</h4>
                 <p class="card-summary">Afghan women journalists report on issues such as access to education, employment and health care. The site links to its Dari and Pashto editions.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://rukhshana.com/en/" rel="noreferrer" aria-label="Read the coverage · Rukhshana Media">
-                  <span>Read the coverage</span><small>rukhshana.com</small>
+                  <span>Read the coverage</span><small><bdi>rukhshana.com</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-the-afghan-times" data-search="The Afghan Times An independent, women-led Afghan newspaper with English-language reporting and longer features centering women and children. Afghanistan and diaspora Read the newspaper The Afghan Times 由女性主导的阿富汗独立媒体，发布英文新闻和深度专题，关注女性和儿童的处境。 阿富汗境内与海外社群 阅读新闻与专题 theafghantimes.com News 新闻 English 英语">
+            <article class="card" id="resource-the-afghan-times" data-search="The Afghan Times An independent, women-led Afghan newspaper with English-language reporting and longer features centering women and children. Afghanistan and diaspora Read the newspaper 由女性主导的阿富汗独立媒体，发布英文新闻和深度专题，关注女性和儿童的处境。 阿富汗境内与海外社群 阅读新闻与专题 theafghantimes.com News Reporting from Afghan journalists and newsrooms. Afghan-led coverage English English">
               <div class="card-body">
                 <p class="card-scope">Afghanistan and diaspora</p>
-                <h4>The Afghan Times</h4>
+                <h4 dir="auto">The Afghan Times</h4>
                 <p class="card-summary">An independent, women-led Afghan newspaper with English-language reporting and longer features centering women and children.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://theafghantimes.com/" rel="noreferrer" aria-label="Read the newspaper · The Afghan Times">
-                  <span>Read the newspaper</span><small>theafghantimes.com</small>
+                  <span>Read the newspaper</span><small><bdi>theafghantimes.com</bdi></small>
                 </a>
               </div>
             </article>
           </div>
         </section>
 
-        <section class="category" id="information" data-category="information" aria-labelledby="information-heading">
+        <section class="category tone-information" id="information" data-category="information" aria-labelledby="information-heading" tabindex="-1">
           <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
+            <div class="category-mark" aria-hidden="true">ⓘ</div>
             <div>
               <h3 id="information-heading">Information</h3>
-              <p>Find research, monitoring, and advocacy resources.</p>
+              <p>Find broadcasts, research, and advocacy resources.</p>
             </div>
           </div>
           <div class="card-grid">
-            <article class="card" id="resource-radio-begum" data-search="Radio Begum Radio and online audio produced by Afghan women, including school lessons and health programs. The audio is in Dari and Pashto. Afghanistan · online listening Browse radio programs Radio Begum 电台 由阿富汗女性制作的广播及网络音频，涵盖学校课程与健康节目。音频使用达里语和普什图语。 阿富汗 · 可在线收听 浏览广播节目 begum.fm Information 信息渠道 English 英语 Dari 达里语 Pashto 普什图语">
+            <article class="card" id="resource-radio-begum" data-search="Radio Begum Radio and online audio produced by Afghan women, including school lessons and health programs. The audio is in Dari and Pashto. Afghanistan · online listening Browse radio programs Radio Begum 电台 由阿富汗女性制作的广播及网络音频，涵盖学校课程与健康节目。音频使用达里语和普什图语。 阿富汗 · 可在线收听 浏览广播节目 begum.fm Information Find broadcasts, research, and advocacy resources. Radio and reports English English Dari Dari Pashto Pashto">
               <div class="card-body">
                 <p class="card-scope">Afghanistan · online listening</p>
-                <h4>Radio Begum</h4>
+                <h4 dir="auto">Radio Begum</h4>
                 <p class="card-summary">Radio and online audio produced by Afghan women, including school lessons and health programs. The audio is in Dari and Pashto.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://www.begum.fm/" rel="noreferrer" aria-label="Browse radio programs · Radio Begum">
-                  <span>Browse radio programs</span><small>begum.fm</small>
+                  <span>Browse radio programs</span><small><bdi>begum.fm</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-un-women-afghanistan-data" data-search="UN Women Afghanistan Data Explore country-level gender indicators and see where data is missing. The fact sheet covers economic, social and political indicators, which have different reporting years. Afghanistan country data Explore the data 联合国妇女署阿富汗数据 查询阿富汗的性别相关指标及数据缺口。资料涵盖经济、社会和政治，各指标的数据年份有所不同。 阿富汗全国数据 查看数据 data.unwomen.org Information 信息渠道 English 英语">
+            <article class="card" id="resource-un-women-afghanistan-data" data-search="UN Women Afghanistan Data Explore country-level gender indicators and see where data is missing. The fact sheet covers economic, social and political indicators, which have different reporting years. Afghanistan country data Explore the data 联合国妇女署阿富汗数据 查询阿富汗的性别相关指标及数据缺口。资料涵盖经济、社会和政治，各指标的数据年份有所不同。 阿富汗全国数据 查看数据 data.unwomen.org Information Find broadcasts, research, and advocacy resources. Radio and reports English English">
               <div class="card-body">
                 <p class="card-scope">Afghanistan country data</p>
-                <h4>UN Women Afghanistan Data</h4>
+                <h4 dir="auto">UN Women Afghanistan Data</h4>
                 <p class="card-summary">Explore country-level gender indicators and see where data is missing. The fact sheet covers economic, social and political indicators, which have different reporting years.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://data.unwomen.org/country/afghanistan" rel="noreferrer" aria-label="Explore the data · UN Women Afghanistan Data">
-                  <span>Explore the data</span><small>data.unwomen.org</small>
+                  <span>Explore the data</span><small><bdi>data.unwomen.org</bdi></small>
                 </a>
               </div>
             </article>
-            <article class="card" id="resource-right-to-learn-advocacy" data-search="Right to Learn Advocacy Toolkit Find fact sheets, a higher education toolkit and campaign material for people advocating for Afghan girls’ and women’s right to education. Education advocacy resources Explore advocacy tools Right to Learn 教育倡议工具 查看专题资料、高等教育倡议工具和活动材料，了解如何为阿富汗女孩和女性的受教育权发声。 教育倡议资源 查看倡议工具 righttolearn.ca Information 信息渠道 English 英语">
+            <article class="card" id="resource-right-to-learn-advocacy" data-search="Right to Learn Advocacy Toolkit Find fact sheets, a higher education toolkit and campaign material for people advocating for Afghan girls’ and women’s right to education. Education advocacy resources Explore advocacy tools Right to Learn 教育倡议工具 查看专题资料、高等教育倡议工具和活动材料，了解如何为阿富汗女孩和女性的受教育权发声。 教育倡议资源 查看倡议工具 righttolearn.ca Information Find broadcasts, research, and advocacy resources. Radio and reports English English">
               <div class="card-body">
                 <p class="card-scope">Education advocacy resources</p>
-                <h4>Right to Learn Advocacy Toolkit</h4>
+                <h4 dir="auto">Right to Learn Advocacy Toolkit</h4>
                 <p class="card-summary">Find fact sheets, a higher education toolkit and campaign material for people advocating for Afghan girls’ and women’s right to education.</p>
               </div>
               <div class="card-footer">
                 <p class="card-meta">Languages include · English<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
                 <a href="https://righttolearn.ca/advocate-now/" rel="noreferrer" aria-label="Explore advocacy tools · Right to Learn Advocacy Toolkit">
-                  <span>Explore advocacy tools</span><small>righttolearn.ca</small>
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="category" id="learn" data-category="learn" aria-labelledby="learn-heading">
-          <div class="category-heading">
-            <div class="category-mark" aria-hidden="true"></div>
-            <div>
-              <h3 id="learn-heading">Education</h3>
-              <p>Explore courses and learning materials for Afghan women and girls.</p>
-            </div>
-          </div>
-          <div class="card-grid">
-            <article class="card" id="resource-solax" data-search="SOLAx Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access. Afghan girls worldwide Explore SOLAx courses SOLAx 在线课程 面向阿富汗女孩的免费七至十二年级自主学习课程。学习者需要智能手机和网络，并通过 WhatsApp 或 Telegram 注册。 全球阿富汗女孩 查看 SOLAx 课程 solax.org Education 教育资源 English 英语 Dari 达里语 Pashto 普什图语">
-              <div class="card-body">
-                <p class="card-scope">Afghan girls worldwide</p>
-                <h4>SOLAx</h4>
-                <p class="card-summary">Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access.</p>
-              </div>
-              <div class="card-footer">
-                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
-                <a href="https://www.solax.org/" rel="noreferrer" aria-label="Explore SOLAx courses · SOLAx">
-                  <span>Explore SOLAx courses</span><small>solax.org</small>
-                </a>
-              </div>
-            </article>
-            <article class="card" id="resource-begum-academy" data-search="Begum Academy Free video lessons covering Afghanistan&#39;s school curriculum for grades 7 to 12. Lessons are in Dari and Pashto, with offline access available through the mobile app. Online · Grades 7–12 Browse video lessons Begum Academy 免费中学课程 提供覆盖阿富汗七至十二年级课程的免费视频。课程使用达里语和普什图语，移动应用支持离线学习。 线上 · 七至十二年级 浏览视频课程 begum-academy.org Education 教育资源 English 英语 Dari 达里语 Pashto 普什图语">
-              <div class="card-body">
-                <p class="card-scope">Online · Grades 7–12</p>
-                <h4>Begum Academy</h4>
-                <p class="card-summary">Free video lessons covering Afghanistan&#39;s school curriculum for grades 7 to 12. Lessons are in Dari and Pashto, with offline access available through the mobile app.</p>
-              </div>
-              <div class="card-footer">
-                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
-                <a href="https://begum-academy.org/en/" rel="noreferrer" aria-label="Browse video lessons · Begum Academy">
-                  <span>Browse video lessons</span><small>begum-academy.org</small>
-                </a>
-              </div>
-            </article>
-            <article class="card" id="resource-darakht-e-danesh" data-search="Darakht-e Danesh Academi Right to Learn Afghanistan links to a free digital library and self-paced courses for Afghan learners. The linked courses include materials in Dari, Pashto and English. Online · Afghan learners Explore the learning resources Darakht-e Danesh 在线学习资源 Right to Learn Afghanistan 汇集了面向阿富汗学习者的免费数字图书馆和自主学习课程。课程资源涵盖达里语、普什图语和英语。 线上 · 阿富汗学习者 查看学习资源 righttolearn.ca Education 教育资源 English 英语 Dari 达里语 Pashto 普什图语">
-              <div class="card-body">
-                <p class="card-scope">Online · Afghan learners</p>
-                <h4>Darakht-e Danesh Academi</h4>
-                <p class="card-summary">Right to Learn Afghanistan links to a free digital library and self-paced courses for Afghan learners. The linked courses include materials in Dari, Pashto and English.</p>
-              </div>
-              <div class="card-footer">
-                <p class="card-meta">Languages include · English, Dari, Pashto<br>Checked · <time datetime="2026-11-29">Nov 29, 2026</time></p>
-                <a href="https://righttolearn.ca/dda/" rel="noreferrer" aria-label="Explore the learning resources · Darakht-e Danesh Academi">
-                  <span>Explore the learning resources</span><small>righttolearn.ca</small>
+                  <span>Explore advocacy tools</span><small><bdi>righttolearn.ca</bdi></small>
                 </a>
               </div>
             </article>
