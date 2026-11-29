@@ -172,7 +172,7 @@ const copy = {
 const catalog = await loadCatalog()
 const siteCopy = JSON.parse(await readFile(new URL('data/guides/site.json', root), 'utf8'))
 for (const locale of localeIds) {
-  for (const field of [...Object.keys(routes), ...Object.values(guideSummaries), 'pathHelp', 'pathHelpText', 'pathAct', 'pathActText', 'pathRead', 'pathReadText', 'navigation', 'headline', 'lead', 'browse', 'booksLead', 'viewEdition', 'viewEditionCover', 'sourceImage', 'openImage', 'openCover', 'independent', 'skip']) {
+  for (const field of [...Object.keys(routes), ...Object.values(guideSummaries), 'pathHelp', 'pathHelpText', 'pathAct', 'pathActText', 'pathRead', 'pathReadText', 'navigation', 'headline', 'lead', 'browse', 'booksLead', 'booksSearch', 'viewEdition', 'viewEditionCover', 'sourceImage', 'openImage', 'openCover', 'independent', 'skip']) {
     if (!hasText(siteCopy[locale]?.[field])) throw new Error(`Missing ${locale} site copy for ${field}`)
   }
   for (const field of ['viewEdition', 'viewEditionCover']) {
@@ -537,7 +537,7 @@ function renderDirectory(locale, route, assets) {
             <div class="directory-tools" data-controls hidden>
               <div class="search">
                 <label class="sr-only" for="resource-search">${html(text.search)}</label>
-                <input id="resource-search" type="search" dir="auto" placeholder="${html(text.placeholder)}" autocomplete="off" spellcheck="false">
+                <input id="resource-search" type="search" dir="auto" placeholder="${html(booksOnly ? site.booksSearch : text.placeholder)}" autocomplete="off" spellcheck="false">
                 <button type="button" class="clear-search" data-clear aria-label="${html(text.clear)}" hidden>×</button>
               </div>
               <p class="results" role="status" data-format="${html(text.results)}"></p>
