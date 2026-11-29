@@ -25,6 +25,7 @@ The Taliban have forced Afghan girls out of secondary school and women out of mo
 
 | Start here | Direct links to |
 | --- | --- |
+| [Apply for programmes · 可申请项目](https://huiishan99.github.io/web-afghan-women-resources/zh/projects/) | Individual programmes for girls and women in Afghanistan, with eligibility, materials, intake and application links |
 | [Hotlines & aid · 热线与援助](https://huiishan99.github.io/web-afghan-women-resources/resources/#help) | Humanitarian hotlines, refugee information, and protection support |
 | [Courses & learning · 课程与学习资料](https://huiishan99.github.io/web-afghan-women-resources/resources/#learn) | Free courses, videos, and digital libraries |
 | [Donate · 捐款](https://huiishan99.github.io/web-afghan-women-resources/resources/#donate) | Official giving pages and where the funds are intended to go |

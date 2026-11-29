@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import { loadGuides, renderGuides } from './guides.mjs'
+import { loadProjects, renderProjects } from './projects.mjs'
 
 const root = new URL('../', import.meta.url)
 const baseUrl = 'https://huiishan99.github.io/web-afghan-women-resources/'
@@ -12,14 +13,14 @@ const locales = {
   ps: { path: 'pashto/', language: 'ps', label: 'پښتو', direction: 'rtl', separator: '، ' },
 }
 const localeIds = Object.keys(locales)
-const routes = { home: '', safety: 'safety/', support: 'support/', situation: 'situation/', rights: 'rights/', books: 'books/', resources: 'resources/' }
+const routes = { home: '', safety: 'safety/', projects: 'projects/', support: 'support/', situation: 'situation/', rights: 'rights/', books: 'books/', resources: 'resources/' }
 const directoryGroups = {
   pathHelp: ['help', 'learn'],
   pathAct: ['donate', 'volunteer', 'advocacy'],
   pathRead: ['news', 'information'],
 }
 const directoryCategories = Object.values(directoryGroups).flat()
-const guideSummaries = { safety: 'summarySafety', support: 'summarySupport', situation: 'summarySituation', rights: 'summaryRights' }
+const guideSummaries = { safety: 'summarySafety', projects: 'summaryProjects', support: 'summarySupport', situation: 'summarySituation', rights: 'summaryRights' }
 const heroPhoto = {
   file: 'dogharoun-bus-window-2025.jpg',
   width: 1200,
@@ -182,6 +183,7 @@ for (const locale of localeIds) {
 const guides = await loadGuides(locales, [
   'directory', ...Object.keys(categories), ...catalog.map(entry => `resource-${entry.id}`),
 ])
+const projects = await loadProjects(localeIds)
 for (const locale of ['prs', 'ps']) {
   copy[locale] = await loadTranslation(locale)
 }
@@ -372,38 +374,39 @@ function renderPage(locale, route) {
   const nav = Object.entries(routes).map(([name, destination]) =>
     `<a href="${local}${destination}"${name === route ? ' aria-current="page"' : ''}>${html(site[name])}</a>`).join('\n        ')
   const title = route === 'home' ? text.title : `${site[route]} · ${text.title}`
+  const description = route === 'projects' ? site.summaryProjects : text.description
   const isCatalog = route === 'resources' || route === 'books'
   const script = isCatalog ? 'directory.js' : route === 'home' ? 'legacy.js' : ''
   const scriptTag = script ? `\n  <script src="${assets}${script}?v=${assetVersions[script]}" defer></script>` : ''
   const guide = renderGuides(guides, locale, language, route, linkTo, html)
   const labels = guides.labels[locale]
   const guideLinks = {
-    safety: [['safety', labels.safety], ['asylum', labels.asylum], ['pathways', labels.pathways], ['learn', categoryCopy(locale, 'learn')[0]]],
+    safety: [['safety', labels.safety], ['asylum', labels.asylum], ['pathways', labels.pathways], ['projects', site.projects]],
     support: directoryGroups.pathAct.map(id => [id, categoryCopy(locale, id)[0]]),
     situation: directoryGroups.pathRead.map(id => [id, categoryCopy(locale, id)[0]]),
   }[route]
   const guideNav = guideLinks ? `\n      <nav class="guide-nav" aria-label="${html(site[route])}">${guideLinks.map(([id, label]) =>
     `<a href="${linkTo(id)}">${html(label)}</a>`).join(' ')}</nav>` : ''
   const content = route === 'home' ? renderHome(locale, assets, linkTo, guide)
-    : isCatalog ? renderDirectory(locale, route, assets) : `<header class="shell page-intro">
+    : isCatalog ? renderDirectory(locale, route, assets) : `<header class="shell page-intro"${route === 'projects' ? ' id="projects"' : ''}>
       <h1>${html(site[route])}</h1>
       <p>${html(site[guideSummaries[route]])}</p>${guideNav}
     </header>
-    ${guide}`
+    ${route === 'projects' ? renderProjects(projects, locale, language, html) : guide}`
   const translationNote = text.translationNote ? `\n        <p>${html(text.translationNote)}</p>` : ''
   return `<!doctype html>
 <html lang="${language}" dir="${direction}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="${html(text.description)}">
+  <meta name="description" content="${html(description)}">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="theme-color" content="#f7f6f2">
   <title>${html(title)}</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="${html(title)}">
-  <meta property="og:description" content="${html(text.description)}">
+  <meta property="og:description" content="${html(description)}">
   <meta property="og:url" content="${baseUrl}${path}${routePath}">
   <meta property="og:image" content="${baseUrl}assets/site-preview.jpg?v=${assetVersions['style.css']}">
   <meta property="og:image:width" content="1280">
@@ -466,7 +469,7 @@ function renderHome(locale, assets, linkTo, evidence) {
           <span>${html(site[`${key}Text`])}</span>
         </a>`).join('\n        ')
   const sectionLinks = [
-    ['rights', site.rights], ['books', site.books], ['directory', site.resources],
+    ['projects', site.projects], ['rights', site.rights], ['books', site.books], ['directory', site.resources],
   ].map(([id, label]) => `<li><a id="${id}" href="${linkTo(id)}" data-legacy>${html(label)}</a></li>`).join('\n          ')
   const legacyLinks = [...pathways.map(([id]) => [id, site[id]]), ['asylum', labels.asylum], ['timeline', labels.timeline], ...Object.keys(categories)
     .filter(id => id !== 'books').map(id => [id, categoryCopy(locale, id)[0]])]
@@ -530,7 +533,7 @@ function renderDirectory(locale, route, assets) {
         <div class="directory-heading">
           <div>
             <h1>${html(site[route])}</h1>
-            <p>${html(booksOnly ? site.booksLead : text.directoryText)}</p>
+            <p>${html(booksOnly ? site.booksLead : text.directoryText)}</p>${booksOnly ? '' : `\n            <a class="directory-projects" href="../projects/">${html(site.projects)}</a>`}
           </div>
         </div>
         <div class="directory-layout${booksOnly ? ' directory-books' : ''}">${links ? `\n          ${links}` : ''}

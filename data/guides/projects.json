@@ -1,0 +1,995 @@
+[
+  {
+    "id": "solax-secondary",
+    "status": "learn",
+    "href": "https://t.me/SOLAxonline_bot",
+    "source": "https://www.solax.org/en/howitworks",
+    "checked": "2026-11-29",
+    "extra": [
+      {
+        "href": "https://wa.me/12068032656",
+        "en": "Open SOLAx in WhatsApp",
+        "zh": "在 WhatsApp 打开 SOLAx",
+        "prs": "SOLAx را در واتس‌اپ باز کنید",
+        "ps": "په واټس‌اپ کې SOLAx پرانیزئ"
+      },
+      {
+        "href": "https://www.solax.org/en/privacy-policy",
+        "en": "Check what SOLAx collects",
+        "zh": "查看 SOLAx 收集哪些资料",
+        "prs": "ببینید SOLAx چه معلوماتی جمع می‌کند",
+        "ps": "وګورئ چې SOLAx کوم معلومات راټولوي"
+      }
+    ],
+    "en": {
+      "title": "SOLAx · Middle and secondary school by phone",
+      "summary": "Message the chatbot, choose Dari, Pashto or English, and select a course. You study at your own pace and can earn a course completion certificate.",
+      "eligibility": "Afghan girls inside or outside Afghanistan. The curriculum is designed for grades 7–12. The provider publishes no registration age limit.",
+      "materials": "A smartphone, basic internet and WhatsApp or Telegram. SOLAx collects your name and date of birth. Its published signup steps list no document upload.",
+      "cost": "Free.",
+      "timing": "Register at any time. The provider lists no deadline.",
+      "action": "Open the official Telegram bot"
+    },
+    "zh": {
+      "title": "SOLAx · 用手机继续中学课程",
+      "summary": "给课程机器人发消息，选达里语、普什图语或英语，再从年级课程中选课。可按自己的节奏学习，通过考核后领取课程结业证书。",
+      "eligibility": "阿富汗境内外的阿富汗女孩均可参加。课程面向 7 至 12 年级，官网未公布注册年龄限制。",
+      "materials": "需要智能手机、基础网络，以及 WhatsApp 或 Telegram。SOLAx 会收集姓名和出生日期，公开注册步骤未列出证件上传要求。",
+      "cost": "免费。",
+      "timing": "注册后即可选课，官网未公布截止日。",
+      "action": "打开官方 Telegram 课程机器人"
+    },
+    "prs": {
+      "title": "SOLAx · درس‌های مکتب متوسطه و لیسه با تلفن",
+      "summary": "به ربات پیام بفرستید، دری، پشتو یا انگلیسی را انتخاب کنید و کورس بگیرید. به سرعت دلخواه خود درس بخوانید و پس از تکمیل کورس تصدیق‌نامه بگیرید.",
+      "eligibility": "دختران افغان در داخل یا بیرون افغانستان. کورس‌ها برای صنف‌های ۷ تا ۱۲ طراحی شده‌اند. محدودیت سنی برای ثبت‌نام در وب‌سایت ذکر نشده است.",
+      "materials": "گوشی هوشمند، انترنت ابتدایی و واتس‌اپ یا تلگرام لازم است. SOLAx نام و تاریخ تولد را جمع‌آوری می‌کند. در مراحل منتشرشدۀ ثبت‌نام، بارگذاری سند ذکر نشده است.",
+      "cost": "رایگان.",
+      "timing": "هر زمان می‌توانید ثبت‌نام کنید. مهلتی اعلام نشده است.",
+      "action": "ربات رسمی تلگرام را باز کنید"
+    },
+    "ps": {
+      "title": "SOLAx · په ټیلیفون د منځني ښوونځي او لېسې درسونه",
+      "summary": "روباټ ته پیغام واستوئ، دري، پښتو یا انګلیسي وټاکئ او کورس غوره کړئ. په خپله خوښه درس ولولئ او د کورس له پای ته رسولو وروسته سند اخیستلای شئ.",
+      "eligibility": "په افغانستان کې دننه او بهر افغانې نجونې. نصاب د ۷ تر ۱۲ ټولګیو لپاره دی. د نوم‌لیکنې د عمر حد نه دی خپور شوی.",
+      "materials": "ځیرک ټیلیفون، عادي انټرنېټ او واټس‌اپ یا ټیلیګرام ته اړتیا ده. SOLAx نوم او د زېږېدو نېټه راټولوي. د نوم‌لیکنې په خپرو شویو پړاوونو کې د سند پورته کول نه دي یاد شوي.",
+      "cost": "وړیا.",
+      "timing": "هر وخت نوم‌لیکنه کولای شئ. وروستۍ نېټه نه ده اعلان شوې.",
+      "action": "د ټیلیګرام رسمي روباټ پرانیزئ"
+    }
+  },
+  {
+    "id": "learn-afghan-secondary",
+    "status": "apply",
+    "href": "https://courses.learnafghan.org/apply-for-admission",
+    "source": "https://courses.learnafghan.org/admissions",
+    "checked": "2026-11-29",
+    "extra": [
+      {
+        "href": "https://learnafghan.org/for-students/",
+        "en": "Read the Dari and Pashto student guide",
+        "zh": "查看达里语和普什图语学生指南",
+        "prs": "رهنمود شاگردان به دری و پشتو را بخوانید",
+        "ps": "د زده‌کوونکو دري او پښتو لارښود ولولئ"
+      }
+    ],
+    "en": {
+      "title": "LEARN Afghan · Admission for grades 7–12",
+      "summary": "Apply for free secondary classes in Dari or Pashto. The school reviews your application and assigns a grade and section if you are accepted.",
+      "eligibility": "Afghan girls continuing grades 7–12. Select your grade and language to see which schools are accepting applications for them.",
+      "materials": "The form requires first and last name, email, grade, teaching language, school and a password. Phone, date of birth, previous schooling and guardian details are optional fields. The form shows no document upload.",
+      "cost": "Free.",
+      "timing": "The public form is available. There is no published deadline. Check the school menu for availability.",
+      "action": "Open LEARN Afghan’s admission form"
+    },
+    "zh": {
+      "title": "LEARN Afghan · 7 至 12 年级入学申请",
+      "summary": "申请达里语或普什图语免费中学课程。学校审核后通知结果，录取后分配年级与班级。",
+      "eligibility": "适合希望继续读 7 至 12 年级的阿富汗女孩。先选年级和授课语言，系统才会显示目前受理的学校。",
+      "materials": "必填姓名、邮箱、年级、授课语言、学校和密码。电话、出生日期、过往学业和监护人信息为选填。当前表单未列出上传证件的栏目。",
+      "cost": "免费。",
+      "timing": "公开申请表可打开，未公布固定截止日。以表中可选学校为准。",
+      "action": "打开 LEARN Afghan 入学申请表"
+    },
+    "prs": {
+      "title": "LEARN Afghan · درخواست ورود به صنف‌های ۷ تا ۱۲",
+      "summary": "برای درس‌های رایگان متوسطه و لیسه به دری یا پشتو درخواست بدهید. مکتب درخواست را بررسی می‌کند و در صورت پذیرش شما را به صنف و شعبه معرفی می‌کند.",
+      "eligibility": "دختران افغان که می‌خواهند صنف‌های ۷ تا ۱۲ را ادامه دهند. صنف و زبان را انتخاب کنید تا مکتب‌هایی را ببینید که درخواست می‌پذیرند.",
+      "materials": "نام، تخلص، ایمیل، صنف، زبان تدریس، مکتب و رمز عبور لازم است. شمارۀ تلفن، تاریخ تولد، درس‌های قبلی و معلومات سرپرست اختیاری است. فورم محل بارگذاری سند ندارد.",
+      "cost": "رایگان.",
+      "timing": "فورم عمومی در دسترس است. مهلت مشخصی اعلام نشده است. مکتب‌های قابل انتخاب را در فورم ببینید.",
+      "action": "فورم درخواست LEARN Afghan را باز کنید"
+    },
+    "ps": {
+      "title": "LEARN Afghan · له ۷ تر ۱۲ ټولګیو د شاملېدو غوښتنلیک",
+      "summary": "په دري یا پښتو کې د منځني ښوونځي او لېسې د وړیا درسونو غوښتنه وکړئ. ښوونځی غوښتنلیک څېړي او که ومنل شئ، ټولګی او څانګه درټاکي.",
+      "eligibility": "افغانې نجونې چې له ۷ تر ۱۲ ټولګیو زده‌کړې ته دوام ورکوي. ټولګی او د تدریس ژبه وټاکئ چې غوښتنلیک منونکي ښوونځي ووینئ.",
+      "materials": "نوم، تخلص، برېښنالیک، ټولګی، د تدریس ژبه، ښوونځی او پټنوم اړین دي. ټیلیفون، د زېږېدو نېټه، مخکینۍ زده‌کړې او د سرپرست معلومات اختیاري دي. فورم د سند پورته کولو برخه نه لري.",
+      "cost": "وړیا.",
+      "timing": "عامه فورم شته. ټاکلې وروستۍ نېټه نه ده خپره شوې. په فورم کې موجود ښوونځي وګورئ.",
+      "action": "د LEARN Afghan د داخلې فورم پرانیزئ"
+    }
+  },
+  {
+    "id": "begum-academy-secondary",
+    "status": "learn",
+    "href": "https://begum-academy.org/en/student-registration/",
+    "source": "https://begum-academy.org/en/",
+    "checked": "2026-11-29",
+    "localizedUrls": {
+      "prs": "https://begum-academy.org/fa/student-registration/",
+      "ps": "https://begum-academy.org/ps/student-registration/"
+    },
+    "extra": [
+      {
+        "href": "https://begum-academy.org/en/courses/",
+        "en": "Browse lessons by grade",
+        "zh": "按年级查看课程",
+        "prs": "درس‌ها را به تفکیک صنف ببینید",
+        "ps": "د ټولګي له مخې درسونه وګورئ"
+      },
+      {
+        "href": "https://begum-academy.org/en/policy/",
+        "en": "Check the exam ID requirement",
+        "zh": "查看考试的身份证件要求",
+        "prs": "شرط سند هویت برای امتحان را بررسی کنید",
+        "ps": "د ازموینې د پېژندپاڼې شرط وګورئ"
+      }
+    ],
+    "en": {
+      "title": "Begum Academy · Free secondary school video lessons",
+      "summary": "Study the Afghan curriculum in Dari or Pashto. A certificate is available after completing the videos and passing the tests and final exam for your grade.",
+      "eligibility": "Students following grades 7–12, including girls in Afghanistan. The public registration page gives no age cutoff.",
+      "materials": "The website account form asks for first and last name, username, email and password. For exam registration, the provider requires identification such as a Tazkira. Check the exam policy before sharing documents.",
+      "cost": "Lessons and qualifying certificates are free.",
+      "timing": "Register or browse video lessons now. Exam dates are separate and published on the provider’s site.",
+      "action": "Open Begum Academy’s registration form"
+    },
+    "zh": {
+      "title": "Begum Academy · 免费中学视频课",
+      "summary": "可以用达里语或普什图语学习阿富汗中学课程。看完本年级课程视频并通过测验和期末考试，可获结业证书。",
+      "eligibility": "面向学习 7 至 12 年级课程的学生，包括阿富汗境内的女孩。公开注册页未公布年龄上限。",
+      "materials": "网站账户表填写姓名、用户名、邮箱和密码。报名参加考试另需 Tazkira 等身份证件。提交证件前，请查看机构考试及隐私说明。",
+      "cost": "课程免费，符合条件的结业证书免费。",
+      "timing": "可直接注册或先浏览课程。考试另有日程，按机构官网公告查看。",
+      "action": "打开 Begum Academy 注册表"
+    },
+    "prs": {
+      "title": "اکادمی بیگم · درس‌های ویدیویی رایگان مکتب",
+      "summary": "نصاب افغانستان را به دری یا پشتو بخوانید. پس از دیدن ویدیوهای صنف و کامیابی در آزمون‌ها و امتحان نهایی می‌توانید تصدیق‌نامه بگیرید.",
+      "eligibility": "شاگردان صنف‌های ۷ تا ۱۲، از جمله دختران در داخل افغانستان. در صفحۀ عمومی ثبت‌نام سقف سنی ذکر نشده است.",
+      "materials": "برای حساب ویب‌سایت، نام، تخلص، نام کاربری، ایمیل و رمز عبور خواسته می‌شود. ثبت‌نام در امتحان سند هویت مانند تذکره می‌خواهد. پیش از فرستادن سند، شرایط امتحان را ببینید.",
+      "cost": "درس‌ها و تصدیق‌نامه در صورت تکمیل شرایط رایگان اند.",
+      "timing": "اکنون می‌توانید ثبت‌نام کنید یا درس‌ها را ببینید. تاریخ امتحان جداگانه در ویب‌سایت اعلام می‌شود.",
+      "action": "فورم ثبت‌نام اکادمی بیگم را باز کنید"
+    },
+    "ps": {
+      "title": "بېګم اکاډمي · د ښوونځي وړیا ویډیويي درسونه",
+      "summary": "د افغانستان نصاب په دري یا پښتو ولولئ. د ټولګي د ویډیوګانو له کتلو او د ازموینو او وروستۍ ازموینې له بریالیتوب وروسته سند اخیستلای شئ.",
+      "eligibility": "د ۷ تر ۱۲ ټولګیو زده‌کوونکي، د افغانستان دننه نجونې هم پکې شاملې دي. د نوم‌لیکنې په عامه فورم کې د عمر لوړ حد نه دی ښودل شوی.",
+      "materials": "د وېبپاڼې حساب لپاره نوم، تخلص، کارن‌نوم، برېښنالیک او پټنوم غوښتل کېږي. د ازموینې نوم‌لیکنې لپاره د تذکرې په څېر د هویت سند اړین دی. د سند له شریکولو مخکې د ازموینې شرطونه وګورئ.",
+      "cost": "درسونه او د شرطونو له پوره کولو وروسته سند وړیا دي.",
+      "timing": "همدا اوس نوم‌لیکنه یا د درسونو کتنه کولای شئ. د ازموینې نېټې پر وېبپاڼه جلا خپرېږي.",
+      "action": "د بېګم اکاډمۍ د نوم‌لیکنې فورم پرانیزئ"
+    }
+  },
+  {
+    "id": "charmaghz-grade-ten",
+    "status": "watch",
+    "href": "https://charmaghz.org/contact-us",
+    "source": "https://charmaghz.org/faqs",
+    "checked": "2026-11-29",
+    "extra": [
+      {
+        "href": "https://www.herstory-af.org/jobs/charmaghz%27s-online-secondary-school",
+        "en": "See the previous round on HerStory",
+        "zh": "查看 HerStory 上的上一轮公告",
+        "prs": "اطلاع دور قبلی را در HerStory ببینید",
+        "ps": "د تېر پړاو اعلان په HerStory کې وګورئ"
+      }
+    ],
+    "en": {
+      "title": "Charmaghz · Online grade 10 cohort",
+      "summary": "Teacher-led online secondary classes. The provider issues its own course completion certificate.",
+      "eligibility": "The last round targeted Afghan girls aged 15–22 living in Afghanistan or a neighbouring country, with some middle school education. Lessons were mainly in Dari.",
+      "materials": "The last round used a form followed by interviews for shortlisted students. An adult family member was invited for applicants under 18. Requirements for the next round are unannounced.",
+      "cost": "The last round was free. The next round’s terms are unannounced.",
+      "timing": "The last round closed on 5 June 2026. No new intake date was verified.",
+      "action": "Ask Charmaghz about the next intake"
+    },
+    "zh": {
+      "title": "Charmaghz · 10 年级线上班",
+      "summary": "有教师授课的线上中学课程，完成后由 Charmaghz 发放结业证书。",
+      "eligibility": "上一轮面向 15 至 22 岁、居住在阿富汗或周边国家、已有部分初中教育经历的阿富汗女孩。主要授课语言为达里语。",
+      "materials": "上一轮先填表，入围者参加面试。未满 18 岁的申请者另有成年家属受邀参加面试。下一轮材料要求待公布。",
+      "cost": "上一轮免费，下一轮费用待公布。",
+      "timing": "上一轮于 2026 年 6 月 5 日截止。尚未核实新的招生日期。",
+      "action": "向 Charmaghz 询问下一轮招生"
+    },
+    "prs": {
+      "title": "Charmaghz · دورۀ آنلاین صنف دهم",
+      "summary": "درس‌های آنلاین دوره لیسه با آموزگار. پس از تکمیل، Charmaghz تصدیق‌نامۀ خود را صادر می‌کند.",
+      "eligibility": "دور قبلی برای دختران افغان ۱۵ تا ۲۲ ساله در افغانستان یا یکی از کشورهای همسایه بود که بخشی از دورۀ متوسطه را خوانده بودند. درس‌ها عمدتاً به دری بود.",
+      "materials": "در دور قبلی فورم درخواست و سپس مصاحبه برای افراد راه‌یافته لازم بود. برای متقاضیان زیر ۱۸ سال یک فرد بالغ خانواده نیز به مصاحبه دعوت می‌شد. شرایط دور بعد هنوز اعلام نشده است.",
+      "cost": "دور قبلی رایگان بود. شرایط دور بعد هنوز اعلام نشده است.",
+      "timing": "دور قبلی در ۵ جون ۲۰۲۶ بسته شد. تاریخ دور بعد هنوز تأیید نشده است.",
+      "action": "از Charmaghz دربارۀ پذیرش بعدی بپرسید"
+    },
+    "ps": {
+      "title": "Charmaghz · د لسم ټولګي انلاین دوره",
+      "summary": "د ښوونکي په لارښوونه د لېسې انلاین درسونه. د کورس په پای کې Charmaghz خپل سند ورکوي.",
+      "eligibility": "تېر پړاو د هغو افغانو نجونو لپاره و چې عمر یې له ۱۵ تر ۲۲ کلونو و، په افغانستان یا یوه ګاونډي هېواد کې اوسېدې او د منځنیو زده‌کړو یوه برخه یې بشپړه کړې وه. درسونه ډېری په دري وو.",
+      "materials": "په تېر پړاو کې لومړی فورم او وروسته د غوره شویو کسانو مرکه وه. له ۱۸ کلنۍ کم عمره غوښتونکو لپاره د کورنۍ یو بالغ غړی هم مرکې ته بلل کېده. د بل پړاو شرایط لا نه دي اعلان شوي.",
+      "cost": "تېر پړاو وړیا و. د بل پړاو شرایط لا نه دي اعلان شوي.",
+      "timing": "تېر پړاو د ۲۰۲۶ کال د جون پر ۵مه پای ته ورسېد. د بل پړاو نېټه لا نه ده تایید شوې.",
+      "action": "له Charmaghz څخه د بلې داخلې پوښتنه وکړئ"
+    }
+  },
+  {
+    "id": "afghanistan-digital-school",
+    "status": "watch",
+    "href": "https://afghanistandigitalschool.org/en/contact",
+    "source": "https://afghanistandigitalschool.org/en/admissions",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Afghanistan Digital School · Grades 7–12",
+      "summary": "An online secondary school with instruction in Dari, Pashto and English. The last published application window has passed.",
+      "eligibility": "The last round invited Afghan girls in grades 7–12, including those in Afghanistan and those displaced or living abroad.",
+      "materials": "The last form asked for student and guardian information, prior schooling and learning access. It said to upload documents only if available. Confirm the next round’s requirements before sharing details.",
+      "cost": "No current fee conditions verified.",
+      "timing": "The published dates were 1 June to 31 July 2026. A later intake has not been verified.",
+      "action": "Ask the school about its next intake"
+    },
+    "zh": {
+      "title": "Afghanistan Digital School · 7 至 12 年级",
+      "summary": "提供达里语、普什图语和英语授课的线上中学。官网公布的上一轮申请期已经结束。",
+      "eligibility": "上一轮面向 7 至 12 年级的阿富汗女孩，包括仍在阿富汗、流离失所或居住海外的女孩。",
+      "materials": "上一轮表单询问学生和监护人信息、过往学业和上网学习条件。已有的文件可选填上传。提交资料前先确认下一轮要求。",
+      "cost": "尚未核实本轮收费条件。",
+      "timing": "官网列出的上一轮为 2026 年 6 月 1 日至 7 月 31 日。尚未核实下一轮。",
+      "action": "向学校询问下一轮招生"
+    },
+    "prs": {
+      "title": "مکتب دیجیتال افغانستان · صنف‌های ۷ تا ۱۲",
+      "summary": "مکتب آنلاین متوسطه و لیسه با تدریس به دری، پشتو و انگلیسی. آخرین دور اعلام‌شده پایان یافته است.",
+      "eligibility": "دور قبلی برای دختران افغان در صنف‌های ۷ تا ۱۲، از جمله دختران داخل افغانستان، بی‌جاشدگان و دختران مقیم خارج بود.",
+      "materials": "فورم دور قبلی معلومات شاگرد و سرپرست، تحصیلات قبلی و امکانات آموزش آنلاین را می‌خواست. بارگذاری اسناد فقط در صورت موجود بودن لازم بود. پیش از فرستادن معلومات، شرایط دور بعد را بررسی کنید.",
+      "cost": "شرایط فعلی هزینه هنوز تأیید نشده است.",
+      "timing": "دور اعلام‌شده از ۱ جون تا ۳۱ جولای ۲۰۲۶ بود. دور بعدی هنوز تأیید نشده است.",
+      "action": "در مورد پذیرش بعدی از مکتب بپرسید"
+    },
+    "ps": {
+      "title": "د افغانستان ډیجیټلي ښوونځی · له ۷ تر ۱۲ ټولګي",
+      "summary": "د منځني ښوونځي او لېسې انلاین درسونه په دري، پښتو او انګلیسي دي. وروستی اعلان شوی پړاو پای ته رسېدلی دی.",
+      "eligibility": "تېر پړاو د ۷ تر ۱۲ ټولګیو افغانو نجونو لپاره و، د افغانستان دننه، بې‌ځایه شوې او بهر مېشتې نجونې هم پکې شاملې وې.",
+      "materials": "تېر فورم د زده‌کوونکې او د سرپرست معلومات، مخکینۍ زده‌کړې او انلاین زده‌کړې ته لاسرسی غوښت. اسناد یوازې د موجودیت په صورت کې پورته کېدل. له معلوماتو شریکولو مخکې د بل پړاو شرطونه وګورئ.",
+      "cost": "د اوسني فیس شرایط لا نه دي تایید شوي.",
+      "timing": "اعلان شوی پړاو د ۲۰۲۶ کال د جون له لومړۍ د جولای تر ۳۱مې و. بل پړاو لا نه دی تایید شوی.",
+      "action": "له ښوونځي د بلې داخلې پوښتنه وکړئ"
+    }
+  },
+  {
+    "id": "herat-online-school",
+    "status": "apply",
+    "href": "https://www.afghanistaneducationaction.org/students/",
+    "source": "https://www.afghanistaneducationaction.org/",
+    "checked": "2026-11-29",
+    "extra": [
+      {
+        "href": "https://www.afghanistaneducationaction.org/privacy",
+        "en": "Check identity verification and ask about an alternative",
+        "zh": "查看身份核验要求及如何咨询替代方式",
+        "prs": "شرایط بررسی هویت و درخواست روش جایگزین را ببینید",
+        "ps": "د هویت د تصدیق شرطونه او بدیله لاره وګورئ"
+      }
+    ],
+    "en": {
+      "title": "Herat Online School · Free Persian-language classes",
+      "summary": "Afghanistan Education Action offers online classes in subjects including maths, languages and art. Read the school rules and use its Dari-language student form.",
+      "eligibility": "Designed for Afghan students shut out of formal education, especially girls and young women. Under-18s must confirm that their parent, guardian or responsible person knows about the registration and identity check. The public form specifies no fixed age or grade cutoff.",
+      "materials": "The form asks for your real name and alias, parents’ names, birth and residence information, email, phone, Telegram and a responsible person’s contact. The Tazkira number in the form is optional. The separate Didit check uses your Tazkira or passport and a selfie. Ask the school for an alternative if you cannot use that check.",
+      "cost": "Free.",
+      "timing": "The provider says it accepts new students every day. The published form lists no closing date.",
+      "action": "Open Herat Online School’s student form"
+    },
+    "zh": {
+      "title": "赫拉特在线学校 · 免费波斯语课程",
+      "summary": "Afghanistan Education Action 提供数学、语言、艺术等线上课程。先看校规，再填写达里语学生表。",
+      "eligibility": "面向无法接受正规教育的阿富汗学生，尤其是女孩和年轻女性。未满 18 岁须确认父母、监护人或负责照顾的人知晓报名及身份核验。公开表未列出具体年龄或年级限制。",
+      "materials": "填写实名、化名、父母姓名、出生及现居信息、邮箱、电话、Telegram 账号和负责人的联系方式。表内 Tazkira 号码选填。随后使用 Didit 核验身份证件及自拍，可用 Tazkira 或护照；无法使用该方式时，可向学校咨询替代核验。",
+      "cost": "免费。",
+      "timing": "机构表示每天接收新生，公开表未设截止日。",
+      "action": "打开赫拉特在线学校学生报名表"
+    },
+    "prs": {
+      "title": "مکتب آنلاین هرات · درس‌های رایگان به فارسی",
+      "summary": "نهاد Afghanistan Education Action درس‌های آنلاین مانند ریاضی، زبان و هنر ارائه می‌کند. نخست مقررات مکتب را بخوانید، سپس فورم شاگردان به دری را تکمیل کنید.",
+      "eligibility": "برای شاگردان افغان محروم از آموزش رسمی، به‌ویژه دختران و زنان جوان. افراد زیر ۱۸ سال باید تأیید کنند که یکی از والدین، سرپرست یا شخص مسئول از ثبت‌نام و بررسی هویت آگاه است. فورم محدودیت سنی یا صنف مشخصی ذکر نکرده است.",
+      "materials": "فورم نام واقعی و مستعار، نام والدین، معلومات تولد و محل بودوباش، ایمیل، تلفن، آیدی تلگرام و راه تماس با شخص مسئول را می‌خواهد. شمارۀ تذکره در فورم اختیاری است. بررسی جداگانۀ Didit با تذکره یا پاسپورت و عکس سلفی انجام می‌شود. اگر نمی‌توانید از این روش استفاده کنید، از مکتب روش جایگزین بخواهید.",
+      "cost": "رایگان.",
+      "timing": "به گفتۀ نهاد، هر روز شاگردان تازه می‌پذیرد. در فورم تاریخ پایانی اعلام نشده است.",
+      "action": "فورم شاگردان مکتب آنلاین هرات را باز کنید"
+    },
+    "ps": {
+      "title": "د هرات انلاین ښوونځی · په فارسي ژبه وړیا درسونه",
+      "summary": "Afghanistan Education Action د ریاضي، ژبو او هنر په څېر انلاین درسونه وړاندې کوي. لومړی د ښوونځي اصول ولولئ او بیا په دري ژبه د زده‌کوونکو فورم ډک کړئ.",
+      "eligibility": "د هغو افغانو زده‌کوونکو لپاره دی چې له رسمي زده‌کړو محروم دي، په ځانګړي ډول نجونې او ځوانې ښځې. تر ۱۸ کلنۍ کم‌عمره زده‌کوونکي باید تایید کړي چې مور، پلار، سرپرست یا مسؤل کس یې له نوم‌لیکنې او د هویت له تصدیق خبر دی. په فورم کې د عمر یا ټولګي ټاکلی حد نه دی یاد شوی.",
+      "materials": "فورم اصلي نوم او مستعار نوم، د مور او پلار نومونه، د زېږېدو او استوګنې معلومات، برېښنالیک، ټیلیفون، د ټیلیګرام پېژند او د مسؤل کس اړیکه غواړي. په فورم کې د تذکرې شمېره اختیاري ده. جلا تصدیق د Didit له لارې تذکره یا پاسپورټ او سیلفي غواړي. که دا لاره نشئ کارولای، له ښوونځي د بدیلې لارې پوښتنه وکړئ.",
+      "cost": "وړیا.",
+      "timing": "اداره وايي هره ورځ نوي زده‌کوونکي مني. په عامه فورم کې وروستۍ نېټه نه ده اعلان شوې.",
+      "action": "د هرات انلاین ښوونځي د زده‌کوونکو فورم پرانیزئ"
+    }
+  },
+  {
+    "id": "zan-times-journalism-fellowship",
+    "status": "apply",
+    "href": "https://zantimes.com/fa/zan-times-fellowship/",
+    "source": "https://zantimes.com/fa/zan-times-fellowship/",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Zan Times · 2027 paid journalism fellowship",
+      "summary": "Ten months of online journalism training, editorial meetings and mentorship for 12 fellows.",
+      "eligibility": "Women and girls living in Afghanistan who can read, write, use a computer and the internet, participate in online sessions and team work, and work fluently in Dari or Pashto. Journalism experience and residence where women journalists cannot work receive priority. The notice gives no minimum age.",
+      "materials": "The form asks for name, age, email, WhatsApp, province, education, original written exercises, two story proposals and availability. Work samples are optional. Write the answers yourself. The forms do not list a passport upload.",
+      "cost": "Fellows receive USD 250 per month. The notice lists no application fee.",
+      "timing": "Apply by 15 December 2026. The fellowship begins in February 2027.",
+      "action": "Open the official notice and application forms"
+    },
+    "zh": {
+      "title": "Zan Times · 2027 年带津贴新闻研修",
+      "summary": "招收 12 人，提供十个月的线上新闻训练、编辑会议和导师辅导。",
+      "eligibility": "居住在阿富汗的女性或女孩。须能读写、使用电脑和互联网、参加在线会议、进行团队合作，并熟练使用达里语或普什图语。优先考虑有新闻经验、或居住在女性记者无法工作的地区的申请者。公告未列最低年龄。",
+      "materials": "表单要求姓名、年龄、电邮、WhatsApp 号码、所在省份和教育程度，以及原创书面练习、两项报道构想和可投入时间。作品样本可选。申请答案须由本人独立完成。表单未列护照上传项。",
+      "cost": "入选者每月获 250 美元津贴。公告未列报名费。",
+      "timing": "2026 年 12 月 15 日截止，2027 年 2 月开始。",
+      "action": "查看官方公告和申请表"
+    },
+    "prs": {
+      "title": "زن‌تایمز · فلوشیپ خبرنگاری با معاش ۲۰۲۷",
+      "summary": "ده ماه آموزش آنلاین خبرنگاری، جلسات تحریری و رهنمایی برای ۱۲ نفر.",
+      "eligibility": "زنان و دختران ساکن افغانستان که خواندن، نوشتن و کار با کمپیوتر و اینترنت را بلد باشند، بتوانند در جلسات آنلاین و کار گروهی شرکت کنند و به دری یا پشتو مسلط باشند. تجربه خبرنگاری و زندگی در جایی که زنان خبرنگار نمی‌توانند کار کنند، اولویت دارد. حداقل سن در اعلان نیامده است.",
+      "materials": "فورم نام، سن، ایمیل، شماره واتس‌اپ، ولایت، سطح تحصیل، تمرین‌های نوشتاری، دو طرح گزارش و وقت در دسترس را می‌خواهد. نمونه‌کار اختیاری است. پاسخ‌ها را خودتان بنویسید. در فورم بارگذاری پاسپورت خواسته نشده است.",
+      "cost": "افراد پذیرفته‌شده ماهانه ۲۵۰ دالر امریکایی دریافت می‌کنند. در اعلان فیس درخواست ذکر نشده است.",
+      "timing": "آخرین مهلت ۱۵ دسامبر ۲۰۲۶ است. برنامه در فبروری ۲۰۲۷ آغاز می‌شود.",
+      "action": "اعلان رسمی و فورم‌های درخواست را باز کنید"
+    },
+    "ps": {
+      "title": "زن‌ټایمز · د ۲۰۲۷ کال د معاش لرونکې خبریالۍ فیلوشپ",
+      "summary": "د ۱۲ ګډونوالو لپاره د خبریالۍ لس میاشتنۍ انلاین روزنه، اېډېټوریال غونډې او لارښوونه.",
+      "eligibility": "په افغانستان کې اوسېدونکې ښځې او نجونې چې لوستل، لیکل او د کمپیوټر او انټرنېټ کارول یې زده وي، په انلاین غونډو او ډله‌ییز کار کې برخه اخیستلای شي او په دري یا پښتو برلاسې وي. د خبریالۍ تجربه او په هغو سیمو کې اوسېدل چې ښځینه خبریالانې پکې کار نشي کولای، لومړیتوب لري. په اعلان کې لږ تر لږه عمر نه دی ښودل شوی.",
+      "materials": "فورمه نوم، عمر، برېښنالیک، د واټس‌اپ شمېره، ولایت، زده کړې، لیکلې تمرینونه، د راپور دوه طرحې او شته وخت غواړي. د کار بېلګې اختیاري دي. ځوابونه پخپله ولیکئ. په فورمه کې د پاسپورټ د پورته کولو ځای نشته.",
+      "cost": "منل شوې ګډونوالې هره میاشت ۲۵۰ امریکايي ډالر ترلاسه کوي. په اعلان کې د غوښتنلیک فیس نه دی یاد شوی.",
+      "timing": "وروستۍ نېټه د ۲۰۲۶ کال د ډسمبر ۱۵مه ده. پروګرام د ۲۰۲۷ کال په فبرورۍ کې پیلېږي.",
+      "action": "رسمي اعلان او د غوښتنلیک فورمې پرانیزئ"
+    },
+    "extra": [
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeLSP-QWEcfpNIjngfO1E7NKaRNmjvNGgzOVotcSN68KS89VQ/viewform",
+        "en": "Dari application form",
+        "zh": "达里语申请表",
+        "prs": "فورم درخواست به دری",
+        "ps": "د دري غوښتنلیک فورمه"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSfcuHn_X2QT1rZ3os-zEsQbd-K0_hb-b5DbEo3X7QjXoeH5dQ/viewform",
+        "en": "Pashto application form",
+        "zh": "普什图语申请表",
+        "prs": "فورم درخواست به پشتو",
+        "ps": "د پښتو غوښتنلیک فورمه"
+      }
+    ]
+  },
+  {
+    "id": "awaaz-humanitarian-referral",
+    "status": "help",
+    "href": "https://awaazaf.org/WhoWeAre/AboutUs",
+    "source": "https://help.unhcr.org/afghanistan/topics/contact/",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Awaaz 410 · Ask about local aid and referrals",
+      "summary": "Call 410 from Afghanistan for confidential information about available humanitarian aid and referrals. Female and male operators speak Dari, Pashto, Urdu, English and other languages.",
+      "eligibility": "Callers in any of Afghanistan’s 34 provinces. Partners assess eligibility for the specific service they provide.",
+      "materials": "No document checklist is published for the first call. Ask what may be needed for your referral and explain how it is safe for them to reach you.",
+      "cost": "The call is toll-free.",
+      "timing": "Every day, 7 a.m.–7 p.m. Afghanistan time.",
+      "action": "Check the official 410 helpline details"
+    },
+    "zh": {
+      "title": "Awaaz 410 · 查询当地援助与转介",
+      "summary": "在阿富汗境内拨 410，可保密咨询当地人道援助与转介。有女性和男性接线员，支持达里语、普什图语、乌尔都语、英语等。",
+      "eligibility": "覆盖阿富汗 34 个省。具体服务资格由提供服务的合作机构评估。",
+      "materials": "首次来电未公布证件清单。可先问转介需要什么，并告知对方以什么方式联系你才安全。",
+      "cost": "拨打免费。",
+      "timing": "每天当地时间 07:00 至 19:00。",
+      "action": "查看 410 热线官方说明"
+    },
+    "prs": {
+      "title": "آواز ۴۱۰ · پرس‌وجو دربارۀ کمک و ارجاع محلی",
+      "summary": "در افغانستان با ۴۱۰ تماس بگیرید و محرمانه دربارۀ کمک بشردوستانه و ارجاع بپرسید. تماس‌گیرنده می‌تواند با کارمند زن یا مرد به دری، پشتو، اردو، انگلیسی یا زبان‌های دیگر صحبت کند.",
+      "eligibility": "برای تماس‌گیرندگان از هر ۳۴ ولایت افغانستان. نهاد همکار شرایط دریافت خدمت مشخص را ارزیابی می‌کند.",
+      "materials": "برای تماس نخست فهرست اسناد نشر نشده است. بپرسید برای ارجاع چه چیزی لازم است و چگونه می‌توان امن با شما تماس گرفت.",
+      "cost": "تماس رایگان است.",
+      "timing": "هر روز از ۷ صبح تا ۷ شام به وقت افغانستان.",
+      "action": "معلومات رسمی شمارۀ ۴۱۰ را ببینید"
+    },
+    "ps": {
+      "title": "آواز ۴۱۰ · د ځایي مرستې او ورپېژندنې پوښتنه",
+      "summary": "له افغانستانه ۴۱۰ ته زنګ ووهئ او د بشري مرستې او ورپېژندنې په اړه په محرم ډول معلومات واخلئ. ښځینه او نارینه کارکوونکي په دري، پښتو، اردو، انګلیسي او نورو ژبو خبرې کوي.",
+      "eligibility": "د افغانستان د ټولو ۳۴ ولایتونو د اوسېدونکو لپاره. د هر ځانګړي خدمت شرایط همکاره اداره ارزوي.",
+      "materials": "د لومړي زنګ لپاره د اسنادو لېست نه دی خپور شوی. وپوښتئ د ورپېژندنې لپاره څه پکار دي او څنګه درسره په خوندي ډول اړیکه نیول کېدای شي.",
+      "cost": "زنګ وړیا دی.",
+      "timing": "هره ورځ د افغانستان پر وخت د سهار له ۷ د ماښام تر ۷ بجو.",
+      "action": "د ۴۱۰ رسمي معلومات وګورئ"
+    }
+  },
+  {
+    "id": "waw-womens-protection",
+    "status": "help",
+    "href": "https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/",
+    "source": "https://womenforafghanwomen.org/afghanistan/",
+    "checked": "2026-11-29",
+    "localizedUrls": {
+      "prs": "https://help.unhcr.org/afghanistan/fa-af/support/help-for-women-children-and-people-with-specific-needs/",
+      "ps": "https://help.unhcr.org/afghanistan/ps/support/help-for-women-children-and-people-with-specific-needs/"
+    },
+    "en": {
+      "title": "WAW · Women’s protection and psychosocial support",
+      "summary": "Women for Afghan Women works with UNHCR through Women Community Centers offering psychosocial support and referrals. Contact UNHCR at 0790691746, 0704996168 or 0791990225 and ask what protection or counseling is available locally. You can ask to speak with a woman in Dari or Pashto.",
+      "eligibility": "Women and girls seeking support. WAW lists the South, Central Highlands, Southeast, East, North and Northeast for its Women’s Protection Program. Ask which service covers your location.",
+      "materials": "There is no public WAW application or document checklist for this programme. Ask the protection team what is needed before sending information.",
+      "cost": "Contacting UNHCR for services is free.",
+      "timing": "Contact the protection team for current availability.",
+      "action": "Open UNHCR protection contacts"
+    },
+    "zh": {
+      "title": "WAW · 女性保护与心理社会支持",
+      "summary": "Women for Afghan Women 与联合国难民署合作，透过妇女社区中心提供心理社会支持和转介。可拨 0790691746、0704996168 或 0791990225，先向难民署问当地的保护或辅导渠道，可要求用达里语或普什图语与女性工作人员交谈。",
+      "eligibility": "面向需要支持的女性和女孩。WAW 列出的妇女保护项目覆盖南部、中部高地、东南、东部、北部及东北。请先确认所在地能使用哪项服务。",
+      "materials": "WAW 未公开此项目的申请表或证件清单。先向保护机构确认需要哪些信息，再决定如何提供。",
+      "cost": "联合国难民署服务免费。",
+      "timing": "向保护机构查询当天的可用服务。",
+      "action": "查看联合国难民署保护联系方式"
+    },
+    "prs": {
+      "title": "WAW · حمایت از زنان و خدمات روانی‌ـ‌اجتماعی",
+      "summary": "زنان برای زنان افغان با همکاری کمیشنری پناهندگان، در مراکز اجتماعی زنان خدمات روانی‌ـ‌اجتماعی و ارجاع ارائه می‌کند. برای پرسش دربارۀ حمایت در محل خود با ۰۷۹۰۶۹۱۷۴۶، ۰۷۰۴۹۹۶۱۶۸ یا ۰۷۹۱۹۹۰۲۲۵ تماس بگیرید. می‌توانید به دری یا پشتو با کارمند زن صحبت کنید.",
+      "eligibility": "برای زنان و دختران نیازمند کمک. برنامه در جنوب، مناطق مرکزی، جنوب‌شرق، شرق، شمال و شمال‌شرق معرفی شده است. بپرسید کدام خدمت در محل شما موجود است.",
+      "materials": "فورم همگانی یا فهرست اسناد این برنامه نشر نشده است. پیش از فرستادن معلومات از مسئول حفاظت بپرسید چه چیزی لازم است.",
+      "cost": "خدمات کمیشنری پناهندگان رایگان است.",
+      "timing": "برای اطلاع از خدمات موجود با مسئولان حفاظت تماس بگیرید.",
+      "action": "راه‌های تماس با بخش حفاظت را ببینید"
+    },
+    "ps": {
+      "title": "WAW · د ښځو ساتنه او رواني‌ـټولنیزه مرسته",
+      "summary": "د افغان ښځو لپاره د ښځو سازمان له کمېشنرۍ سره په ګډه د ښځو په ټولنیزو مرکزونو کې رواني‌ـټولنیزه مرسته او ورپېژندنه برابروي. د سیمه‌ییزې مرستې پوښتنې لپاره ۰۷۹۰۶۹۱۷۴۶، ۰۷۰۴۹۹۶۱۶۸ یا ۰۷۹۱۹۹۰۲۲۵ ته زنګ ووهئ. په دري یا پښتو کې له ښځینه کارکوونکې سره د خبرو غوښتنه کولای شئ.",
+      "eligibility": "د هغو ښځو او نجونو لپاره چې مرستې ته اړتیا لري. د ښځو د ساتنې پروګرام په سوېل، مرکزي لوړو سیمو، سوېل‌ختیځ، ختیځ، شمال او شمال‌ختیځ کې یاد شوی دی. د خپلې سیمې د خدمت پوښتنه وکړئ.",
+      "materials": "د دې پروګرام عامه فورمه او د اسنادو لېست نه دی خپور شوی. له معلوماتو لېږلو مخکې د ساتنې له کارکوونکو وپوښتئ چې څه ته اړتیا لري.",
+      "cost": "د کډوالو د عالي کمېشنرۍ خدمتونه وړیا دي.",
+      "timing": "د اوسنیو خدمتونو په اړه د ساتنې له ډلې پوښتنه وکړئ.",
+      "action": "د ساتنې د ډلې د اړیکو لارې وګورئ"
+    }
+  },
+  {
+    "id": "noor-e-hayat-counselling",
+    "status": "help",
+    "href": "https://www.afghanwomensupport.ch/projects/mental-health-support",
+    "source": "https://www.afghanwomensupport.ch/projects/mental-health-support",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Noor-e-Hayat · Free online counselling",
+      "summary": "Afghan Women Support lets you choose a psychologist and request a time online. The provider lists counsellors who speak Dari.",
+      "eligibility": "Afghan women in Afghanistan. The provider does not publish a minimum age. Ask about booking for a minor before sharing any personal information.",
+      "materials": "The provider’s programme page lists no document requirement. Check what the calendar asks for before continuing. Questions can be sent to mentalhealth@afghanwomensupport.ch.",
+      "cost": "Sessions are free for Afghan women in Afghanistan.",
+      "timing": "Choose a slot shown by a counsellor’s booking calendar.",
+      "action": "Choose a counsellor on the programme page"
+    },
+    "zh": {
+      "title": "Noor-e-Hayat · 免费线上心理辅导",
+      "summary": "Afghan Women Support 提供线上心理辅导。可选择心理咨询师并预约，项目页列有会讲达里语的咨询师。",
+      "eligibility": "面向住在阿富汗的阿富汗女性。机构未公布最低年龄。替未成年人预约前，可先确认年龄要求再提供个人信息。",
+      "materials": "项目页未列证件要求。继续前先核对预约日历需要填写的信息。可发电邮给 mentalhealth@afghanwomensupport.ch 咨询。",
+      "cost": "阿富汗境内的阿富汗女性可免费使用。",
+      "timing": "按心理咨询师的预约日历选择可用时间。",
+      "action": "到项目页选择心理咨询师"
+    },
+    "prs": {
+      "title": "نور حیات · مشاورۀ رایگان آنلاین",
+      "summary": "بنیاد حمایت از زنان افغان مشاورۀ آنلاین فراهم می‌کند. می‌توانید یک روان‌شناس و وقت مناسب انتخاب کنید. شماری از مشاوران به دری صحبت می‌کنند.",
+      "eligibility": "برای زنان افغان ساکن افغانستان. حداقل سن نشر نشده است. پیش از شریک‌ساختن معلومات شخصی، دربارۀ گرفتن وقت برای فرد زیر سن بپرسید.",
+      "materials": "در صفحۀ برنامه سندی خواسته نشده است. پیش از ثبت وقت، معلومات خواسته‌شده در تقویم را بررسی کنید. پرسش‌ها را به mentalhealth@afghanwomensupport.ch بفرستید.",
+      "cost": "جلسات برای زنان افغان ساکن افغانستان رایگان است.",
+      "timing": "یکی از وقت‌های آزاد را در تقویم روان‌شناس انتخاب کنید.",
+      "action": "در صفحۀ برنامه یک روان‌شناس انتخاب کنید"
+    },
+    "ps": {
+      "title": "نور حیات · وړیا انلاین رواني مشوره",
+      "summary": "افغان وېمن سپورټ انلاین مشوره وړاندې کوي. روانپوه او وخت ټاکلای شئ. د پروګرام پر پاڼه د دري ژبي مشاورینو نومونه هم شته.",
+      "eligibility": "د هغو افغان ښځو لپاره چې په افغانستان کې اوسېږي. د عمر ټیټ حد نه دی اعلان شوی. د کم‌عمره کس د وخت غوښتلو په اړه د شخصي معلوماتو له شریکولو مخکې پوښتنه وکړئ.",
+      "materials": "د پروګرام پر پاڼه د اسنادو شرط نشته. د وخت له نیولو مخکې وګورئ چې په مهالوېش کې کوم معلومات غوښتل کېږي. خپلې پوښتنې mentalhealth@afghanwomensupport.ch ته لېږلای شئ.",
+      "cost": "په افغانستان کې مېشتو افغان ښځو ته غونډې وړیا دي.",
+      "timing": "د روانپوه له مهالوېش څخه شته وخت وټاکئ.",
+      "action": "د پروګرام پر پاڼه روانپوه وټاکئ"
+    }
+  },
+  {
+    "id": "empowerher-workshops",
+    "status": "watch",
+    "href": "https://www.empowerher-initiative.org/mentorship",
+    "source": "https://www.empowerher-initiative.org/mentorship",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "EmpowerHer · Seven online mentorship workshops",
+      "summary": "The seven workshops are résumé and personal statement, creative writing and storytelling, leadership and personal development, web development, creative arts, cultural exchange and language learning, and public speaking.",
+      "eligibility": "Afghan girls in Afghanistan or elsewhere in the Middle East or Central Asia, with intermediate or advanced English. The provider prefers applicants aged 14 and older and states no fixed minimum age.",
+      "materials": "Apply to the specific workshop when its form reopens. The provider’s impact report says applications are assessed on original written responses. Check the new form for that workshop’s exact materials.",
+      "cost": "The workshops and mentorship are free.",
+      "timing": "All seven application forms had closed when checked. The provider has not published the next opening date. Ask at info@empowerher-initiative.org.",
+      "action": "Check the official workshop list for the next intake"
+    },
+    "zh": {
+      "title": "EmpowerHer · 七项线上导师工作坊",
+      "summary": "七项分别为简历与个人陈述、创意写作与故事表达、领导力与个人发展、网页开发、创意艺术、文化交流与语言学习、沟通与公众演讲。",
+      "eligibility": "面向住在阿富汗或中东、中亚其他国家的阿富汗女孩，要求中级或高级英语。机构优先考虑 14 岁及以上申请者，未设硬性年龄下限。",
+      "materials": "重开后，通过对应工作坊的表单独立申请。项目年度报告称，原创书面回答是评审重点。请以新一轮该工作坊的表单为准。",
+      "cost": "工作坊和导师辅导免费。",
+      "timing": "核对时七份表单均已关闭。下一轮开放日期尚未公布，可发邮件至 info@empowerher-initiative.org 咨询。",
+      "action": "到工作坊官网查看下一轮招生"
+    },
+    "prs": {
+      "title": "EmpowerHer · هفت کارگاه آنلاین با رهنما",
+      "summary": "کارگاه‌ها شامل نوشتن خلص سوانح و بیانیۀ شخصی، نویسندگی خلاق و داستان‌گویی، رهبری و رشد فردی، ساخت وب‌سایت، هنرهای خلاق، تبادل فرهنگی و آموزش زبان، و سخنرانی در جمع است.",
+      "eligibility": "دختران افغان ساکن افغانستان یا دیگر کشورهای خاورمیانه و آسیای مرکزی با انگلیسی متوسط یا پیشرفته. سن ۱۴ سال به بالا ترجیح داده می‌شود و حداقل سن قطعی تعیین نشده است.",
+      "materials": "پس از بازشدن فورم، برای همان کارگاه درخواست دهید. طبق گزارش سالانه، پاسخ‌های نوشتاری خودتان در گزینش مهم است. مواد دقیق را در فورم دور تازه بررسی کنید.",
+      "cost": "کارگاه‌ها و رهنمایی رایگان‌اند.",
+      "timing": "در زمان بررسی، هر هفت فورم بسته بود. تاریخ دور بعد هنوز نشر نشده است. از راه info@empowerher-initiative.org بپرسید.",
+      "action": "فهرست رسمی کارگاه‌ها و دور بعدی را بررسی کنید"
+    },
+    "ps": {
+      "title": "EmpowerHer · د لارښوونې اووه انلاین ورکشاپونه",
+      "summary": "ورکشاپونه د ژوندلیک او شخصي بیان لیکل، تخلیقي لیکنه او کیسه ویل، مشري او شخصي وده، د وېبپاڼو جوړول، تخلیقي هنرونه، کلتوري تبادله او ژبه، او عامه وینا رانغاړي.",
+      "eligibility": "هغو افغان نجونو ته چې په افغانستان یا د منځني ختیځ او منځنۍ اسیا په نورو هېوادونو کې اوسېږي او منځنۍ یا پرمختللې انګلیسي یې زده وي. ۱۴ کلنو او تر هغه مشرانو ته لومړیتوب ورکول کېږي. د عمر ټیټ حد نه دی ټاکل شوی.",
+      "materials": "چې فورمه بیا پرانیستل شي، د هماغه ورکشاپ لپاره غوښتنلیک ورکړئ. د کلني راپور له مخې خپل لیکلي ځوابونه د ټاکنې لپاره مهم دي. دقیق شرایط په نوې فورمه کې وګورئ.",
+      "cost": "ورکشاپونه او لارښوونه وړیا دي.",
+      "timing": "د کتنې پر مهال ټولې اووه فورمې تړلې وې. د بل پړاو نېټه لا نه ده خپره شوې. info@empowerher-initiative.org ته پوښتنه لېږلای شئ.",
+      "action": "د ورکشاپونو په رسمي لېست کې بل پړاو وګورئ"
+    }
+  },
+  {
+    "id": "afso-academic-bridge",
+    "status": "apply",
+    "href": "https://www.afsousa.org/student-success",
+    "source": "https://www.afsousa.org/student-success",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "AFSO · Online university preparation",
+      "summary": "Academic bridge courses, English lessons and mentoring for women living in Afghanistan.",
+      "eligibility": "Afghan women in Afghanistan who completed grade 12 or an equivalent programme, with A2 English and an internet-enabled device. Ask admissions about alternative school certificates.",
+      "materials": "Clear digital copies of your tazkira or national ID and grade 12 certificate or diploma. Additional records are optional. The form asks you to sign in to Google. For questions, contact transitions@afsousa.org.",
+      "cost": "No tuition.",
+      "timing": "Applications are reviewed in the order received as space becomes available. The programme gives no guaranteed response date.",
+      "action": "Open the official page and choose Apply"
+    },
+    "zh": {
+      "title": "AFSO · 在线大学预备课程",
+      "summary": "为留在阿富汗境内的女性提供大学预备课程、英语课和导师辅导。",
+      "eligibility": "居住在阿富汗的女性，完成 12 年级或同等课程，英语达到 A2，且有能上网的设备。持替代教育项目证书，可先向招生团队确认。",
+      "materials": "准备清晰的阿富汗国民身份证（Tazkira）或国家身份证件，以及 12 年级结业证书或文凭的电子版。其他学业记录可选。表单需要登录 Google。如有疑问，请联系 transitions@afsousa.org。",
+      "cost": "免学费。",
+      "timing": "滚动收件，有名额时按申请顺序审理。项目未承诺回复日期。",
+      "action": "打开官网并点击 Apply"
+    },
+    "prs": {
+      "title": "AFSO · آمادگی آنلاین برای دانشگاه",
+      "summary": "کورس‌های آمادگی دانشگاه، آموزش انگلیسی و راهنمایی برای زنانی که در افغانستان زندگی می‌کنند.",
+      "eligibility": "زنان افغان مقیم افغانستان که صنف دوازدهم یا معادل آن را تمام کرده‌اند، انگلیسی در سطح A2 می‌دانند و به دستگاه دارای انترنت دسترسی دارند. دربارۀ گواهی‌های آموزشی جایگزین از بخش پذیرش بپرسید.",
+      "materials": "نسخۀ دیجیتالی خوانا از تذکره یا کارت هویت ملی و سند فراغت صنف دوازدهم. افزودن اسناد دیگر اختیاری است. برای باز کردن فرم وارد حساب گوگل شوید. اگر پرسشی دارید به transitions@afsousa.org بنویسید.",
+      "cost": "بدون فیس تحصیل.",
+      "timing": "درخواست‌ها به ترتیب دریافت و با توجه به ظرفیت بررسی می‌شوند. زمان مشخصی برای پاسخ تضمین نشده است.",
+      "action": "صفحۀ رسمی را باز کنید و Apply را بزنید"
+    },
+    "ps": {
+      "title": "AFSO · د پوهنتون لپاره انلاین چمتووالی",
+      "summary": "په افغانستان کې مېشتو ښځو ته د پوهنتون چمتووالي کورسونه، د انګلیسي زده‌کړه او لارښوونه.",
+      "eligibility": "په افغانستان کې مېشتې افغان ښځې چې دولسم ټولګی یا معادل پروګرام یې بشپړ کړی، انګلیسي یې د A2 په کچه ده او انټرنېټ لرونکې وسیله لري. د بدیلو ښوونیزو سندونو په اړه له ادارې وپوښتئ.",
+      "materials": "د تذکرې یا ملي هویت کارت او د دولسم ټولګي د سند روښانه ډیجیټلي کاپۍ. نور اسناد اختیاري دي. د فورمې لپاره خپل ګوګل حساب ته ننوځئ. د پوښتنو لپاره transitions@afsousa.org ته ولیکئ.",
+      "cost": "د زده‌کړې فیس نشته.",
+      "timing": "غوښتنلیکونه د ترلاسه کېدو په ترتیب او د خالي ځایونو په شتون کې ارزول کېږي. د ځواب ټاکلې نېټه نه ده اعلان شوې.",
+      "action": "رسمي پاڼه پرانیزئ او Apply وټاکئ"
+    },
+    "extra": [
+      {
+        "href": "https://forms.gle/9C4akeSTYLSGQdJh7",
+        "en": "Open the AFSO form with Google sign-in",
+        "zh": "打开 AFSO 申请表（需登录 Google）",
+        "prs": "فرم AFSO را با ورود به حساب گوگل باز کنید",
+        "ps": "د ګوګل حساب له لارې د AFSO فورمه پرانیزئ"
+      }
+    ]
+  },
+  {
+    "id": "osce-human-rights-ma",
+    "status": "apply",
+    "href": "https://osce.embark.com/apply/MAHRS2027",
+    "source": "https://osce-academy.net/admission-2/apply-to-ma-in-human-rights-and-sustainability-mahrs/",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "OSCE Academy · MA in Human Rights and Sustainability",
+      "summary": "An 18-month programme for applicants with university education, starting in Bishkek and continuing at a partner university. Shortlisted applicants must attend written tests in person.",
+      "eligibility": "Afghan citizens can apply. A relevant bachelor’s degree (240 ECTS or equivalent), specialist diploma or final-year enrolment is required. Advanced English and relevant professional or research interest are expected.",
+      "materials": "Use a personal email for the portal. Prepare academic records, a statement of purpose and references. Provide IELTS Academic 6.5 or TOEFL iBT 90 if available. Shortlisted applicants without a score take the Academy’s English test.",
+      "cost": "No tuition. Admitted students receive €450 a month, basic medical coverage where eligible and economy round-trip travel subject to Academy rules. Applicants cover their own test travel and accommodation.",
+      "timing": "Apply by 31 January 2027, 11 p.m. Bishkek time. Shortlisted applicants take tests in March or April 2027.",
+      "action": "Open the official MA application"
+    },
+    "zh": {
+      "title": "欧安组织学院 · 人权与可持续发展硕士",
+      "summary": "为有本科背景的人开设的 18 个月硕士项目。第一年在比什凯克，后续到合作院校继续学习。入围者须现场参加笔试。",
+      "eligibility": "接受阿富汗公民。要求相关专业本科（240 欧洲学分或同等学历）、专家文凭或本科末年在读，具备高级英语及相关工作或研究兴趣。",
+      "materials": "用个人邮箱注册。准备学业记录、个人陈述和推荐信。如有学术类雅思 6.5 分或托福网考 90 分的成绩可提交。无成绩的入围者须参加学院英语考试。",
+      "cost": "免学费。录取者每月获 450 欧元资助，符合条件者有基本医疗保险和按校规提供的经济舱往返交通。申请人的赴考交通和住宿自理。",
+      "timing": "2027 年 1 月 31 日比什凯克时间 23:00 截止。入围者在 2027 年 3 至 4 月参加考试。",
+      "action": "打开官方硕士申请入口"
+    },
+    "prs": {
+      "title": "اکادمی سازمان امنیت و همکاری اروپا · ماستری حقوق بشر و پایداری",
+      "summary": "دورۀ ۱۸ ماهه برای کسانی که تحصیلات دانشگاهی دارند. سال اول در بیشکک و ادامۀ دوره در دانشگاه همکار است. افراد راه‌یافته به مرحلۀ بعد امتحان کتبی حضوری می‌دهند.",
+      "eligibility": "شهروندان افغانستان می‌توانند درخواست بدهند. لیسانس مرتبط با ۲۴۰ واحد اروپایی یا معادل آن، دیپلوم تخصصی یا تحصیل در سال آخر لیسانس لازم است. انگلیسی پیشرفته و علاقۀ کاری یا پژوهشی مرتبط نیز ضروری است.",
+      "materials": "با ایمیل شخصی حساب بسازید و اسناد تحصیلی، انگیزه‌نامه و توصیه‌نامه‌ها را آماده کنید. در صورت داشتن آیلتس اکادمیک ۶٫۵ یا تافل انترنتی ۹۰، نمره را بفرستید. نامزدان راه‌یافته بدون نمره امتحان انگلیسی اکادمی را می‌دهند.",
+      "cost": "فیس تحصیل ندارد. پذیرفته‌شدگان هر ماه ۴۵۰ یورو، بیمۀ صحی ابتدایی در صورت واجد شرایط بودن و سفر رفت‌وبرگشت درجۀ اقتصادی طبق مقررات اکادمی دریافت می‌کنند. سفر و اقامت برای امتحان به عهدۀ متقاضی است.",
+      "timing": "مهلت تا ساعت ۱۱ شب ۳۱ جنوری ۲۰۲۷ به وقت بیشکک است. امتحان نامزدان راه‌یافته در مارچ یا اپریل ۲۰۲۷ برگزار می‌شود.",
+      "action": "درخواست رسمی ماستری را باز کنید"
+    },
+    "ps": {
+      "title": "د اروپا د امنیت او همکارۍ سازمان اکاډمي · د بشري حقونو او پایښت ماسټري",
+      "summary": "د پوهنتوني زده‌کړو لرونکو لپاره ۱۸ میاشتنی پروګرام دی. لومړی کال په بشکیک او د زده‌کړو پاتې برخه په همکار پوهنتون کې ده. لنډ لېست ته ټاکل شوي کسان حضوري لیکلې ازموینه ورکوي.",
+      "eligibility": "افغان وګړي غوښتنلیک ورکولای شي. په اړونده برخه کې لیسانس له ۲۴۰ اروپايي کریډیټونو یا معادل سره، تخصصي ډیپلوم یا د لیسانس وروستی کال، او پرمختللې انګلیسي او اړونده کاري یا څېړنیزه لېوالتیا پکار ده.",
+      "materials": "په شخصي برېښنالیک حساب جوړ کړئ. تحصیلي اسناد، د موخې لیک او سپارښتنلیکونه تیار کړئ. که لرئ، د اکاډمیک IELTS ۶٫۵ یا انلاین TOEFL ۹۰ نمرې وسپارئ. ټاکل شوي کسان چې نمرې نه لري، د اکاډمۍ د انګلیسي ازموینه ورکوي.",
+      "cost": "د زده‌کړې فیس نشته. منل شوي کسان میاشتني ۴۵۰ یورو، که شرایط پوره کړي لومړنۍ روغتیايي بیمه، او د اکاډمۍ له مقرراتو سره سم اقتصادي رفت‌وبرګشت سفر ترلاسه کوي. د ازموینې سفر او اوسېدو لګښت د غوښتونکي پر غاړه دی.",
+      "timing": "د بشکیک پر وخت د ۲۰۲۷ کال د جنورۍ پر ۳۱مه د شپې ۱۱ بجې وروستۍ نېټه ده. ټاکل شوي کسان په مارچ یا اپریل کې ازموینه ورکوي.",
+      "action": "د ماسټرۍ رسمي غوښتنلیک پرانیزئ"
+    },
+    "extra": [
+      {
+        "href": "https://osce-academy.net/admission-2/admission-timeline/",
+        "en": "Check the in-person test arrangements",
+        "zh": "核对现场考试安排",
+        "prs": "ترتیبات امتحان حضوری را بررسی کنید",
+        "ps": "د حضوري ازموینې ترتیبات وګورئ"
+      },
+      {
+        "href": "https://osce-academy.net/admission-2/admission-faqs/",
+        "en": "Read the admissions FAQ",
+        "zh": "查看招生常见问题",
+        "prs": "پرسش‌های رایج پذیرش را بخوانید",
+        "ps": "د داخلې عامې پوښتنې ولولئ"
+      }
+    ]
+  },
+  {
+    "id": "auw-undergraduate-sponsored",
+    "status": "apply",
+    "href": "https://apps.auw.edu.bd/erp/auw/r/112/login",
+    "source": "https://apps.auw.edu.bd/erp/auw/r/112/login",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Asian University for Women · Self-funded or externally sponsored study",
+      "summary": "Undergraduate and preparatory education on campus in Chittagong, Bangladesh. The admissions portal welcomes self-funded or externally sponsored Afghan applicants for fast-track consideration.",
+      "eligibility": "Generally for women who have completed 12 years of school and are within the university’s stated age limit of 22. The university lists at least 60% or equivalent in grades 10 and 12, including at least 60% separately in English and maths.",
+      "materials": "Prepare school results, a personal statement and details of school or community activities. Shortlisted applicants take English and maths tests and interview. Ask admissions where an applicant in Afghanistan would take the test and what proof of funding is needed.",
+      "cost": "The admissions office says its scholarships are currently unavailable for Afghan applicants. Check tuition and external sponsorship costs before applying.",
+      "timing": "The portal accepts enquiries and eligible funded applications. The current Afghan deadline is not listed on the notice.",
+      "action": "Read the Afghan notice and open the AUW portal"
+    },
+    "zh": {
+      "title": "亚洲女子大学 · 自费或第三方资助入学",
+      "summary": "在孟加拉国吉大港线下就读本科或预科。招生门户仍接受可以自费或已获得第三方资助的阿富汗申请者，并可加快审理。",
+      "eligibility": "通常要求女性申请者完成 12 年教育，且符合校方列出的 22 岁年龄限制。10、12 年级成绩通常须达到 60% 或同等水平，英语和数学单科也须各达到 60%。",
+      "materials": "准备学业成绩、个人陈述及课外或社区活动信息。入围后参加英语、数学考试及面试。人在阿富汗时，先向招生部门确认考试地点和资助证明要求。",
+      "cost": "招生部门公告称目前没有提供给阿富汗申请者的校方奖学金。申请前先核对学费及第三方资助范围。",
+      "timing": "门户接受符合资金条件的申请。公告未列出阿富汗申请者本轮截止日期。",
+      "action": "查看阿富汗申请通知并打开招生门户"
+    },
+    "prs": {
+      "title": "دانشگاه آسیایی زنان · تحصیل با هزینۀ شخصی یا حمایت مالی بیرونی",
+      "summary": "دورۀ لیسانس و آمادگی دانشگاه به‌صورت حضوری در چیتاگونگ بنگلادش. درخواست افغان‌هایی که هزینۀ شخصی یا حمایت مالی بیرونی دارند، به روند سریع‌تر بررسی پذیرفته می‌شود.",
+      "eligibility": "معمولاً برای زنانی که ۱۲ سال آموزش را تمام کرده‌اند و محدودۀ سنی اعلام‌شدۀ ۲۲ سال را رعایت می‌کنند. در صنف‌های دهم و دوازدهم معمولاً ۶۰ درصد یا معادل آن، و در انگلیسی و ریاضی هر کدام حداقل ۶۰ درصد لازم است.",
+      "materials": "نمرات مکتب، انگیزه‌نامه و معلومات فعالیت‌های درسی یا اجتماعی را آماده کنید. نامزدان راه‌یافته امتحان انگلیسی و ریاضی و مصاحبه دارند. از بخش پذیرش بپرسید که متقاضی مقیم افغانستان کجا امتحان می‌دهد و چه مدرک مالی لازم است.",
+      "cost": "دفتر پذیرش می‌گوید که فعلاً بورسیۀ دانشگاه برای متقاضیان افغان وجود ندارد. پیش از درخواست فیس و حدود حمایت مالی بیرونی را بررسی کنید.",
+      "timing": "سامانه درخواست افراد دارای تمویل را می‌پذیرد. در اطلاعیه مهلت این دور برای متقاضیان افغان درج نشده است.",
+      "action": "اطلاعیۀ متقاضیان افغان و سامانۀ پذیرش را باز کنید"
+    },
+    "ps": {
+      "title": "د ښځو آسیایي پوهنتون · په خپل لګښت یا د بل بنسټ په مالي ملاتړ زده‌کړه",
+      "summary": "د لیسانس او چمتووالي حضوري زده‌کړې د بنګله‌دېش په چټاګانګ کې دي. د هغو افغانانو غوښتنلیک ژر څېړل کېږي چې خپل لګښت ورکوي یا بهرنی مالي ملاتړ لري.",
+      "eligibility": "عموماً د هغو ښځو لپاره چې ۱۲ کلنې زده‌کړې یې بشپړې کړې او د پوهنتون د ۲۲ کلونو عمر شرط پوره کوي. عموماً د لسم او دولسم ټولګي ۶۰ سلنه یا معادل نمرې او په انګلیسي او ریاضي هره یوه کې لږ تر لږه ۶۰ سلنه پکار دي.",
+      "materials": "د ښوونځي پایلې، د موخې لیک او د ښوونځي یا ټولنې د فعالیتونو معلومات تیار کړئ. ټاکل شوي کسان د انګلیسي او ریاضي ازموینه او مرکه لري. که په افغانستان کې یاست، د ازموینې ځای او د مالي ملاتړ اسناد له داخلې ادارې وپوښتئ.",
+      "cost": "د داخلې اداره وایي چې اوس افغان غوښتونکو ته د پوهنتون بورس نشته. تر غوښتنلیک وړاندې فیس او د بهرني مالي ملاتړ حدود وګورئ.",
+      "timing": "وېبپاڼه د هغو کسانو غوښتنلیک مني چې مالي شرط پوره کوي. د افغان غوښتونکو وروستۍ نېټه په خبرتیا کې نشته.",
+      "action": "د افغان غوښتونکو خبرتیا او د داخلې وېبپاڼه پرانیزئ"
+    },
+    "extra": [
+      {
+        "href": "https://asian-university.org/admissions/who-can-apply/",
+        "en": "Check age and academic requirements",
+        "zh": "核对年龄和学业要求",
+        "prs": "شرایط سن و تحصیل را بررسی کنید",
+        "ps": "د عمر او زده‌کړو شرطونه وګورئ"
+      },
+      {
+        "href": "https://asian-university.org/admissions/how-to-apply/",
+        "en": "Check how to apply and contact admissions",
+        "zh": "查看申请步骤和招生联系方式",
+        "prs": "روش درخواست و اطلاعات تماس پذیرش را ببینید",
+        "ps": "د غوښتنلیک لار او د داخلې اړیکې وګورئ"
+      }
+    ]
+  },
+  {
+    "id": "auaf-online-undergraduate",
+    "status": "watch",
+    "href": "https://www.auaf.edu.af/admissions",
+    "source": "https://www.auaf.edu.af/admissions",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "American University of Afghanistan · Fall 2027 undergraduate intake",
+      "summary": "Undergraduate studies with online classes. The fall 2027 form is marked as not yet available.",
+      "eligibility": "For undergraduate applicants with secondary-school records. Ask AUAF about academic or English-score requirements and alternative documents.",
+      "materials": "The official list includes the AUAF form, a copy of your tazkira and passport if available, a secondary-school transcript and diploma, and results from TOEFL iBT, IELTS, TOEFL PBT or Duolingo. Admissions may request additional evidence by email.",
+      "cost": "Applicants are automatically considered for available scholarships. Check the current tuition schedule and any applicable fee with admissions.",
+      "timing": "Fall 2027 undergraduate deadline and live application form have not been published on the admissions page.",
+      "action": "Check the next undergraduate application"
+    },
+    "zh": {
+      "title": "阿富汗美国大学 · 2027 年秋季线上本科",
+      "summary": "提供线上本科课程。招生页把 2027 年秋季本科表单标为尚未开放。",
+      "eligibility": "面向有中学学业记录的本科申请者。学业或英语分数要求、替代证明能否使用，可向招生办公室确认。",
+      "materials": "官网列出 AUAF 申请表、阿富汗身份证（Tazkira）和如有的护照、中学成绩单及毕业证、托福网考、雅思、纸笔托福或多邻国英语测试成绩。招生部门可能发邮件要求补充材料。",
+      "cost": "提交申请会自动纳入奖学金评估。学费和可能的费用请向招生部门核对。",
+      "timing": "招生页尚未公布 2027 年秋季本科的可用申请表和截止日期。",
+      "action": "查看下一轮本科申请公告"
+    },
+    "prs": {
+      "title": "دانشگاه امریکایی افغانستان · پذیرش آنلاین دور لیسانس خزان ۲۰۲۷",
+      "summary": "دروس آنلاین دور لیسانس. فرم پذیرش خزان ۲۰۲۷ هنوز در دسترس نیست.",
+      "eligibility": "برای داوطلبان لیسانس که اسناد دورۀ مکتب دارند. دربارۀ شرایط نمرات، نمرۀ انگلیسی و اسناد جایگزین از دفتر پذیرش بپرسید.",
+      "materials": "فرم AUAF، نسخۀ تذکره و پاسپورت در صورت داشتن، کارنامۀ مکتب و سند فراغت، و نتیجۀ تافل انترنتی، آیلتس، تافل کتبی یا دولینگو. بخش پذیرش ممکن است از راه ایمیل اسناد بیشتری بخواهد.",
+      "cost": "درخواست‌ها به‌صورت خودکار برای بورسیه‌های موجود بررسی می‌شوند. فیس و هزینه‌های احتمالی را از دفتر پذیرش بپرسید.",
+      "timing": "مهلت و فرم قابل استفاده برای دور خزان ۲۰۲۷ در صفحۀ پذیرش منتشر نشده است.",
+      "action": "اطلاعیۀ دور بعدی لیسانس را ببینید"
+    },
+    "ps": {
+      "title": "د افغانستان امریکایي پوهنتون · د ۲۰۲۷ مني انلاین لیسانس",
+      "summary": "د لیسانس انلاین زده‌کړې. د ۲۰۲۷ مني د داخلې فورمه لا نه ده پرانیستل شوې.",
+      "eligibility": "د لیسانس د هغو غوښتونکو لپاره چې د ښوونځي اسناد لري. د نمرو، انګلیسي او بدیلو سندونو په اړه د داخلې له ادارې وپوښتئ.",
+      "materials": "د AUAF فورمه، د تذکرې کاپي او پاسپورټ که لرئ، د ښوونځي د نمرو پاڼه او د فراغت سند، او د انلاین TOEFL، IELTS، کاغذي TOEFL یا Duolingo پایله. اداره ښايي د برېښنالیک له لارې نور اسناد وغواړي.",
+      "cost": "غوښتنلیکونه په اتومات ډول د شته بورسونو لپاره ارزول کېږي. اوسنی فیس او نور احتمالي لګښتونه له داخلې ادارې وپوښتئ.",
+      "timing": "د ۲۰۲۷ مني وروستۍ نېټه او د غوښتنلیک فعاله فورمه لا نه ده خپره شوې.",
+      "action": "د لیسانس د بل پړاو خبرتیا وګورئ"
+    }
+  },
+  {
+    "id": "passage-afghan-program",
+    "status": "watch",
+    "href": "https://www.passage.com/students/afghan-program",
+    "source": "https://www.passage.com/students/afghan-program",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Passage Afghan Program · Study at a Canadian college or university",
+      "summary": "The programme funds and matches selected Afghan women to Canadian college and university programmes. The current intake is closed.",
+      "eligibility": "The programme is for Afghan women. Check the official next-cohort notice for detailed residency, age and academic requirements. Canadian authorities decide study permits.",
+      "materials": "An email address is enough for the official opening notification. The next application’s document list has not been announced.",
+      "cost": "The programme connects selected candidates with funding. The next round’s coverage and financial terms have not been published on the official page.",
+      "timing": "The current round is closed. The provider has not announced the next opening date.",
+      "action": "Find the official next-intake email form"
+    },
+    "zh": {
+      "title": "Passage 阿富汗项目 · 赴加拿大高校学习",
+      "summary": "为入选的阿富汗女性匹配加拿大高校课程及资金。本轮已经关闭。",
+      "eligibility": "面向阿富汗女性。等下一轮官方公告核对居住地、年龄和学业要求。学习许可由加拿大主管部门决定。",
+      "materials": "订阅开招通知只需邮箱。下一轮申请材料清单尚未公布。",
+      "cost": "项目为入选者对接资金。官网尚未公布下一轮覆盖范围和资金条款。",
+      "timing": "本轮已关闭。下一轮开放日期尚未公布。",
+      "action": "找到官网的下一轮开招通知表"
+    },
+    "prs": {
+      "title": "برنامۀ افغان Passage · تحصیل در کالج یا دانشگاه کانادا",
+      "summary": "برای زنان افغان گزینش‌شده برنامه‌های آموزشی در کانادا و منابع تمویل می‌یابد. دور فعلی بسته است.",
+      "eligibility": "برای زنان افغان است. شرایط محل بودوباش، سن و تحصیل را در اطلاعیهٔ دور آینده بررسی کنید. ادارۀ مسئول کانادا در مورد جواز تحصیل تصمیم می‌گیرد.",
+      "materials": "برای دریافت خبر آغاز دور بعدی یک ایمیل کافی است. فهرست اسناد درخواست دور بعد هنوز منتشر نشده است.",
+      "cost": "برنامه برای افراد برگزیده منابع تمویل می‌یابد. میزان پوشش و شرایط مالی دور بعد در صفحۀ رسمی اعلان نشده است.",
+      "timing": "دور فعلی بسته است. تاریخ آغاز دور بعدی هنوز اعلام نشده است.",
+      "action": "فرم رسمی اطلاع‌رسانی دور بعد را پیدا کنید"
+    },
+    "ps": {
+      "title": "د افغانانو Passage پروګرام · په کاناډايي کالج یا پوهنتون کې زده‌کړه",
+      "summary": "غوره شوې افغان ښځې د کاناډا له تحصیلي پروګرامونو او مالي ملاتړ سره نښلوي. اوسنی پړاو تړلی دی.",
+      "eligibility": "د افغان ښځو لپاره دی. د استوګنې، عمر او زده‌کړو شرطونه د نوي پړاو په رسمي اعلان کې وګورئ. د زده‌کړې د اجازې پرېکړه د کاناډا اړونده اداره کوي.",
+      "materials": "د بل پړاو د خبرتیا لپاره برېښنالیک بس دی. د بل غوښتنلیک د اسنادو لېست لا نه دی اعلان شوی.",
+      "cost": "پروګرام غوره شوي کسان له مالي سرچینو سره نښلوي. د راتلونکي پړاو مالي شرایط او پوښښ په رسمي پاڼه کې لا نه دي خپاره شوي.",
+      "timing": "اوسنی پړاو تړلی دی. د نوي پړاو د پیل نېټه لا نه ده اعلان شوې.",
+      "action": "د نوي پړاو د خبرتیا رسمي فورمه ومومئ"
+    }
+  },
+  {
+    "id": "darakht-english-for-beginners",
+    "status": "learn",
+    "href": "https://darakhtdanesh.org/en/english-for-beginners/",
+    "source": "https://darakhtdanesh.org/en/courses/",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Darakht-e Danesh · English for Beginners",
+      "summary": "An online course from Queen’s University covering basic conversation and grammar. The provider estimates six weeks of study.",
+      "eligibility": "Anyone starting English. The course has no published age or residency restriction.",
+      "materials": "Create a DD Courses account with your name, username, password, and email. The public registration form shows no ID upload.",
+      "cost": "Free, including the completion certificate.",
+      "timing": "Self-paced. On the course page, select Access the Course and sign in to enrol.",
+      "action": "Open the beginner English course"
+    },
+    "zh": {
+      "title": "Darakht-e Danesh · 零基础英语",
+      "summary": "加拿大女王大学开设的线上课，学基础会话和语法。项目方预计约六周可学完。",
+      "eligibility": "适合英语初学者。官网未列年龄或居住地限制。",
+      "materials": "用姓名、用户名、密码和邮箱创建 DD Courses 账号。公开登记表未显示证件上传项。",
+      "cost": "免费，含结课证书。",
+      "timing": "按自己的进度学习。点击课程页的 Access the Course，登录后选课。",
+      "action": "打开零基础英语课程"
+    },
+    "prs": {
+      "title": "درخت دانش · انگلیسی برای مبتدیان",
+      "summary": "کورس آنلاین دانشگاه کویینز برای مکالمه و دستور زبان ابتدایی. مدت پیشنهادی حدود شش هفته است.",
+      "eligibility": "برای هر کسی که تازه انگلیسی را آغاز می‌کند. محدودیت سنی یا محل اقامت نشر نشده است.",
+      "materials": "برای حساب کورس‌های درخت دانش نام، نام کاربری، رمز و ایمیل آماده کنید. در فورم عمومی بخش بارگذاری سند هویت دیده نمی‌شود.",
+      "cost": "رایگان، همراه با گواهی تکمیل کورس.",
+      "timing": "با سرعت دلخواه. در صفحۀ کورس دکمۀ دسترسی را بزنید و پس از ورود ثبت‌نام کنید.",
+      "action": "کورس انگلیسی برای مبتدیان را باز کنید"
+    },
+    "ps": {
+      "title": "درخت دانش · د پیل کوونکو لپاره انګلیسي",
+      "summary": "د کوینز پوهنتون انلاین کورس د لومړنیو خبرو او ګرامر لپاره. د زده کړې اټکلي موده شپږ اوونۍ ده.",
+      "eligibility": "هر هغه څوک چې انګلیسي پیلوي. د عمر یا استوګنځي محدودیت نه دی خپور شوی.",
+      "materials": "د درخت دانش د کورسونو حساب لپاره نوم، کارن نوم، پټنوم او برېښنالیک چمتو کړئ. په عامه فورمه کې د پېژندپاڼې پورته کول نه ښکاري.",
+      "cost": "وړیا دی او د بشپړولو سند هم وړیا دی.",
+      "timing": "په خپل سرعت زده کړه وکړئ. د کورس د لاسرسي تڼۍ کېکاږئ، ننوځئ او نوم‌لیکنه وکړئ.",
+      "action": "د پیل کوونکو د انګلیسي کورس پرانیزئ"
+    }
+  },
+  {
+    "id": "darakht-be-safe-online",
+    "status": "learn",
+    "href": "https://darakhtdanesh.org/en/be-safe-online/",
+    "source": "https://righttolearn.ca/protecting-yourself-from-scams/",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Darakht-e Danesh · Be Safe Online",
+      "summary": "Learn to protect accounts and privacy and respond to online harassment. Offered in Dari, Pashto and English.",
+      "eligibility": "Anyone who uses a phone or computer, including women and girls. No minimum age is listed on the course page.",
+      "materials": "Create a DD Courses account with your name, username, password and email. Use a device you can safely study on.",
+      "cost": "Free.",
+      "timing": "Self-paced. On the course page, select Access the Course and sign in to enrol.",
+      "action": "Open the online safety course"
+    },
+    "zh": {
+      "title": "Darakht-e Danesh · 上网安全课",
+      "summary": "学习保护账号和隐私、应对网上骚扰。有达里语、普什图语和英语版。",
+      "eligibility": "使用手机或电脑的人都可以学，包括女性和女孩。课程页未列最低年龄。",
+      "materials": "用姓名、用户名、密码和邮箱创建 DD Courses 账号。请使用可以安全学习的设备。",
+      "cost": "免费。",
+      "timing": "按自己的进度学习。点击课程页的 Access the Course，登录后选课。",
+      "action": "打开上网安全课"
+    },
+    "prs": {
+      "title": "درخت دانش · امنیت آنلاین",
+      "summary": "روش حفاظت از حساب‌ها و حریم خصوصی و برخورد با آزار آنلاین را یاد بگیرید. به دری، پشتو و انگلیسی عرضه می‌شود.",
+      "eligibility": "کاربران تیلفون یا کمپیوتر، از جمله زنان و دختران. در صفحۀ کورس حداقل سن نشر نشده است.",
+      "materials": "برای حساب کورس‌های درخت دانش نام، نام کاربری، رمز و ایمیل آماده کنید. از دستگاهی استفاده کنید که یادگیری در آن برایتان امن باشد.",
+      "cost": "رایگان.",
+      "timing": "با سرعت دلخواه. در صفحۀ کورس دکمۀ دسترسی را بزنید و پس از ورود ثبت‌نام کنید.",
+      "action": "کورس امنیت آنلاین را باز کنید"
+    },
+    "ps": {
+      "title": "درخت دانش · انلاین خوندیتوب",
+      "summary": "د حسابونو او محرمیت ساتل او د انلاین ځورونې پر وړاندې غبرګون زده کړئ. په دري، پښتو او انګلیسي کې شته.",
+      "eligibility": "د ټیلیفون او کمپیوټر کاروونکي، د ښځو او نجونو په ګډون. د کورس پر پاڼه لږ تر لږه عمر نه دی ښودل شوی.",
+      "materials": "د درخت دانش د کورسونو حساب لپاره نوم، کارن نوم، پټنوم او برېښنالیک چمتو کړئ. داسې وسیله وکاروئ چې زده کړه پرې درته خوندي وي.",
+      "cost": "وړیا.",
+      "timing": "په خپل سرعت زده کړه وکړئ. د کورس د لاسرسي تڼۍ کېکاږئ، ننوځئ او نوم‌لیکنه وکړئ.",
+      "action": "د انلاین خوندیتوب کورس پرانیزئ"
+    }
+  },
+  {
+    "id": "sahar-thrive-coursera",
+    "status": "watch",
+    "href": "https://www.sahareducation.org/join-a-program",
+    "source": "https://www.sahareducation.org/thrive",
+    "checked": "2026-11-29",
+    "en": {
+      "title": "Sahar Education · Thrive Coursera courses",
+      "summary": "Sahar’s programme gives Afghan women and girls access to Coursera courses in subjects like languages, computing and business.",
+      "eligibility": "Designed for women and girls inside Afghanistan. Afghan refugees and immigrants abroad can also qualify.",
+      "materials": "Sahar’s public page has no current form or document checklist. Wait for instructions before sending any documents.",
+      "cost": "Courses were free through the programme.",
+      "timing": "Sahar’s enrolment page explicitly says registration is closed. It lists no reopening date.",
+      "action": "Check Sahar’s enrolment notice"
+    },
+    "zh": {
+      "title": "Sahar Education · Thrive 网课",
+      "summary": "Sahar 的项目为阿富汗女性和女孩提供 Coursera 的语言、计算机和商业课程。",
+      "eligibility": "主要面向阿富汗境内女性和女孩，境外的阿富汗难民和移民也可能符合条件。",
+      "materials": "Sahar 未公布当前申请表或材料清单。等项目方公布受理方式后再提交个人文件。",
+      "cost": "通过该项目参加的课程免费。",
+      "timing": "Sahar 的实际招生页写明已关闭，未公布下一轮。",
+      "action": "查看 Sahar 招生公告"
+    },
+    "prs": {
+      "title": "سحر · کورس‌های تریو در Coursera",
+      "summary": "برنامۀ سحر برای زنان و دختران افغان کورس‌های زبان، کمپیوتر و تجارت در Coursera فراهم می‌کند.",
+      "eligibility": "برای زنان و دختران داخل افغانستان طرح شده است. پناهندگان و مهاجران افغان بیرون از کشور نیز ممکن است واجد شرایط باشند.",
+      "materials": "سحر فعلاً فورم یا فهرست اسناد نشر نکرده است. پیش از فرستادن هر سند منتظر رهنمود برنامه باشید.",
+      "cost": "کورس‌ها از راه این برنامه رایگان بودند.",
+      "timing": "صفحۀ ثبت‌نام سحر صریحاً می‌گوید ثبت‌نام بسته است. زمان دور بعد نشر نشده است.",
+      "action": "اطلاعیۀ ثبت‌نام سحر را ببینید"
+    },
+    "ps": {
+      "title": "سحر · د Coursera تریو کورسونه",
+      "summary": "د سحر پروګرام افغان ښځو او نجونو ته په Coursera کې د ژبو، کمپیوټر او سوداګرۍ کورسونه برابروي.",
+      "eligibility": "په اصل کې د افغانستان دننه ښځو او نجونو لپاره دی. په بهر کې افغان کډوال او مهاجر هم ښايي وړ وي.",
+      "materials": "سحر اوسنۍ فورمه یا د اسنادو لېست نه دی خپور کړی. د اسنادو له لېږلو مخکې د پروګرام لارښوونې ته انتظار وباسئ.",
+      "cost": "د دې پروګرام له لارې کورسونه وړیا وو.",
+      "timing": "د سحر د نوم‌لیکنې پاڼه وایي نوم‌لیکنه تړل شوې ده. د بل پړاو نېټه نه ده خپره شوې.",
+      "action": "د سحر د نوم‌لیکنې خبرتیا وګورئ"
+    }
+  },
+  {
+    "id": "uopeople-afghan-scholarship",
+    "status": "watch",
+    "href": "https://www.uopeople.edu/tuition-free/scholarships/afghan-womens-scholarship-fund/",
+    "source": "https://catalog.uopeople.edu/ug_term1_item/undergraduate-admissions/application-deadlines",
+    "checked": "2026-11-29",
+    "extra": [
+      {
+        "href": "https://www.uopeople.edu/become-student/admissions/how-to-apply/",
+        "en": "Read the undergraduate application steps",
+        "zh": "核对本科普通申请流程",
+        "prs": "مراحل درخواست لیسانس را بخوانید",
+        "ps": "د لېسانس د غوښتنلیک پړاوونه ولولئ"
+      }
+    ],
+    "en": {
+      "title": "University of the People · Afghan Women’s Scholarship",
+      "summary": "The university lists a scholarship for women in Afghanistan studying an online bachelor’s degree. Ask Admissions whether it has places and which fees it covers before paying.",
+      "eligibility": "Women in Afghanistan who meet the university’s bachelor’s entry rules.",
+      "materials": "Check the online admissions requirements. Prepare school records and any required proof of English. The fund’s page lists no separate scholarship form.",
+      "cost": "Regular admission has a US$60 application fee and assessment fees. Confirm any waiver or grant coverage with Admissions.",
+      "timing": "The general term starting 28 January 2027 has a 7 January application deadline. Current Afghan scholarship places are not stated on the fund’s page.",
+      "action": "Check the scholarship and contact Admissions"
+    },
+    "zh": {
+      "title": "University of the People · 阿富汗女性奖学金",
+      "summary": "学校设有供阿富汗境内女性攻读线上学士学位的奖学金。交费前先请招生办公室确认有没有名额、哪些费用能减免。",
+      "eligibility": "人在阿富汗，并符合该校本科录取条件的女性。",
+      "materials": "按普通本科要求准备学业材料及所需英语证明。奖学金页没有独立申请表。",
+      "cost": "普通申请收取 60 美元申请费，另有课程考核费。资助覆盖哪些费用，先向招生办公室确认。",
+      "timing": "2027 年 1 月 28 日开学的普通批次于 1 月 7 日截止。奖学金页未公布当前名额。",
+      "action": "查看奖学金并联系招生办公室"
+    },
+    "prs": {
+      "title": "دانشگاه مردم · بورسیۀ زنان افغان",
+      "summary": "دانشگاه بورسیه‌ای برای تحصیل آنلاین زنان داخل افغانستان در مقطع لیسانس معرفی کرده است. پیش از پرداخت، از دفتر پذیرش دربارۀ ظرفیت و هزینه‌های تحت پوشش بپرسید.",
+      "eligibility": "زنان ساکن افغانستان که شرایط ورود به دورۀ لیسانس دانشگاه را دارند.",
+      "materials": "سوابق درسی و هر مدرک زبان انگلیسی لازم را طبق رهنمود پذیرش آماده کنید. برای این بورسیه فورم جداگانه‌ای در صفحۀ آن نیست.",
+      "cost": "درخواست عادی ۶۰ دالر فیس دارد و فیس ارزیابی کورس‌ها جدا است. دربارۀ معافیت و پوشش بورسیه از دفتر پذیرش بپرسید.",
+      "timing": "مهلت دور عادی که ۲۸ جنوری ۲۰۲۷ آغاز می‌شود، ۷ جنوری است. ظرفیت فعلی بورسیۀ زنان افغان نشر نشده است.",
+      "action": "صفحۀ بورسیه و راه تماس با دفتر پذیرش را ببینید"
+    },
+    "ps": {
+      "title": "د خلکو پوهنتون · د افغان ښځو بورس",
+      "summary": "پوهنتون په افغانستان کې د مېشتو ښځو د انلاین لېسانس لپاره بورس ښيي. له پیسو ورکولو مخکې د داخلې له دفتر څخه د ځایونو او پوښل کېدونکو لګښتونو پوښتنه وکړئ.",
+      "eligibility": "په افغانستان کې ښځې چې د پوهنتون د لېسانس د داخلې شرطونه پوره کوي.",
+      "materials": "د داخلې له لارښود سره سم ښوونیز اسناد او که لازم وي د انګلیسي ژبې سند چمتو کړئ. د بورس پر پاڼه جلا فورمه نشته.",
+      "cost": "عادي غوښتنلیک ۶۰ امریکایي ډالر لګښت لري او د کورس د ارزونې فیس جلا دی. د فیس معافیت یا د بورس د پوښښ په اړه له دفتره پوښتنه وکړئ.",
+      "timing": "د ۲۰۲۷ د جنورۍ پر ۲۸مه پیلېدونکي عادي پړاو مهلت د جنورۍ ۷مه ده. د افغان ښځو د بورس اوسنۍ څوکۍ نه دي اعلان شوې.",
+      "action": "د بورس معلومات او د داخلې د دفتر اړیکه وګورئ"
+    }
+  }
+]

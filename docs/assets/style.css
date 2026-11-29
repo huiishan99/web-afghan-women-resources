@@ -311,6 +311,7 @@ main { min-block-size: 44vh; }
   border-block-end: 1px solid var(--rule);
 }
 .directory-heading p, .category-heading p { margin-block-start: .32rem; color: var(--muted); }
+.directory-projects { display: inline-block; margin-block-start: .52rem; font-weight: 700; }
 .directory-layout {
   display: grid;
   grid-template-columns: minmax(11rem, 13rem) minmax(0, 1fr);
@@ -536,6 +537,44 @@ main { min-block-size: 44vh; }
   border-inline-start: 3px solid var(--rust);
   background: var(--safety);
 }
+.project-index .guide-nav { margin-block-start: 0; }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 1.35rem clamp(1.1rem, 3.5vw, 2.6rem);
+  margin-block-start: 1rem;
+}
+.project-card {
+  min-width: 0;
+  padding-block: 1rem;
+  border-block-start: 2px solid var(--rule);
+  scroll-margin-block-start: 1rem;
+}
+.project-card:target { border-block-start-color: var(--rust); }
+.project-card > p { margin-block-start: .45rem; }
+.project-details { margin-block: .75rem 1rem; }
+.project-details > div {
+  display: grid;
+  grid-template-columns: minmax(5.6rem, 25%) minmax(0, 1fr);
+  gap: .6rem;
+  padding-block: .5rem;
+  border-block-start: 1px solid var(--rule);
+}
+.project-details dt { font-weight: 700; }
+.project-details dd { margin: 0; overflow-wrap: anywhere; }
+.project-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+.project-action {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding: .42rem .8rem;
+  background: var(--rust-dark);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+.project-action:hover { color: white; text-decoration: underline; }
+.project-card .guide-source-checked { color: var(--muted); font-size: .875rem; }
 .guide-grid, .rights-stats, .policy-timeline {
   margin: 1.12rem 0 0;
   padding: 0;
