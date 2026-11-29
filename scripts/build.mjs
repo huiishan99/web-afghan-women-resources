@@ -77,8 +77,8 @@ const categories = {
   },
   information: {
     symbol: 'ⓘ',
-    en: ['Radio & data', 'Find radio broadcasts and national data on women’s rights.', 'Radio and reports'],
-    zh: ['广播与数据', '收听广播节目，查找阿富汗女性处境的统计数据。', '广播与报告'],
+    en: ['Reports, archives & radio', 'Listen to broadcasts and find national data, documented policies and resource directories.', 'Radio, data and archives'],
+    zh: ['报告、档案与广播', '收听广播，查找全国数据、法令档案和资源索引。', '广播、数据与档案'],
   },
   books: {
     symbol: '▱',
@@ -365,7 +365,8 @@ function renderPage(locale, route) {
   const linkTo = id => {
     const item = catalog.find(entry => `resource-${entry.id}` === id)
     const target = item ? (item.category === 'books' ? 'books' : 'resources')
-      : ({ asylum: 'safety', timeline: 'rights', names: 'rights', punishment: 'rights', 'case-counts': 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
+      : guides.safetyAnchors.has(id) ? 'safety'
+        : ({ timeline: 'rights', names: 'rights', punishment: 'rights', 'case-counts': 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
     return `${target === route ? '' : `${local}${routes[target]}`}#${id}`
   }
   const nav = Object.entries(routes).map(([name, destination]) =>
@@ -377,7 +378,7 @@ function renderPage(locale, route) {
   const guide = renderGuides(guides, locale, language, route, linkTo, html)
   const labels = guides.labels[locale]
   const guideLinks = {
-    safety: [['safety', labels.safety], ['asylum', labels.asylum], ['learn', categoryCopy(locale, 'learn')[0]]],
+    safety: [['safety', labels.safety], ['asylum', labels.asylum], ['pathways', labels.pathways], ['learn', categoryCopy(locale, 'learn')[0]]],
     support: directoryGroups.pathAct.map(id => [id, categoryCopy(locale, id)[0]]),
     situation: directoryGroups.pathRead.map(id => [id, categoryCopy(locale, id)[0]]),
   }[route]

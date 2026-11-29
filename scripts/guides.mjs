@@ -1,18 +1,38 @@
 import { readFile } from 'node:fs/promises'
 
 const guideFiles = new URL('../data/guides/', import.meta.url)
-const actionSections = ['safety', 'asylum', 'support']
+const actionSections = ['safety', 'asylum', 'pathways', 'support']
+const pathwayGroups = ['family-and-work', 'destination-programmes', 'study-pathways']
 const rightsTopics = ['punishment', 'names']
 const eventKinds = ['order', 'law', 'announcement', 'enforcement', 'justice']
 const guideAnchors = ['rights', 'timeline', 'situation', 'case-counts', ...rightsTopics, ...actionSections]
 
 export async function loadGuides(locales, anchors) {
-  const [labels, rights, paths, crisis, punishment, names] = await Promise.all(['labels', 'rights', 'paths', 'crisis', ...rightsTopics].map(async name =>
+  const [labels, rights, legacyPaths, pathways, crisis, punishment, names] = await Promise.all(['labels', 'rights', 'paths', 'pathways', 'crisis', ...rightsTopics].map(async name =>
     JSON.parse(await readFile(new URL(`${name}.json`, guideFiles), 'utf8')),
   ))
+  const paths = { ...legacyPaths, pathways }
   const allAnchors = new Set([...anchors, ...guideAnchors])
+  const safetyAnchors = new Set(['safety', 'asylum', 'pathways', ...pathwayGroups])
+  for (const section of actionSections) {
+    if (!Array.isArray(paths[section]) || paths[section].length === 0) throw new Error(`Guide requires ${section}`)
+  }
+  for (const id of pathwayGroups) {
+    if (allAnchors.has(id)) throw new Error(`Duplicate pathway group ID: ${id}`)
+    allAnchors.add(id)
+  }
+  for (const section of ['asylum', 'pathways']) {
+    for (const { id } of paths[section]) {
+      if (typeof id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || allAnchors.has(id)) {
+        throw new Error(`Invalid or duplicate ${section} card ID: ${id}`)
+      }
+      allAnchors.add(id)
+      safetyAnchors.add(id)
+    }
+  }
   const localeIds = Object.keys(locales)
   const requiredLabels = ['navigation', 'rights', 'shortRights', 'rightsLead', 'treaty', 'safety', 'safetyLead', 'asylum', 'asylumLead', 'support', 'shortSupport', 'timeline', 'timelineLead', 'situation', 'situationLead', 'reviewed', 'seeRights', ...eventKinds,
+    'pathways', 'pathwaysLead', 'sourceChecked', ...pathwayGroups,
     'nationalOverview', 'caseCounts', 'caseCountsLead', 'accountability', 'accountabilitySource', 'advocateSource', 'supportLead',
     ...rightsTopics.flatMap(id => [id, `${id}Lead`, `${id}Short`]),
   ]
@@ -38,6 +58,15 @@ export async function loadGuides(locales, anchors) {
   const checkDate = date => {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || new Date(date).toISOString().slice(0, 10) !== date) {
       throw new Error(`Invalid guide date: ${date}`)
+    }
+  }
+  const checkActionLink = item => {
+    checkLink(item.href, true)
+    for (const [locale, destination] of Object.entries(item.localizedUrls ?? {})) {
+      checkLink(destination)
+      if (!localeIds.includes(locale) || item.href.startsWith('#') || new URL(destination).origin !== new URL(item.href).origin) {
+        throw new Error(`Invalid ${locale} guide alternate for ${item.href}`)
+      }
     }
   }
 
@@ -72,19 +101,28 @@ export async function loadGuides(locales, anchors) {
     previousDate = date
   }
   for (const section of actionSections) {
-    if (!Array.isArray(paths[section]) || paths[section].length === 0) throw new Error(`Guide requires ${section}`)
     for (const item of paths[section]) {
-      checkLink(item.href, true)
+      checkActionLink(item)
       checkCopy(item, 3, section)
-      for (const [locale, destination] of Object.entries(item.localizedUrls ?? {})) {
-        checkLink(destination)
-        if (!localeIds.includes(locale) || new URL(destination).origin !== new URL(item.href).origin) {
-          throw new Error(`Invalid ${locale} guide alternate for ${item.href}`)
-        }
+      if (section === 'pathways' && !pathwayGroups.includes(item.group)) {
+        throw new Error(`Unknown pathway group for ${item.id}`)
+      }
+      if (section === 'asylum' || section === 'pathways' || item.checked !== undefined) {
+        checkDate(item.checked)
+      }
+      if (item.links !== undefined && !Array.isArray(item.links)) {
+        throw new Error(`Invalid supporting links for ${item.href}`)
+      }
+      for (const supporting of item.links ?? []) {
+        checkActionLink(supporting)
+        requireText(...localeIds.map(locale => supporting[locale]))
       }
     }
   }
-  return { labels, rights, paths, dossiers, crisis }
+  for (const group of pathwayGroups) {
+    if (!paths.pathways.some(item => item.group === group)) throw new Error(`Guide requires pathway group: ${group}`)
+  }
+  return { labels, rights, paths, dossiers, crisis, safetyAnchors }
 }
 
 export function renderGuides(guides, locale, language, route, linkTo, html) {
@@ -98,23 +136,41 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
   const link = (href, label) => href.startsWith('#')
     ? `<a href="${html(linkTo(href.slice(1)))}">${html(label)}</a>`
     : `<a href="${html(href)}" rel="noreferrer">${html(label)}</a>`
-  const actionCard = (title, summary, href, label) => `<li class="guide-card">
-          <h3>${html(title)}</h3>
+  const actionCard = (title, summary, href, label, item = {}) => {
+    const related = (item.links ?? []).map(supporting =>
+      link(supporting.localizedUrls?.[locale] ?? supporting.href, supporting[locale]))
+    const actions = [link(href, label), ...related].join('\n            ')
+    const anchor = item.id ? ` id="${html(item.id)}" tabindex="-1"` : ''
+    const heading = item.group ? 'h4' : 'h3'
+    const checked = item.checked ? `\n          <p class="guide-source-checked">${html(labels.sourceChecked)} · ${date(item.checked)}</p>` : ''
+    return `<li class="guide-card"${anchor}>
+          <${heading}>${html(title)}</${heading}>
           <p>${html(summary)}</p>
-          ${link(href, label)}
+          <div class="guide-card-links">
+            ${actions}
+          </div>${checked}
         </li>`
-  const actions = Object.fromEntries(actionSections.map(id => {
-    const lead = labels[`${id}Lead`]
-    const cards = paths[id].map(item => {
+  }
+  const actionCards = entries => `<ul class="guide-grid">
+        ${entries.map(item => {
       const [title, summary, label] = item[locale]
-      return actionCard(title, summary, item.localizedUrls?.[locale] ?? item.href, label)
-    }).join('\n        ')
+      return actionCard(title, summary, item.localizedUrls?.[locale] ?? item.href, label, item)
+    }).join('\n        ')}
+      </ul>`
+  const actions = Object.fromEntries(actionSections.map(id => {
+    const entries = paths[id]
+    const shortcuts = id === 'asylum' ? entries.map(item => [item.id, item[locale][0]])
+      : id === 'pathways' ? pathwayGroups.map(group => [group, labels[group]]) : []
+    const jumpLinks = shortcuts.length ? `\n      <nav class="guide-nav" aria-labelledby="${id}-heading">${shortcuts.map(([target, label]) =>
+      `<a href="#${html(target)}">${html(label)}</a>`).join(' ')}</nav>` : ''
+    const cards = id === 'pathways' ? pathwayGroups.map(group => `<section class="guide-subsection" id="${group}" tabindex="-1" aria-labelledby="${group}-heading">
+        <h3 id="${group}-heading">${html(labels[group])}</h3>
+        ${actionCards(entries.filter(item => item.group === group))}
+      </section>`).join('\n      ') : actionCards(entries)
     return [id, `<section class="guide-section shell" id="${id}" tabindex="-1" aria-labelledby="${id}-heading">
       <h2 id="${id}-heading">${html(labels[id])}</h2>
-      <p class="${id === 'support' ? 'guide-intro' : 'guide-advice'}">${html(lead)}</p>
-      <ul class="guide-grid">
-        ${cards}
-      </ul>
+      <p class="${id === 'support' ? 'guide-intro' : 'guide-advice'}">${html(labels[`${id}Lead`])}</p>${jumpLinks}
+      ${cards}
     </section>`]
   }))
   const statCards = records => records.map(item => {
@@ -204,7 +260,7 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
     </section>`
   return {
     home: `${statList}\n      ${rightsLinks}`,
-    safety: `${actions.safety}\n    ${actions.asylum}`,
+    safety: `${actions.safety}\n    ${actions.asylum}\n    ${actions.pathways}`,
     rights: rightsSection,
     situation: situationSection,
     support: actions.support,

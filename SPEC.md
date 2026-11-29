@@ -22,6 +22,8 @@ Each record has a stable unique slug, one category, a first-party HTTPS URL, a c
 
 A book may list additional language editions in `editions`, with one verified HTTPS edition page and official cover URL per language. The edition page may be a distributor listing supplied by the publisher. These links supplement the primary publisher link and keep the site’s same-origin media policy.
 
+The safety guide puts immediate protection first, then separates help in the reader’s current country from relocation, family reunification and education. Location cards in `data/guides/paths.json` and pathway cards in `data/guides/pathways.json` have stable fragment IDs, a source review date, an official or provider link, and optional verified supporting links. Flag paused and referral-only programmes in the card text and direct readers to the agency responsible for eligibility and current intake.
+
 The check date indicates a review of the linked official page and listing details. It does not attest to outcomes or independently audit the organization. A transport check can detect failures, but a successful response alone cannot verify eligibility, current enrollment, the destination's meaning, or an appeal's purpose.
 
 ## Invariants and risks
@@ -30,7 +32,7 @@ The check date indicates a review of the linked official page and listing detail
 - No links to private groups, personal contact details, unverified payment handles, or unpublished sites. Use public official information and application or donation pages. Avoid exposing learners, service recipients, or rooms and locations they use.
 - Recheck time-sensitive opportunities before making claims about availability. Remove a listing where the destination changes ownership, where published guidance contradicts the listing, or where the directory would expose someone to harm.
 - Use rights language anchored in documented policies and treaties. Distinguish warrants from convictions and dated indicators from real-time counts. Never tag a person in a photo with an unverified experience.
-- Safety guidance is conditional on the reader's circumstances. No visa, border route, travel instruction, or resettlement guarantee. Direct readers to the relevant official country guidance, make clear when UNHCR cannot arrange relocation, and make risks and anti-fraud guidance visible before a visitor follows a migration path.
+- Safety guidance is conditional on the reader's circumstances. Link to verified official visa and protection programmes without recommending a border route, giving personalised travel or visa instructions, or guaranteeing admission or resettlement. Make UNHCR's role and anti-fraud guidance visible before a visitor follows a migration path.
 - Dari and Pashto translations may contain errors until independently reviewed by fluent local readers. Verify sensitive wording with the provider's published text and prefer official pages in the reader's language when available. Linked services may use other languages. Access from inside Afghanistan and local program operation remain independent questions.
 
 ## Verification and release

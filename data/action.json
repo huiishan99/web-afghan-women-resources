@@ -169,5 +169,93 @@
       "scope": "教育倡议资源",
       "action": "查看倡议工具"
     }
+  },
+  {
+    "id": "bahar-collective",
+    "category": "information",
+    "url": "https://thebaharcollective.com/resources",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "The Bahar Collective",
+      "summary": "Browse organizations, scholarships, learning opportunities, wellbeing resources and cultural projects for people from Afghanistan. Listings show whether they serve people inside Afghanistan, abroad or both.",
+      "scope": "Afghanistan and the Afghan diaspora",
+      "action": "Browse the community directory"
+    },
+    "zh": {
+      "name": "The Bahar Collective 资源目录",
+      "summary": "汇集面向阿富汗人的社区组织、奖学金、学习机会、身心健康资源和文化项目。条目注明面向阿富汗境内、境外或两地人群。",
+      "scope": "阿富汗境内及海外阿富汗人",
+      "action": "浏览社区资源目录"
+    }
+  },
+  {
+    "id": "afghanistan-justice-archive",
+    "category": "information",
+    "url": "https://afghanistanjustice.org/",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Afghanistan Justice Archive",
+      "summary": "Search Taliban decrees and orders since August 2021 by topic, including education, work, freedom of movement and forced marriage. The archive links to testimonies, analysis and interactive charts covering 2021–2025.",
+      "scope": "Afghanistan · Orders and human rights records",
+      "action": "Search the archive"
+    },
+    "zh": {
+      "name": "阿富汗正义档案馆",
+      "summary": "按教育、工作、出行自由、强迫婚姻等主题，搜索塔利班自 2021 年 8 月以来发布的法令和命令。网站还提供证词、分析和涵盖 2021 至 2025 年的交互图表。",
+      "scope": "阿富汗 · 法令和人权档案",
+      "action": "搜索档案"
+    }
+  },
+  {
+    "id": "femena-afghanistan-edicts",
+    "category": "information",
+    "url": "https://femena.net/2025/06/11/taliban-imposed-edicts-and-authors/",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Femena’s Taliban Edicts Tracker",
+      "summary": "Browse Taliban edicts restricting women and girls since August 2021. Femena publishes source references for the edicts and also researches Afghan women’s organizing and exile.",
+      "scope": "Afghanistan · Research and documentation",
+      "action": "Read the edicts tracker"
+    },
+    "zh": {
+      "name": "Femena 塔利班法令记录",
+      "summary": "查看 2021 年 8 月以来塔利班限制女性和女孩的法令及其来源。Femena 也发表关于阿富汗女性组织行动和流亡处境的研究。",
+      "scope": "阿富汗 · 人权研究和记录",
+      "action": "阅读法令记录"
+    }
+  },
+  {
+    "id": "ravizan",
+    "category": "news",
+    "url": "https://ravizan.com/en/",
+    "localizedUrls": {
+      "prs": "https://ravizan.com/"
+    },
+    "languages": [
+      "prs",
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "RaviZan",
+      "summary": "An independent newsroom founded by Afghan women journalists and writers. Read reporting, interviews and analysis on Afghan women’s lives, with regular updates in Dari and selected articles in English.",
+      "scope": "Independent Afghan journalism",
+      "action": "Read RaviZan"
+    },
+    "zh": {
+      "name": "RaviZan 女性新闻媒体",
+      "summary": "由阿富汗女性记者和作家创立的独立媒体，刊载关于阿富汗女性生活的报道、采访和分析。达里语版定期更新，英语版提供部分文章。",
+      "scope": "阿富汗独立新闻",
+      "action": "阅读 RaviZan 报道"
+    }
   }
 ]

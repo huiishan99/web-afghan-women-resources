@@ -1,0 +1,185 @@
+[
+  {
+    "id": "family-reunification",
+    "group": "family-and-work",
+    "href": "https://help.unhcr.org/global/family-reunification/",
+    "checked": "2026-11-29",
+    "en": ["A family member is already abroad", "Ask that family member to check the rules with the immigration authority in the country where they live. Start by checking which relationships and immigration statuses qualify, the deadline, and the evidence of identity or kinship the authority accepts. Tell an adviser if it is unsafe or impossible to obtain a document.", "Find family reunification rules by country"],
+    "zh": ["亲人已经在海外", "先请亲人向其居住国移民部门核对：哪些亲属关系和居留身份符合条件、有没有申请时限、可用什么证明身份或亲属关系。如无法安全取得某项证件，请向合资格的法律顾问说明。", "按国家查家庭团聚规则"],
+    "prs": ["عضوی از خانواده در خارج است", "از آن عضو خانواده بخواهید شرایط را از ادارۀ مهاجرت کشور محل اقامتش بپرسد. نخست بررسی کنید کدام نسبت خانوادگی و وضعیت اقامت پذیرفته می‌شود، مهلت چیست و چه اسنادی هویت یا نسبت را ثابت می‌کند. اگر گرفتن سند ناممکن یا ناامن است، به مشاور حقوقی بگویید.", "شرایط پیوستن به خانواده را بر اساس کشور ببینید"],
+    "ps": ["د کورنۍ غړی مو په بل هېواد کې دی", "له هغه غړي وغواړئ چې د خپل استوګن هېواد له مهاجرت ادارې څخه شرایط وپوښتي. لومړی معلومه کړئ چې کومې خپلولۍ او د استوګنې کوم حالتونه منل کېږي، مهلت څه دی او کوم اسناد هویت یا خپلولي ثابتوي. که د سند ترلاسه کول ناممکن یا ناامن وي، حقوقي سلاکار خبر کړئ.", "د هېواد له مخې د کورنۍ د یوځای کېدو شرطونه وګورئ"],
+    "links": [
+      {"href": "https://familylinks.icrc.org/frequently-asked-questions", "en": "Find help tracing separated family", "zh": "与家人失散时，查红十字会寻亲服务", "prs": "برای یافتن اعضای جداشدۀ خانواده کمک بگیرید", "ps": "د بېلې شوې کورنۍ د موندلو مرسته وګورئ"}
+    ]
+  },
+  {
+    "id": "unhcr-referral",
+    "group": "family-and-work",
+    "href": "https://help.unhcr.org/global/resettlement/",
+    "checked": "2026-11-29",
+    "en": ["UNHCR protection and resettlement referrals", "If you are outside Afghanistan, choose your current country on UNHCR Help and look up local protection and registration services. UNHCR refers selected cases for resettlement, with no direct application. In Afghanistan, UNHCR provides local support and cannot arrange departure.", "Read the UNHCR resettlement guidance"],
+    "zh": ["联合国难民署保护服务与重新安置转介", "如果你已在阿富汗境外，先在联合国难民署帮助网站选择你目前所在的国家，查看当地保护与登记服务。重新安置由难民署转介个案，没有自助申请入口。在阿富汗境内，难民署提供当地援助，无法安排离境。", "查看难民署重新安置说明"],
+    "prs": ["خدمات حفاظتی و ارجاع برای اسکان مجدد از سوی کمیشنری عالی پناهندگان", "اگر بیرون از افغانستان هستید، کشور محل بودوباش خود را در وب‌سایت کمک کمیشنری عالی پناهندگان انتخاب کنید و خدمات محلی حفاظت و ثبت‌نام را بیابید. کمیشنری موارد مشخص را برای اسکان مجدد ارجاع می‌دهد و درخواست مستقیم نمی‌پذیرد. در افغانستان خدمات محلی ارائه می‌کند و نمی‌تواند خروج از کشور را تنظیم کند.", "رهنمود کمیشنری دربارۀ اسکان مجدد را بخوانید"],
+    "ps": ["د کډوالو د عالي کمېشنرۍ ساتنه او د بیا مېشتېدنې لپاره ورپېژندنه", "که له افغانستانه بهر یاست، د کډوالو د عالي کمېشنرۍ د مرستې پر وېبپاڼه خپل اوسنی هېواد وټاکئ او د ځایي ساتنې او نوم‌لیکنې خدمتونه ومومئ. کمېشنري ځینې کسان د بیا مېشتېدنې لپاره ورپېژني او مستقیم غوښتنلیکونه نه مني. په افغانستان کې ځایي مرستې برابروي او له هېواده د وتلو چارې نه شي تنظیمولای.", "د بیا مېشتېدنې رسمي لارښود وګورئ"],
+    "links": [
+      {"href": "https://help.unhcr.org/", "en": "Find help in your current country", "zh": "查找目前所在国家的援助", "prs": "در کشور محل بودوباش خود کمک پیدا کنید", "ps": "په خپل اوسني هېواد کې مرسته ومومئ"},
+      {"href": "https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/", "en": "Find protection support inside Afghanistan", "zh": "查找阿富汗境内保护服务", "prs": "در داخل افغانستان خدمات حفاظتی پیدا کنید", "ps": "په افغانستان کې د ساتنې مرسته ومومئ", "localizedUrls": {"prs": "https://help.unhcr.org/afghanistan/fa-af/support/help-for-women-children-and-people-with-specific-needs/", "ps": "https://help.unhcr.org/afghanistan/ps/support/help-for-women-children-and-people-with-specific-needs/"}}
+    ]
+  },
+  {
+    "id": "skilled-employment",
+    "group": "family-and-work",
+    "href": "https://www.talentbeyondboundaries.org/afghanistan-faq",
+    "localizedUrls": {
+      "prs": "https://www.talentbeyondboundaries.org/afghanistan-faq-dari",
+      "ps": "https://www.talentbeyondboundaries.org/afghanistan-faq-pashto"
+    },
+    "checked": "2026-11-29",
+    "en": ["Skilled work abroad", "If you have work experience or professional skills, check Talent Beyond Boundaries’ guidance for Afghans. Its free Talent Catalog matches profiles with employers when a suitable job exists. A profile is not a job offer or visa application. Check what information the service shares with employers before signing up.", "Read the guidance for Afghan applicants"],
+    "zh": ["凭技能找境外工作", "有工作经验或专业技能的阿富汗人，可先查看 Talent Beyond Boundaries 的阿富汗申请人说明。人才库免费登记，有合适岗位时才会尝试匹配雇主。登记本身不是录用或签证申请。填写资料前，先看哪些信息会与雇主共享。", "查看阿富汗申请人说明"],
+    "prs": ["کار تخصصی در خارج", "اگر تجربۀ کاری یا مهارت مسلکی دارید، رهنمود تَلِنت بیاند باوندریز برای افغان‌ها را ببینید. فهرست رایگان مهارت‌ها در صورت وجود کار مناسب، پروفایل‌ها را با کارفرمایان وصل می‌کند. ثبت پروفایل پیشنهاد کار یا درخواست ویزا نیست. پیش از ثبت‌نام ببینید کدام معلومات با کارفرمایان شریک می‌شود.", "رهنمود متقاضیان افغان را بخوانید"],
+    "ps": ["په بهر کې مسلکي کار", "که کاري تجربه یا مسلکي مهارت لرئ، د ټېلېنټ بیانډ باونډریز د افغانانو لارښود وګورئ. د مهارتونو وړیا نوملړ هغه وخت خلک له کار ورکوونکو سره نښلوي چې مناسب کار موجود وي. نوم‌لیکنه د کار وړاندیز یا د ویزې غوښتنلیک نه دی. له نوم‌لیکنې مخکې وګورئ چې کوم معلومات له کار ورکوونکو سره شریکېږي.", "د افغان غوښتونکو لارښود ولولئ"],
+    "links": [
+      {"href": "https://tbbtalent.org/", "en": "Open the Talent Catalog", "zh": "打开人才库登记入口", "prs": "فهرست مهارت‌ها را باز کنید", "ps": "د مهارتونو نوملړ پرانیزئ"}
+    ]
+  },
+  {
+    "id": "france-asylum-visa",
+    "group": "destination-programmes",
+    "href": "https://www.ofpra.gouv.fr/dossier/procedures-specifiques/demander-lasile-depuis-letranger",
+    "checked": "2026-11-29",
+    "en": ["France · Ask about a visa for asylum purposes", "Outside France, ask the French authorities serving your place of residence about a visa for asylum purposes. The French embassy in Kabul is closed. Confirm where this specific request is handled before making travel plans. France decides whether to issue the visa. A person granted the visa can apply for asylum after arriving in France.", "Read OFPRA’s official guidance"],
+    "zh": ["法国 · 咨询以申请庇护为目的的签证", "在法国境外，可向负责你居住地的法国领事机构咨询。法国驻喀布尔使馆已关闭，请先确认哪个机构受理这类签证，再考虑行程。是否签发由法方决定。获签并抵达法国后，再正式申请庇护。", "查看法国难民保护局说明"],
+    "prs": ["فرانسه · پرس‌وجو دربارۀ ویزا به قصد درخواست پناهندگی", "اگر بیرون از فرانسه هستید، دربارۀ این ویزا از نمایندگی فرانسه که مسئول محل بودوباش شماست بپرسید. سفارت فرانسه در کابل بسته است. پیش از برنامه‌ریزی سفر، روشن کنید کدام دفتر این نوع درخواست را می‌پذیرد. مقام فرانسوی دربارۀ صدور ویزا تصمیم می‌گیرد. پس از صدور و رسیدن به فرانسه می‌توان درخواست پناهندگی داد.", "رهنمود رسمی ادارۀ پناهندگی فرانسه را بخوانید"],
+    "ps": ["فرانسه · د پناه غوښتنې لپاره د ویزې په اړه پوښتنه", "له فرانسې بهر د خپل استوګنځي اړوند فرانسوي ادارې څخه د دې ویزې په اړه پوښتنه وکړئ. په کابل کې د فرانسې سفارت تړلی دی. تر سفر پلان مخکې معلومه کړئ چې کوم دفتر دا ډول غوښتنه مني. فرانسوي چارواکي د ویزې پرېکړه کوي. که ویزه درکړل شي، تر رسېدو وروسته په فرانسه کې د پناه غوښتنه کولای شئ.", "د فرانسې د پناه غوښتنې ادارې رسمي لارښود وګورئ"],
+    "links": [
+      {"href": "https://www.diplomatie.gouv.fr/en/information-by-country/afghanistan/france-and-afghanistan", "en": "Check French foreign ministry updates", "zh": "查看法国外交部驻阿事务说明", "prs": "تازه‌ترین معلومات وزارت خارجۀ فرانسه", "ps": "د فرانسې د بهرنیو چارو وزارت تازه معلومات"},
+      {"href": "https://www.ofpra.gouv.fr/reunification-familiale", "en": "Family reunification after protection", "zh": "查看获保护身份后的家庭团聚", "prs": "پیوستن خانواده پس از دریافت حمایت", "ps": "له ساتنې ترلاسه کولو وروسته له کورنۍ سره یوځای کېدل"}
+    ]
+  },
+  {
+    "id": "germany-family-reunification",
+    "group": "destination-programmes",
+    "href": "https://afghanistan.diplo.de/af-en/05-visaeinreise/2005354-2005354",
+    "checked": "2026-11-29",
+    "en": ["Germany · Join immediate family", "If you have immediate family in Germany, start with the German visa guidance for Afghan applicants. The next step depends on your place of residence and your relative’s status. If your relative is a recognised refugee or has asylum, check the procedure for submitting notice on time. Routine applications for relatives of people with subsidiary protection are suspended until 23 July 2027. IOM handles requests for hardship exceptions. Germany’s separate Afghan federal admission programme is winding down.", "Check where to start a family reunion case"],
+    "zh": ["德国 · 与直系亲属团聚", "如果直系亲属在德国，先看德国外交部给阿富汗申请人的签证指引。受理方式取决于你现居哪里、亲属在德国持什么身份。亲属已获庇护或难民身份时，查清怎样在规定期限内提交团聚通知。持补充保护身份者的家庭团聚常规申请停办至 2027 年 7 月 23 日，特殊困难个案可向国际移民组织咨询。德国的阿富汗联邦接收项目正在收尾。", "查看家庭团聚从哪里开始"],
+    "prs": ["آلمان · پیوستن به اعضای نزدیک خانواده", "اگر اعضای نزدیک خانوادۀ شما در آلمان اند، نخست رهنمود ویزای آلمان برای متقاضیان افغان را ببینید. قدم بعدی به محل بودوباش شما و وضعیت اقامت عضو خانواده بستگی دارد. اگر او پناهندۀ به‌رسمیت‌شناخته‌شده است یا پناهندگی گرفته، روش اطلاع‌دهی در مهلت مقرر را بررسی کنید. رسیدگی عادی به درخواست‌های خانوادۀ دارندگان حفاظت تکمیلی تا ۲۳ جولای ۲۰۲۷ معلق است. در مورد استثنا برای وضعیت دشوار از سازمان بین‌المللی مهاجرت بپرسید. برنامۀ جداگانۀ فدرال پذیرش افغان‌ها در حال پایان یافتن است.", "راه آغاز پروندۀ پیوستن به خانواده را ببینید"],
+    "ps": ["جرمني · له نږدې کورنۍ سره یوځای کېدل", "که د نږدې کورنۍ غړي مو په جرمني کې وي، د افغان غوښتونکو لپاره د جرمني د ویزې لارښود وګورئ. بل ګام ستاسو په اوسني استوګنځي او هلته ستاسو د خپلوانو په قانوني حالت پورې اړه لري. که خپلوان مو پېژندل شوي کډوال وي یا پناه یې منل شوې وي، پر وخت د خبر ورکولو کړنلاره وګورئ. د فرعي خوندیتوب لرونکو د کورنیو د عادي غوښتنلیکونو څېړنه د ۲۰۲۷ د جولای تر ۲۳مې ځنډول شوې ده. د ځانګړو سختو حالاتو لپاره د کډوالۍ له نړیوال سازمان سره اړیکه ونیسئ. د افغانانو د فدرالي منلو جلا پروګرام پای ته رسېږي.", "له کورنۍ سره د یوځای کېدو لومړی ګام وګورئ"],
+    "links": [
+      {"href": "https://dserver.bundestag.de/btd/21/092/2109217.pdf#page=32", "en": "Read the federal admission programme update", "zh": "查看联邦接收项目官方答复", "prs": "توضیح رسمی برنامۀ فدرال پذیرش را بخوانید", "ps": "د فدرالي منلو پروګرام رسمي تازه معلومات ولولئ"}
+    ]
+  },
+  {
+    "id": "canada-family-sponsorship",
+    "group": "destination-programmes",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html",
+    "checked": "2026-11-29",
+    "en": ["Canada · Sponsorship by a spouse, partner or parent", "Ask your spouse, partner or parent to check Canada’s sponsorship rules. A qualifying Canadian sponsor can apply for a spouse, partner or dependent child. The Afghan special programs have enough applications to fill all places. New Group of Five and Community Sponsor refugee cases are paused through 31 December 2026.", "Check family sponsorship rules"],
+    "zh": ["加拿大 · 由配偶、伴侣或父母担保", "请你的配偶、伴侣或父母先查看加拿大担保规则。符合条件的担保人可为配偶、伴侣或受抚养子女申请。阿富汗专项项目已收到足以填满名额的申请。五人团体和社区担保两类难民项目暂停接收新申请至 2026 年 12 月 31 日。", "查看家庭担保规则"],
+    "prs": ["کانادا · حمایت مهاجرتی از سوی همسر، شریک زندگی یا والدین", "از همسر، شریک زندگی یا پدر و مادر خود بخواهید شرایط حمایت مهاجرتی کانادا را بررسی کنند. حامی واجد شرایط می‌تواند برای همسر، شریک زندگی یا فرزند تحت تکفل درخواست بدهد. درخواست‌های رسیده برای برنامه‌های ویژۀ افغان‌ها برای پر کردن همۀ ظرفیت‌ها کافی است. پذیرش درخواست جدید پناهندگان از سوی گروه‌های پنج‌نفره و حامیان اجتماعی تا ۳۱ دسمبر ۲۰۲۶ متوقف است.", "شرایط حمایت مهاجرتی خانوادگی را بررسی کنید"],
+    "ps": ["کاناډا · د مېړه، مېرمنې، شریک یا مور او پلار له خوا سپانسر کېدل", "له خپل مېړه، مېرمنې، شریک یا مور او پلار څخه وغواړئ چې د کاناډا د سپانسرۍ شرطونه وګوري. پر شرایطو برابر سپانسر د خپل مېړه، مېرمنې، شریک یا تر تکفل لاندې اولاد لپاره غوښتنلیک ورکولای شي. د افغانانو ځانګړو پروګرامونو ته د ټولو ځایونو د ډکولو لپاره کافي غوښتنلیکونه رسېدلي دي. د پنځه‌کسیزو ډلو او ټولنیزو سپانسرانو له خوا د کډوالو نوې غوښتنې د ۲۰۲۶ کال د ډسمبر تر ۳۱مې نه منل کېږي.", "د کورنۍ د سپانسرۍ شرطونه وګورئ"],
+    "links": [
+      {"href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/afghanistan/special-measures.html", "en": "Status of Afghan special programs", "zh": "查看阿富汗专项项目状态", "prs": "وضعیت برنامه‌های ویژۀ افغان‌ها", "ps": "د افغانانو د ځانګړو پروګرامونو حالت"},
+      {"href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/temporary-pause-extended-refugee-sponsorship-applications-groups-five.html", "en": "Refugee sponsorship intake notice", "zh": "查看难民担保受理公告", "prs": "اطلاعیه دربارۀ پذیرش درخواست حمایت از پناهندگان", "ps": "د کډوالو د سپانسرۍ خبرتیا"}
+    ]
+  },
+  {
+    "id": "uk-family-and-afghan-routes",
+    "group": "destination-programmes",
+    "href": "https://www.gov.uk/guidance/afghan-resettlement-programme",
+    "checked": "2026-11-29",
+    "en": ["United Kingdom · Closed schemes and family visas", "The UK’s ARAP, ACRS and ARR Afghan schemes are closed to new applicants or referrals. Existing cases may still be processed. The old refugee family reunion route is also closed to new applications. If your partner or parent lives in the UK, check the separate family visa rules and speak to a regulated adviser.", "Check the Afghan scheme updates"],
+    "zh": ["英国 · 已关闭的阿富汗项目与家庭签证", "英国 ARAP、ACRS 和 ARR 阿富汗专项项目已停止接收新申请或转介，符合规定的既有案件仍可能继续处理。旧的难民家庭团聚通道也已停止接收新申请。如果你的伴侣或父母在英国，查看独立的家庭签证规则，并咨询受监管的移民顾问。", "查看英国阿富汗专项项目状态"],
+    "prs": ["بریتانیا · برنامه‌های بسته‌شده و ویزای خانوادگی", "برنامه‌های ویژۀ افغان‌ها در بریتانیا، ARAP، ACRS و ARR، درخواست یا ارجاع جدید نمی‌پذیرند. ممکن است دوسیه‌های موجود همچنان بررسی شوند. مسیر پیشین پیوستن خانوادۀ پناهندگان نیز درخواست جدید نمی‌پذیرد. اگر شریک زندگی یا پدر و مادر شما در بریتانیا زندگی می‌کنند، قواعد جداگانۀ ویزای خانوادگی را بخوانید و با مشاور دارای مجوز مشورت کنید.", "تازه‌ترین وضعیت برنامه‌های ویژۀ افغان‌ها را ببینید"],
+    "ps": ["بریتانیا · تړلي پروګرامونه او کورنۍ ویزه", "په بریتانیا کې د افغانانو ځانګړي پروګرامونه ARAP، ACRS او ARR نوي غوښتنلیکونه یا ورپېژندنې نه مني. پخوانۍ دوسیې ښايي لا وڅېړل شي. له کډوالو سره د کورنۍ د یوځای کېدو پخوانۍ لار هم نوي غوښتنلیکونه نه مني. که مو شریک یا مور او پلار په بریتانیا کې اوسېږي، د کورنۍ ویزې جلا شرطونه وګورئ او له جواز لرونکي سلاکار سره خبرې وکړئ.", "د افغانانو د پروګرامونو اوسنی حالت وګورئ"],
+    "links": [
+      {"href": "https://www.gov.uk/uk-family-visa", "en": "Check family visa rules", "zh": "查看家庭签证规则", "prs": "شرایط ویزای خانوادگی", "ps": "د کورنۍ ویزې شرطونه"},
+      {"href": "https://www.gov.uk/find-an-immigration-adviser/search-for-an-adviser", "en": "Find a regulated immigration adviser", "zh": "查找受监管的移民顾问", "prs": "مشاور مهاجرت دارای مجوز پیدا کنید", "ps": "د کډوالۍ جواز لرونکی سلاکار ومومئ"},
+      {"href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-family-reunion-sponsors-with-protection", "en": "Read the refugee family reunion rule", "zh": "查看难民家庭团聚规则", "prs": "قاعدۀ پیوستن خانوادۀ پناهندگان را بخوانید", "ps": "د کډوالو د کورنۍ د یوځای کېدو قاعده ولولئ"}
+    ]
+  },
+  {
+    "id": "united-states-visa-restrictions",
+    "group": "destination-programmes",
+    "href": "https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+    "checked": "2026-11-29",
+    "en": ["United States · Visa restrictions and existing cases", "Check the State Department’s restrictions before relying on a U.S. visa. Rules effective 1 January 2026 broadly suspend visa issuance for Afghan nationals covered by the proclamation, with limited exceptions. The deadline for new Afghan SIV Chief of Mission applications was 31 December 2025. If you have an existing case, use the official case guidance.", "Read the State Department’s visa restrictions"],
+    "zh": ["美国 · 签证限制与既有案件", "先查看美国国务院的签证限制。自 2026 年 1 月 1 日起，公告所涵盖的阿富汗公民大多无法获得美国签证，只有少数例外。阿富汗特别移民签证（SIV）使团团长审批的新申请截止于 2025 年 12 月 31 日。已有案件请查阅官方处理说明。", "查看美国国务院签证限制"],
+    "prs": ["ایالات متحده · محدودیت‌های ویزا و دوسیه‌های موجود", "پیش از اتکا به ویزای امریکا، محدودیت‌های وزارت خارجه را بررسی کنید. مقررات نافذ از ۱ جنوری ۲۰۲۶ صدور ویزا را برای بیشتر شهروندان افغانِ مشمول اعلامیه متوقف کرده است و استثناها محدود اند. مهلت درخواست جدید به رئیس هیئت نمایندگی برای ویزای ویژۀ مهاجرتی افغان‌ها ۳۱ دسمبر ۲۰۲۵ بود. اگر دوسیۀ موجود دارید، رهنمود رسمی را دنبال کنید.", "محدودیت‌های ویزا را در وب‌سایت وزارت خارجه بخوانید"],
+    "ps": ["متحده ایالات · د ویزو محدودیتونه او پخوانۍ دوسیې", "پر امریکايي ویزې له تکیې مخکې د بهرنیو چارو وزارت محدودیتونه وګورئ. له ۲۰۲۶ کال د جنورۍ له لومړۍ، د اعلامیې تر پوښښ لاندې د ډېرو افغانانو لپاره د ویزې ورکول ځنډول شوي او استثناوې محدودې دي. د افغانانو د ځانګړې کډوالۍ ویزې لپاره د مأموریت مشر ته د نویو غوښتنلیکونو وروستۍ نېټه د ۲۰۲۵ کال د ډسمبر ۳۱مه وه. که له مخکې دوسیه لرئ، رسمي لارښود وګورئ.", "د بهرنیو چارو وزارت د ویزو محدودیتونه ولولئ"],
+    "links": [
+      {"href": "https://travel.state.gov/content/travel/en/us-visas/immigrate/special-immg-visa-afghans-employed-us-gov.html", "en": "Afghan SIV guidance for existing cases", "zh": "查看阿富汗 SIV 既有案件说明", "prs": "رهنمود دوسیه‌های موجود ویزای ویژۀ افغان‌ها", "ps": "د افغانانو د ځانګړې ویزې د پخوانیو دوسیو لارښود"},
+      {"href": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers", "en": "Find free legal help for U.S. immigration court", "zh": "查找美国移民法庭案件的免费法律援助", "prs": "کمک حقوقی رایگان برای محکمهٔ مهاجرت امریکا", "ps": "د امریکا د کډوالۍ محکمې لپاره وړیا حقوقي مرسته ومومئ"},
+      {"href": "https://www.usa.gov/asylum", "en": "Read asylum guidance if you are in the U.S.", "zh": "已在美国境内：查看庇护说明", "prs": "اگر در امریکا هستید، رهنمود پناهندگی را بخوانید", "ps": "که په امریکا کې یاست، د پناه غوښتنې لارښود ولولئ"}
+    ]
+  },
+  {
+    "id": "australia-special-humanitarian",
+    "group": "destination-programmes",
+    "href": "https://immi.homeaffairs.gov.au/what-we-do/refugee-and-humanitarian-program/the-special-humanitarian-program",
+    "checked": "2026-11-29",
+    "en": ["Australia · Global Special Humanitarian visa", "If you already live outside Afghanistan and Australia, review subclass 202 with an eligible proposer. The program is for people facing substantial discrimination amounting to a gross violation of their human rights back home. Citizens or permanent residents of Australia, eligible New Zealand citizens and Australia-based organisations can act as proposers.", "Read the Australian humanitarian visa rules"],
+    "zh": ["澳大利亚 · 全球特别人道主义签证", "如果你已居住在阿富汗和澳大利亚境外，可与符合条件的提名人一起查看 202 类签证。该项目面向在原籍国遭受严重歧视、以至于基本人权受到严重侵犯的人。澳大利亚公民或永久居民、符合条件的新西兰公民以及设在澳大利亚的机构均可担任提名人。", "查看澳大利亚人道主义签证规则"],
+    "prs": ["استرالیا · ویزای جهانی ویژۀ بشردوستانه", "اگر هم‌اکنون بیرون از افغانستان و استرالیا زندگی می‌کنید، شرایط ویزای شمارۀ ۲۰۲ را با یک معرفی‌کنندۀ واجد شرایط بررسی کنید. این برنامه برای کسانی است که تبعیض شدید در کشورشان به نقض فاحش حقوق بشری آنان می‌انجامد. شهروند یا مقیم دایمی استرالیا، شهروند واجد شرایط نیوزیلند یا سازمان مستقر در استرالیا می‌تواند معرفی‌کننده باشد.", "شرایط ویزای بشردوستانۀ استرالیا را بخوانید"],
+    "ps": ["اسټرالیا · ځانګړې نړیواله بشري ویزه", "که له افغانستان او اسټرالیا دواړو بهر اوسېږئ، له یوه پر شرایطو برابر وړاندیز کوونکي سره د ۲۰۲مې ډلې د ویزې شرطونه وګورئ. دا پروګرام د هغو کسانو لپاره دی چې په خپل هېواد کې له داسې سخت تبعیض سره مخ دي چې بشري حقونه یې په جدي ډول تر پښو لاندې کوي. د اسټرالیا وګړي یا دایمي اوسېدونکي، د نیوزیلنډ پر شرایطو برابر وګړي او په اسټرالیا کې مېشت بنسټونه وړاندیز کوونکي کېدای شي.", "د اسټرالیا د بشري ویزې شرطونه ولولئ"]
+  },
+  {
+    "id": "australia-women-at-risk",
+    "group": "destination-programmes",
+    "href": "https://immi.homeaffairs.gov.au/what-we-do/refugee-and-humanitarian-program/refugee-visas",
+    "checked": "2026-11-29",
+    "en": ["Australia · Woman at Risk visa (204)", "If you are already outside Afghanistan and Australia and face gender-based abuse without the protection of a partner or male relative, check the Woman at Risk criteria. Most places go to women referred by UNHCR or proposed by close family in Australia. Ask a local protection service or eligible relative about the process, and check the Australian Home Affairs filing instructions.", "Read the Woman at Risk visa criteria"],
+    "zh": ["澳大利亚 · 受威胁女性签证（204 类）", "如果你已在阿富汗和澳大利亚境外，因性别面临严重侵害，又得不到伴侣或男性亲属的保护，可查看 204 类签证的具体条件。大多数获签者由难民署转介，或由在澳大利亚的近亲提出提名。可先咨询当地保护机构或符合条件的亲属，再按澳大利亚内政部的指引了解递交方式。", "查看受威胁女性签证条件"],
+    "prs": ["استرالیا · ویزای زن در معرض خطر (۲۰۴)", "اگر اکنون بیرون از افغانستان و استرالیا هستید، به دلیل جنسیت با آزار جدی روبه‌رو هستید و از حمایت همسر، شریک زندگی یا خویشاوند مرد برخوردار نیستید، شرایط این ویزا را ببینید. بیشتر ویزاها به زنانی داده می‌شود که کمیشنری عالی پناهندگان ارجاع داده یا خویشاوند نزدیک در استرالیا معرفی کرده باشد. دربارۀ روند از ادارۀ حفاظت محلی یا خویشاوند واجد شرایط بپرسید و رهنمود ارسال درخواست را در وب‌سایت امور داخلۀ استرالیا ببینید.", "شرایط ویزای زن در معرض خطر را بخوانید"],
+    "ps": ["اسټرالیا · د خطر سره مخ ښځو ویزه (۲۰۴)", "که اوس له افغانستان او اسټرالیا دواړو بهر یاست، د جنسیت له امله له جدي زیان سره مخ یاست او د ژوند د ملګري یا نارینه خپلوان ملاتړ نه لرئ، د دې ویزې شرایط وګورئ. زیاتره ویزې هغو ښځو ته ورکول کېږي چې د کډوالو عالي کمېشنرۍ یا په اسټرالیا کې نږدې خپلوانو ورپېژندلې وي. له ځایي ساتندویه ادارې یا شرایط پوره کوونکي خپلوان څخه د پروسې پوښتنه وکړئ او د اسټرالیا د کورنیو چارو د غوښتنلیک لارښود وګورئ.", "د خطر سره مخ ښځو د ویزې شرطونه ولولئ"],
+    "links": [
+      {"href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/refugee-200", "en": "Read the official filing instructions", "zh": "查看澳大利亚内政部递交指引", "prs": "رهنمود رسمی ارسال درخواست را بخوانید", "ps": "د غوښتنلیک رسمي لارښود ولولئ"}
+    ]
+  },
+  {
+    "id": "uwc-afghanistan-admissions",
+    "group": "study-pathways",
+    "href": "https://af.uwc.org/how-to-apply/",
+    "checked": "2026-11-29",
+    "en": ["UWC Afghanistan · Secondary-school admissions", "Ask the Afghan national committee about its next intake. Check age, residence and the deadline for that cycle. The committee’s published application steps require signed consent from a parent or legal guardian. Places and full or partial financial aid depend on selection.", "Read the Afghan committee’s application steps"],
+    "zh": ["UWC 阿富汗委员会 · 中学课程入学", "向 UWC 阿富汗国家委员会询问下一轮招生，并核对该轮的年龄、居住地条件和截止日。现有申请说明要求父母一方或法定监护人签字同意。录取及全额或部分资助取决于选拔结果。", "查看阿富汗委员会的申请步骤"],
+    "prs": ["کالج‌های متحد جهان در افغانستان · پذیرش دورۀ متوسطه", "از کمیتۀ ملی افغانستان دربارۀ دور بعدی پذیرش بپرسید و شرایط سن، محل بودوباش و مهلت همان دور را بررسی کنید. رهنمود درخواست رضایت امضاشدۀ یکی از والدین یا سرپرست قانونی را می‌خواهد. پذیرش و کمک مالی کامل یا قسمی به نتیجۀ گزینش بستگی دارد.", "مراحل درخواست در کمیتۀ افغانستان را بخوانید"],
+    "ps": ["د افغانستان UWC · د ثانوي زده‌کړو داخله", "د افغانستان له ملي کمېټې د داخلې د بل پړاو په اړه پوښتنه وکړئ او د هماغه پړاو د عمر، استوګنې او وروستۍ نېټې شرطونه وګورئ. لارښود د مور، پلار یا قانوني سرپرست لاسلیک شوې رضا غواړي. داخله او مالي مرسته د ټاکنې په پایله پورې تړلې ده.", "د افغان کمېټې د غوښتنلیک پړاوونه ولولئ"],
+    "links": [{"href": "https://af.uwc.org/eligibility-criteria/", "en": "Check age and residence requirements", "zh": "核对年龄及居住地条件", "prs": "شرایط سن و محل بودوباش را بررسی کنید", "ps": "د عمر او استوګنې شرطونه وګورئ"}]
+  },
+  {
+    "id": "sola-admissions",
+    "group": "study-pathways",
+    "href": "https://www.sola-afghanistan.org/sola-faq",
+    "checked": "2026-11-29",
+    "en": ["SOLA · Boarding school and online study", "Ask SOLA through its official contact page about the next intake. Its boarding school in Rwanda serves girls from the Afghan diaspora. For students inside or outside Afghanistan who cannot attend in person, SOLAx offers a separate online learning option.", "Read SOLA’s enrollment information"],
+    "zh": ["SOLA · 寄宿学校与在线学习", "通过 SOLA 官方联系页询问下一轮招生。它在卢旺达的寄宿学校面向阿富汗侨居社群的女孩。阿富汗境内外无法到校的学生，可查看独立的 SOLAx 在线学习选项。", "查看 SOLA 招生说明"],
+    "prs": ["سولا · مکتب شبانه‌روزی و آموزش آنلاین", "از راه صفحۀ تماس رسمی سولا دربارۀ دور بعدی پذیرش بپرسید. مکتب شبانه‌روزی آن در رواندا به دختران افغانِ مقیم خارج خدمت می‌کند. دخترانی که در داخل یا خارج افغانستان امکان حضور در مکتب را ندارند، می‌توانند آموزش آنلاین جداگانۀ SOLAx را بررسی کنند.", "اطلاعات ثبت‌نام سولا را بخوانید"],
+    "ps": ["سولا · لیلیه لرونکی ښوونځی او انلاین زده‌کړې", "د سولا د رسمي اړیکو له پاڼې د داخلې د بل پړاو په اړه پوښتنه وکړئ. په روانډا کې د دې لیلیه لرونکی ښوونځی هغو افغان نجونو ته د زده‌کړې زمینه برابروي چې له هېواده بهر اوسېږي. په افغانستان او له هغه بهر هغه زده‌کوونکې چې په حضوري ډول نه شي ورتلای، د SOLAx جلا انلاین زده‌کړې کتلی شي.", "د سولا د نوم‌لیکنې معلومات وګورئ"],
+    "links": [
+      {"href": "https://www.sola-afghanistan.org/contact", "en": "Contact SOLA about the next intake", "zh": "联系 SOLA 询问下一轮招生", "prs": "در مورد دور بعدی پذیرش با سولا تماس بگیرید", "ps": "د داخلې د بل پړاو لپاره له سولا سره اړیکه ونیسئ"},
+      {"href": "https://www.solax.org/", "en": "Find SOLAx online learning", "zh": "查看 SOLAx 在线学习", "prs": "آموزش آنلاین SOLAx را ببینید", "ps": "د SOLAx انلاین زده‌کړې وګورئ"}
+    ]
+  },
+  {
+    "id": "auaf-admissions",
+    "group": "study-pathways",
+    "href": "https://www.auaf.edu.af/admissions",
+    "checked": "2026-11-29",
+    "en": ["American University of Afghanistan · Admissions", "Check AUAF’s official admissions page for the next undergraduate intake, study formats and funding. The page currently says the fall 2027 undergraduate form is coming soon. It lists a separate spring 2027 MBA cycle with priority applications already past and further consideration subject to space.", "Check AUAF admissions and deadlines"],
+    "zh": ["阿富汗美国大学 · 招生", "在阿富汗美国大学招生页查看下一轮本科招生、学习形式及资助。官网目前显示 2027 年秋季本科申请表尚未开放。2027 年春季 MBA 独立招生，优先申请已截止，是否继续审理取决于剩余名额。", "查看阿富汗美国大学招生及截止日期"],
+    "prs": ["دانشگاه امریکایی افغانستان · پذیرش", "برای دور بعدی پذیرش لیسانس، شیوۀ آموزش و کمک مالی، صفحۀ رسمی پذیرش دانشگاه را بررسی کنید. در حال حاضر، فورم درخواست لیسانس خزان ۲۰۲۷ هنوز در دسترس نیست. دور ماستری ادارۀ تجارت برای بهار ۲۰۲۷ جداگانه است و پس از مهلت اولویت، درخواست‌ها تنها در صورت باقی ماندن ظرفیت بررسی می‌شوند.", "پذیرش و مهلت‌های دانشگاه امریکایی افغانستان را بررسی کنید"],
+    "ps": ["د افغانستان امریکايي پوهنتون · داخله", "د لیسانس د داخلې راتلونکي پړاو، د زده‌کړې ډولونو او مالي مرستې لپاره د پوهنتون د داخلې رسمي پاڼه وګورئ. د ۲۰۲۷ کال د مني د لیسانس غوښتنلیک لا نه دی خپور شوی. د ۲۰۲۷ کال د پسرلي د سوداګرۍ د ادارې ماسټري جلا پړاو لري. د لومړیتوب له وروستۍ نېټې وروسته غوښتنلیکونه یوازې د خالي ځایونو په صورت کې ارزول کېږي.", "د پوهنتون د داخلې معلومات او وروستۍ نېټې وګورئ"]
+  },
+  {
+    "id": "uopeople-afghan-women-scholarship",
+    "group": "study-pathways",
+    "href": "https://www.uopeople.edu/tuition-free/scholarships/afghan-womens-scholarship-fund/",
+    "checked": "2026-11-29",
+    "en": ["University of the People · Scholarship for Afghan women", "Use the university’s regular online application and ask the admissions office about the Afghan Women’s Scholarship Fund and any costs. The fund has no separate application. This is distance study and the institution’s decision determines any award.", "Read the scholarship application instructions"],
+    "zh": ["University of the People · 阿富汗女性奖学金", "通过大学的常规线上入口申请，并向招生办公室询问阿富汗女性奖学金及可能产生的费用。奖学金无需单独填表。课程为远程学习，资助结果由学校决定。", "查看奖学金申请说明"],
+    "prs": ["دانشگاه مردم · بورسیه برای زنان افغان", "از مسیر عادی درخواست آنلاین دانشگاه اقدام کنید و از دفتر پذیرش دربارۀ صندوق بورسیۀ زنان افغان و هزینه‌های احتمالی بپرسید. این صندوق فورم جداگانۀ درخواست ندارد. آموزش از راه دور است و دانشگاه دربارۀ اعطای بورسیه تصمیم می‌گیرد.", "رهنمود درخواست بورسیه را بخوانید"],
+    "ps": ["د خلکو پوهنتون · د افغان ښځو بورس", "د پوهنتون عادي انلاین غوښتنلیک وکاروئ او د داخلې له دفتره د افغان ښځو د بورس او احتمالي لګښتونو په اړه وپوښتئ. دا بورس جلا غوښتنلیک نه لري. زده‌کړې له لرې دي او پوهنتون د بورس د ورکړې پرېکړه کوي.", "د بورس د غوښتنلیک لارښود ولولئ"]
+  }
+]

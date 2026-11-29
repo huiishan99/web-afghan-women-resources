@@ -42,68 +42,217 @@
       "zh": ["遇到数字威胁时求助", "Access Now 全天候为符合条件的记者、倡议者及其他公民社会组织提供免费技术支持。分享敏感信息前，请先阅读该机构的联系说明。", "查看 Access Now 联系方式"],
       "prs": ["در برابر تهدید دیجیتلی کمک بگیرید", "اکسس ناو به خبرنگاران، فعالان و گروه‌های واجد شرایط جامعۀ مدنی در هر ساعت شب و روز کمک تخنیکی رایگان می‌دهد. پیش از شریک ساختن معلومات حساس، رهنمای تماس این نهاد را بخوانید.", "راه‌های تماس با اکسس ناو"],
       "ps": ["د ډیجیټلي ګواښ پر مهال مرسته وغواړئ", "اېکسېس ناو وړ خبریالانو، فعالانو او د مدني ټولنې نورو ډلو ته شپه او ورځ وړیا تخنیکي مرسته ورکوي. د حساسو معلوماتو تر شریکولو مخکې د ادارې د اړیکې لارښوونې ولولئ.", "د اېکسېس ناو د اړیکې لارې"]
+    },
+    {
+      "href": "https://protectdefenders.eu/protecting-defenders/",
+      "checked": "2026-11-29",
+      "en": ["At risk because of human rights work", "If threats are linked to your human rights work, use ProtectDefenders.eu’s emergency contact to ask about support. The programme may refer eligible defenders for temporary protection. It cannot process asylum or permanent relocation.", "Open the official emergency contacts"],
+      "zh": ["因人权工作受到威胁", "如果威胁与你从事的人权工作有关，可通过 ProtectDefenders.eu 的紧急联络渠道咨询援助。符合条件的人权捍卫者可经转介获得临时保护支持。该项目不办理庇护或永久移居。", "查看项目紧急联络渠道"],
+      "prs": ["تهدید به‌دلیل کار حقوق بشری", "اگر تهدید به کار حقوق بشری‌تان مربوط است، از راه تماس اضطراری پروتکت دیفندرز درخواست معلومات دربارۀ کمک کنید. مدافعان واجد شرایط ممکن است برای حفاظت موقت معرفی شوند. این برنامه پناهندگی یا انتقال دایمی را بررسی نمی‌کند.", "راه تماس اضطراری را ببینید"],
+      "ps": ["د بشري حقونو د کار له امله له ګواښ سره مخ یاست", "که ګواښ ستاسو د بشري حقونو له کار سره تړاو لري، د پروټېکټ ډیفېنډرز له بېړنۍ لارې د مرستې پوښتنه وکړئ. وړ مدافعان ښايي لنډمهاله خوندیتوب ته وروپېژندل شي. دا پروګرام د پناه غوښتنې یا دایمي لېږد چارې نه ترسره کوي.", "د بېړنۍ اړیکې لاره وګورئ"],
+      "links": [
+        {
+          "href": "https://www.frontlinedefenders.org/en/programme/emergency-contact",
+          "en": "Front Line Defenders emergency support",
+          "zh": "Front Line Defenders 紧急援助",
+          "prs": "کمک اضطراری فرانت لاین دیفندرز",
+          "ps": "د فرنټ لاین ډیفېنډرز بېړنۍ مرسته"
+        }
+      ]
     }
   ],
   "asylum": [
     {
-      "href": "https://help.unhcr.org/afghanistan/relocation/",
+      "id": "in-afghanistan",
+      "href": "https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/",
       "localizedUrls": {
-        "prs": "https://help.unhcr.org/afghanistan/fa-af/relocation/",
-        "ps": "https://help.unhcr.org/afghanistan/ps/relocation/"
+        "prs": "https://help.unhcr.org/afghanistan/fa-af/support/help-for-women-children-and-people-with-specific-needs/",
+        "ps": "https://help.unhcr.org/afghanistan/ps/support/help-for-women-children-and-people-with-specific-needs/"
       },
-      "en": ["If you are in Afghanistan", "UNHCR Afghanistan cannot arrange evacuation, travel or refugee registration for Afghans inside Afghanistan. For any relocation programme, check eligibility and availability with the relevant government.", "Read UNHCR’s relocation information"],
-      "zh": ["如果你在阿富汗境内", "联合国难民署无法为阿富汗境内的阿富汗人安排撤离、旅行或难民登记。具体转移安置项目的资格与开放情况，请向负责该项目的政府确认。", "阅读难民署迁移说明"],
-      "prs": ["اگر در داخل افغانستان هستید", "کمیشنری در داخل افغانستان برای شهروندان افغانستان تخلیه، سفر یا ثبت‌نام به‌عنوان پناهنده را انجام داده نمی‌تواند. شرایط و فعال بودن هر برنامۀ انتقال را از دولت مسئول آن برنامه بررسی کنید.", "معلومات کمیشنری دربارۀ انتقال"],
-      "ps": ["که د افغانستان دننه یاست", "د ملګرو ملتونو د کډوالو اداره په افغانستان کې د افغانانو د ایستلو، سفر یا د کډوال په توګه د نوم‌لیکنې چارې نه شي ترسره کولای. د لېږد د هر پروګرام شرایط او د غوښتنلیکونو منل د اړوند هېواد له حکومت څخه وپوښتئ.", "د لېږد په اړه د ادارې معلومات"]
+      "checked": "2026-11-29",
+      "en": ["Afghanistan", "Contact UNHCR for protection if you face threats, violence or forced marriage. UNHCR cannot evacuate Afghans or register them as refugees inside Afghanistan.", "Find protection contacts"],
+      "zh": ["阿富汗", "如果你面临威胁、暴力或强迫婚姻，可联系联合国难民署寻求保护。难民署无法为阿富汗境内的阿富汗人安排撤离或办理难民登记。", "查看保护服务联系方式"],
+      "prs": ["افغانستان", "اگر با تهدید، خشونت یا ازدواج اجباری روبه‌رو هستید، برای دریافت کمک حفاظتی با کمیشنری تماس بگیرید. کمیشنری نمی‌تواند شهروندان افغانستان را از کشور تخلیه کند یا در داخل افغانستان به‌عنوان پناهنده ثبت کند.", "راه‌های تماس برای دریافت حفاظت"],
+      "ps": ["افغانستان", "که له ګواښ، تاوتریخوالي یا جبري واده سره مخ یاست، د خوندیتوب لپاره د ملګرو ملتونو د کډوالو له ادارې سره اړیکه ونیسئ. اداره افغانان له هېواده نه شي ایستلای او د افغانستان دننه یې د کډوالو په توګه نه شي ثبتولای.", "د خوندیتوب لپاره د اړیکې لارې"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/afghanistan/support/legal-assistance/",
+          "en": "Ask about legal or civil-document help",
+          "zh": "咨询法律或民事证件援助",
+          "prs": "دربارۀ کمک حقوقی یا اسناد ملکی بپرسید",
+          "ps": "د حقوقي مرستې یا ملکي اسنادو په اړه پوښتنه وکړئ",
+          "localizedUrls": {
+            "prs": "https://help.unhcr.org/afghanistan/fa-af/support/legal-assistance/",
+            "ps": "https://help.unhcr.org/afghanistan/ps/support/legal-assistance/"
+          }
+        }
+      ]
     },
     {
-      "href": "https://help.unhcr.org/pakistan/",
-      "localizedUrls": {
-        "prs": "https://help.unhcr.org/pakistan/fa-af/",
-        "ps": "https://help.unhcr.org/pakistan/ps/"
-      },
-      "en": ["If you are in Pakistan", "UNHCR Pakistan lists local partners for asylum appointment requests and legal assistance, including contacts for people facing arrest or detention. Use the current instructions for your location.", "Open UNHCR Pakistan"],
-      "zh": ["如果你在巴基斯坦", "联合国难民署巴基斯坦站列出各地可联系的合作机构，供你申请庇护预约或查询法律援助，包括面临逮捕或拘留时的联系方式。请查看你所在地的最新说明。", "打开难民署巴基斯坦站"],
-      "prs": ["اگر در پاکستان هستید", "کمیشنری در پاکستان نهادهای همکار محلی را برای درخواست وقت پناهندگی و کمک حقوقی معرفی می‌کند. راه‌های تماس در صورت بازداشت نیز در این صفحه آمده است. رهنمای تازه برای محل خود را بررسی کنید.", "صفحۀ کمیشنری در پاکستان"],
-      "ps": ["که په پاکستان کې یاست", "په پاکستان کې د ملګرو ملتونو د کډوالو اداره د پناه غوښتنې د وخت اخیستلو او حقوقي مرستې لپاره سیمه‌ییز همکاران درپېژني. د نیولو یا توقیف پر مهال هم د اړیکې لارې پکې شته. د خپلې سیمې تازه لارښوونې وګورئ.", "د پاکستان د کډوالو ادارې پاڼه"]
+      "id": "in-pakistan",
+      "href": "https://help.unhcr.org/pakistan/topics/asylum/",
+      "checked": "2026-11-29",
+      "en": ["Pakistan", "Call the UNHCR partner listed for your area to ask for an asylum registration appointment. If you face arrest or detention, use the regional legal assistance contacts promptly.", "See how to request an asylum appointment"],
+      "zh": ["巴基斯坦", "致电联合国难民署为你所在地区列出的合作机构，申请庇护登记预约。如果面临逮捕或拘留，请尽快联系当地法律援助渠道。", "查看如何预约庇护登记"],
+      "prs": ["پاکستان", "برای گرفتن وقت ثبت درخواست پناهندگی، به نهاد همکار کمیشنری که برای محل شما معرفی شده است زنگ بزنید. اگر با خطر گرفتاری یا بازداشت روبه‌رو هستید، هرچه زودتر با مرکز کمک حقوقی محل خود تماس بگیرید.", "راه گرفتن وقت برای درخواست پناهندگی"],
+      "ps": ["پاکستان", "د پناه غوښتنې د ثبت لپاره د وخت اخیستلو په موخه، د ملګرو ملتونو د کډوالو ادارې هغه همکار ته زنګ ووهئ چې ستاسو سیمې ته په لړلیک کې ښودل شوی دی. که د نیولو یا توقیف له خطر سره مخ یاست، ژر د خپلې سیمې له حقوقي مرستو سره اړیکه ونیسئ.", "د پناه غوښتنې د وخت اخیستلو لار وګورئ"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/pakistan/legal-assistance/",
+          "en": "Find legal help for arrest or detention",
+          "zh": "查找逮捕或拘留时的法律援助",
+          "prs": "کمک حقوقی در صورت گرفتاری یا بازداشت",
+          "ps": "د نیولو یا توقیف پر مهال حقوقي مرسته"
+        }
+      ]
     },
     {
+      "id": "in-iran",
       "href": "https://help.unhcr.org/iran/en/contact/",
       "localizedUrls": {
         "prs": "https://help.unhcr.org/iran/contact/"
       },
-      "en": ["If you are in Iran", "Use UNHCR Iran’s official contact page to ask about protection or services. You may have to wait for a reply. An enquiry does not register you as a refugee or guarantee assistance.", "Open UNHCR Iran’s contacts"],
-      "zh": ["如果你在伊朗", "通过联合国难民署伊朗站的官方联系页面咨询保护或其他服务。回复可能需要等待。提交咨询不等于办理难民登记，也不保证获得援助。", "查看难民署伊朗联系方式"],
-      "prs": ["اگر در ایران هستید", "از صفحۀ رسمی تماس کمیشنری در ایران برای پرسش دربارۀ حفاظت یا خدمات استفاده کنید. شاید برای پاسخ منتظر بمانید. فرستادن پرسش به معنی ثبت‌نام به‌عنوان پناهنده یا تضمین کمک نیست.", "راه‌های تماس کمیشنری در ایران"],
-      "ps": ["که په ایران کې یاست", "د خوندیتوب یا نورو خدمتونو په اړه د پوښتنې لپاره په ایران کې د ملګرو ملتونو د کډوالو ادارې د اړیکې رسمي پاڼه وکاروئ. ښايي ځواب وخت ونیسي. د پوښتنې استول د کډوال په توګه نوم‌لیکنه نه ده او مرسته نه تضمینوي.", "په ایران کې د ادارې د اړیکې لارې"]
+      "checked": "2026-11-29",
+      "en": ["Iran", "Call UNHCR at 90000427 or find the office for your province to ask about protection and support. Iran’s CAFIA and BAFIA authorities handle registration and decide refugee status.", "Find UNHCR Iran’s contact options"],
+      "zh": ["伊朗", "拨打联合国难民署热线 90000427，或查找负责你所在省份的办事处，咨询保护与援助。外国人登记和难民身份认定由伊朗政府的 CAFIA 和 BAFIA 负责。", "查看难民署伊朗联系方式"],
+      "prs": ["ایران", "برای پرسش دربارۀ حفاظت و کمک با شمارۀ ۹۰۰۰۰۴۲۷ تماس بگیرید یا دفتر کمیشنری مسئول ولایت خود را پیدا کنید. اداره‌های CAFIA و BAFIA دولت ایران ثبت‌نام و تعیین وضعیت پناهندگی را انجام می‌دهند.", "راه‌های تماس با کمیشنری در ایران"],
+      "ps": ["ایران", "د خوندیتوب او مرستې په اړه د پوښتنې لپاره ۹۰۰۰۰۴۲۷ ته زنګ ووهئ یا د ملګرو ملتونو د کډوالو ادارې هغه دفتر ومومئ چې ستاسو ولایت ته خدمت کوي. د ایران دولتي ادارې CAFIA او BAFIA نوم‌لیکنه کوي او د کډوالۍ وضعیت ټاکي.", "په ایران کې د ادارې د اړیکې لارې"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/iran/en/what-are-the-main-services-for-asylum-seekers-and-refugees-in-iran/arrival/",
+          "en": "See who handles registration",
+          "zh": "查看登记主管机构",
+          "prs": "مرجع مسئول ثبت‌نام را ببینید",
+          "ps": "د نوم‌لیکنې مسؤله اداره وګورئ",
+          "localizedUrls": {
+            "prs": "https://help.unhcr.org/iran/what-are-the-main-services-for-asylum-seekers-and-refugees-in-iran/arrival/"
+          }
+        },
+        {
+          "href": "https://help.unhcr.org/iran/en/what-are-the-main-services-for-asylum-seekers-and-refugees-in-iran/legal-services-unhcr-hired-lawyers-and-dispute-settlement-committees/",
+          "en": "Find out about legal assistance",
+          "zh": "了解法律援助",
+          "prs": "دربارۀ کمک حقوقی بخوانید",
+          "ps": "د حقوقي مرستې په اړه معلومات",
+          "localizedUrls": {
+            "prs": "https://help.unhcr.org/iran/what-are-the-main-services-for-asylum-seekers-and-refugees-in-iran/legal-services-unhcr-hired-lawyers-and-dispute-settlement-committees/"
+          }
+        }
+      ]
     },
     {
-      "href": "https://help.unhcr.org/centralasia/tajikistan/",
+      "id": "in-tajikistan",
+      "href": "https://help.unhcr.org/centralasia/tajikistan/contacts-of-unhcr-and-partners-in-tajikistan/",
       "localizedUrls": {
-        "prs": "https://help.unhcr.org/centralasia/fa-af/tajikistan/"
+        "prs": "https://help.unhcr.org/centralasia/fa-af/tajikistan/contacts-of-unhcr-and-partners-in-tajikistan/"
       },
-      "en": ["If you are in Tajikistan", "UNHCR lists free legal and social support from local partners. The Tajik authorities handle asylum applications and make decisions.", "Open UNHCR Tajikistan"],
-      "zh": ["如果你在塔吉克斯坦", "联合国难民署列出当地合作机构提供的免费法律援助和社会支持。庇护申请由塔吉克斯坦当局受理和决定。", "打开难民署塔吉克斯坦站"],
-      "prs": ["اگر در تاجیکستان هستید", "کمیشنری راه‌های دریافت کمک حقوقی و اجتماعی رایگان از نهادهای همکار محلی را نشان می‌دهد. مقامات تاجیکستان درخواست‌های پناهندگی را بررسی می‌کنند و تصمیم می‌گیرند.", "صفحۀ کمیشنری در تاجیکستان"],
-      "ps": ["که په تاجکستان کې یاست", "د ملګرو ملتونو د کډوالو اداره د سیمه‌ییزو همکارانو وړیا حقوقي او ټولنیزې مرستې درښيي. د تاجکستان چارواکي د پناه غوښتنلیکونه څېړي او پرېکړه یې کوي.", "د تاجکستان د کډوالو ادارې پاڼه"]
+      "checked": "2026-11-29",
+      "en": ["Tajikistan", "Contact UNHCR or its partner Inson va Adolat for free legal help. If you face detention or forced return, seek legal help promptly. Tajikistan’s Ministry of Internal Affairs handles and decides asylum claims.", "Find UNHCR and legal aid contacts"],
+      "zh": ["塔吉克斯坦", "联系联合国难民署或其合作机构 Inson va Adolat，咨询免费法律援助。如面临拘留或强制遣返，请尽快求助。庇护申请由塔吉克斯坦内务部受理和决定。", "查找难民署及法律援助联系方式"],
+      "prs": ["تاجیکستان", "برای کمک حقوقی رایگان با کمیشنری یا نهاد همکار آن، «انسان و عدالت»، تماس بگیرید. اگر با خطر بازداشت یا بازگرداندن اجباری روبه‌رو هستید، زودتر کمک حقوقی بگیرید. وزارت امور داخلهٔ تاجیکستان درخواست‌های پناهندگی را بررسی می‌کند و تصمیم می‌گیرد.", "راه‌های تماس با کمیشنری و کمک حقوقی"],
+      "ps": ["تاجکستان", "د وړیا حقوقي مرستې لپاره د ملګرو ملتونو د کډوالو له ادارې یا د هغې له همکارې ادارې «انسان او عدالت» سره اړیکه ونیسئ. که د توقیف یا جبري بېرته ستنولو له خطر سره مخ یاست، ژر حقوقي مرسته وغواړئ. د تاجکستان د کورنیو چارو وزارت د پناه غوښتنلیکونه څېړي او پرېکړه پرې کوي.", "د کډوالو ادارې او حقوقي مرستې د اړیکې لارې"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/centralasia/tajikistan/information-for-asylum-seekers-and-refugees-in-tajikistan/",
+          "en": "See where to apply for asylum",
+          "zh": "查看向哪里申请庇护",
+          "prs": "محل ثبت درخواست پناهندگی را ببینید",
+          "ps": "د پناه غوښتنلیک د سپارلو ځای وګورئ",
+          "localizedUrls": {
+            "prs": "https://help.unhcr.org/centralasia/fa-af/tajikistan/information-for-asylum-seekers-and-refugees-in-tajikistan/"
+          }
+        }
+      ]
     },
     {
-      "href": "#resource-unhcr-help-by-country",
-      "en": ["If you are in another country", "Choose the country you are in to find official information on asylum, legal help and other services. Check local rules and available languages on the country page.", "Find your country’s help page"],
-      "zh": ["如果你在其他国家", "选择你现在所在的国家，查找有关庇护、法律援助和其他服务的官方信息，并核对当地规定与可用语言。", "查找所在国家的求助页面"],
-      "prs": ["اگر در کشور دیگری هستید", "کشوری را که اکنون در آن هستید انتخاب کنید تا معلومات رسمی دربارۀ پناهندگی، کمک حقوقی و خدمات دیگر را پیدا کنید. مقررات محلی و زبان‌های موجود را در صفحۀ همان کشور بررسی کنید.", "صفحۀ کمک کشور خود را پیدا کنید"],
-      "ps": ["که په بل هېواد کې یاست", "هغه هېواد وټاکئ چې اوس پکې یاست، څو د پناه غوښتنې، حقوقي مرستې او نورو خدمتونو رسمي معلومات ومومئ. د هماغه هېواد په پاڼه کې سیمه‌ییزې لارښوونې او شته ژبې وګورئ.", "د خپل اوسني هېواد د مرستې پاڼه ومومئ"]
-    },
-    {
-      "href": "https://help.unhcr.org/global/resettlement/",
+      "id": "in-turkiye",
+      "href": "https://help.unhcr.org/turkiye/welcome/asylum-and-registration/applying-for-asylum-in-turkiye/",
       "localizedUrls": {
-        "prs": "https://help.unhcr.org/global/fa/resettlement/",
-        "ps": "https://help.unhcr.org/global/ps/resettlement/"
+        "prs": "https://help.unhcr.org/turkiye/fa/faqs/protection-faqs/"
       },
-      "en": ["Resettlement and fraud", "UNHCR resettlement is limited, with no direct application. Receiving countries make the final decision. All UNHCR services are free. Avoid paying or sending documents to anyone who promises resettlement through unofficial channels.", "Read how UNHCR resettlement works"],
-      "zh": ["难民安置与防骗", "联合国难民署的第三国安置名额有限，个人无法直接申请。最终决定由接收国作出。难民署所有服务均免费。请勿向通过非官方渠道承诺安置的人付款或发送证件。", "了解难民署安置流程"],
-      "prs": ["اسکان مجدد و کلاهبرداری", "فرصت‌های اسکان مجدد از راه کمیشنری محدود است و درخواست مستقیم پذیرفته نمی‌شود. تصمیم نهایی را کشور پذیرنده می‌گیرد. تمام خدمات کمیشنری رایگان است. به کسانی که از راه‌های غیررسمی وعدۀ اسکان مجدد می‌دهند، پول یا اسناد نفرستید.", "روند اسکان مجدد کمیشنری"],
-      "ps": ["بیا مېشتېدنه او درغلي", "د ملګرو ملتونو د کډوالو ادارې د بیا مېشتېدنې فرصتونه محدود دي او مستقیم غوښتنلیک نه مني. وروستۍ پرېکړه منونکی هېواد کوي. د ادارې ټول خدمتونه وړیا دي. هغه چا ته پیسې یا اسناد مه لېږئ چې له غیررسمي لارو د بیا مېشتېدنې ژمنه کوي.", "د بیا مېشتېدنې بهیر ولولئ"]
+      "checked": "2026-11-29",
+      "en": ["Türkiye", "Ask the provincial migration directorate about applying for international protection. Turkish authorities register and decide claims. If you face detention or deportation, ask the local bar association about legal aid promptly.", "See how to apply for protection"],
+      "zh": ["土耳其", "向省级移民管理局咨询如何申请国际保护。登记和审理均由土耳其主管机关负责。如果面临拘留或遣返，请尽快向当地律师协会咨询法律援助。", "查看如何申请国际保护"],
+      "prs": ["ترکیه", "از ریاست مهاجرت ولایت دربارۀ درخواست حمایت بین‌المللی بپرسید. مقامات ترکیه درخواست‌ها را ثبت می‌کنند و تصمیم می‌گیرند. اگر با خطر بازداشت یا اخراج روبه‌رو هستید، هرچه زودتر از کانون وکلای محل دربارۀ کمک حقوقی بپرسید.", "روند درخواست حمایت بین‌المللی"],
+      "ps": ["ترکیه", "د نړیوال خوندیتوب د غوښتنې په اړه د ولایت له کډوالۍ ریاست څخه پوښتنه وکړئ. د ترکیې چارواکي غوښتنلیکونه ثبتوي او پرېکړه پرې کوي. که د توقیف یا شړلو له خطر سره مخ یاست، ژر د وکیلانو له سیمه‌ییزې ټولنې د حقوقي مرستې په اړه پوښتنه وکړئ.", "د نړیوال خوندیتوب د غوښتنې لار وګورئ"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/turkiye/services-in-turkiye/social-economic-and-civil-matters/legal-aid/",
+          "en": "Find legal aid for detention or deportation",
+          "zh": "查找拘留或遣返时的法律援助",
+          "prs": "کمک حقوقی در صورت بازداشت یا اخراج",
+          "ps": "د توقیف یا شړلو پر مهال حقوقي مرسته",
+          "localizedUrls": {
+            "prs": "https://help.unhcr.org/turkiye/fa/services-in-turkiye/social-economic-and-civil-matters/legal-aid/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "in-india",
+      "href": "https://help.unhcr.org/india/applying-for-asylum-india/",
+      "checked": "2026-11-29",
+      "en": ["India", "If you are already in India, use UNHCR India’s registration page to request an appointment. Explain any urgent protection needs. The registration request and the decision on refugee status are separate steps.", "Request registration in India"],
+      "zh": ["印度", "如果你已经在印度，先按联合国难民署印度站的指引申请登记预约，有紧急保护需求时一并说明。申请登记和获认定为难民是两个不同的步骤。", "查看印度难民署登记步骤"],
+      "prs": ["هند", "اگر اکنون در هند هستید، طبق رهنمود صفحۀ ثبت‌نام کمیشنری برای گرفتن نوبت اقدام کنید و نیاز حفاظتی فوری را توضیح دهید. درخواست ثبت‌نام و تصمیم دربارۀ وضعیت پناهندگی دو مرحلۀ جداگانه‌اند.", "مراحل ثبت‌نام در هند"],
+      "ps": ["هند", "که اوس په هند کې یاست، د ملګرو ملتونو د کډوالو ادارې د نوم‌لیکنې پاڼې له مخې د وخت غوښتنه وکړئ او بېړنۍ حفاظتي اړتیا ورته ووایئ. د نوم‌لیکنې غوښتنه او د کډوالۍ د وضعیت پرېکړه جلا پړاوونه دي.", "په هند کې د نوم‌لیکنې پړاوونه"],
+      "links": [
+        {
+          "href": "https://help.unhcr.org/india/topics/asylum/",
+          "en": "Asylum interviews and free legal aid",
+          "zh": "庇护面谈与免费法律援助",
+          "prs": "مصاحبۀ پناهندگی و کمک حقوقی رایگان",
+          "ps": "د پناه غوښتنې مرکه او وړیا حقوقي مرسته"
+        },
+        {
+          "href": "https://help.unhcr.org/india/helpful-services/",
+          "en": "Protection contacts for detention or deportation",
+          "zh": "遇到拘留或遣返时的保护联系方式",
+          "prs": "راه تماس برای حفاظت در صورت بازداشت یا اخراج",
+          "ps": "د توقیف یا ایستلو پر مهال د خوندیتوب اړیکې"
+        }
+      ]
+    },
+    {
+      "id": "in-european-union",
+      "href": "https://dip.euaa.europa.eu/asylum-authorities",
+      "checked": "2026-11-29",
+      "en": ["European Union", "If you are already in an EU country, check how to apply for asylum and request an interpreter there. On 4 October 2024, the EU Court ruled that Afghan nationality and being a woman can suffice to establish a risk of persecution. National authorities decide individual claims. If your case is pending, ask a local legal aid service how the judgment applies to your case.", "Find the asylum authority in your country"],
+      "zh": ["欧盟", "如果你已经在欧盟成员国，先查看当地如何申请庇护和口译服务。欧盟法院于 2024 年 10 月 4 日裁定，在审查阿富汗女性的庇护申请时，主管机关可仅凭当事人的阿富汗国籍和女性身份认定迫害风险。各国主管机关逐案作出决定。如果你的案件仍在审理，请向当地法律援助机构咨询这项判决如何适用于你的案件。", "查找所在国家的庇护主管机关"],
+      "prs": ["اتحادیۀ اروپا", "اگر اکنون در یکی از کشورهای اتحادیۀ اروپا هستید، راه درخواست پناهندگی و تقاضای ترجمان را در همان کشور بررسی کنید. محکمۀ عدلی اتحادیۀ اروپا در ۴ اکتوبر ۲۰۲۴ حکم کرد که تابعیت افغانستان و زن بودن می‌تواند برای تشخیص خطر آزار و تعقیب کافی باشد. مقام‌های هر کشور دربارۀ هر درخواست جداگانه تصمیم می‌گیرند. اگر دوسیۀ شما زیر بررسی است، از یک مرکز کمک حقوقی در محل خود بپرسید که این حکم چگونه بر دوسیۀ شما اثر می‌گذارد.", "ادارۀ مسئول پناهندگی در محل بودوباش خود را بیابید"],
+      "ps": ["اروپايي ټولنه", "که اوس د اروپايي ټولنې په یوه غړي هېواد کې یاست، هلته د پناه او ژباړن غوښتلو لارې وګورئ. د اروپايي ټولنې د عدالت محکمې د ۲۰۲۴ کال د اکتوبر په ۴مه حکم وکړ چې افغان تابعیت او ښځینه جنسیت د ځورونې د خطر د ثابتولو لپاره بس کېدای شي. د هر هېواد چارواکي د هرې غوښتنې په اړه جلا پرېکړه کوي. که ستاسو دوسیه لا تر څېړنې لاندې وي، د خپلې سیمې له حقوقي مرستو وپوښتئ چې دا حکم ستاسو پر دوسیه څه اغېز لري.", "په خپل اوسني هېواد کې د پناه غوښتنې اداره ومومئ"],
+      "links": [
+        {
+          "href": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-10/cp240167en.pdf",
+          "en": "Read the EU Court’s judgment summary (PDF)",
+          "zh": "阅读欧盟法院判决摘要（PDF）",
+          "prs": "خلاصۀ حکم محکمۀ اتحادیۀ اروپا را بخوانید (PDF)",
+          "ps": "د اروپايي ټولنې د محکمې د حکم لنډیز ولولئ (PDF)"
+        },
+        {
+          "href": "https://www.euaa.europa.eu/country-guidance-afghanistan-2026",
+          "en": "Read the EU Asylum Agency’s 2026 guidance",
+          "zh": "阅读欧盟庇护署 2026 年指引",
+          "prs": "رهنمود سال ۲۰۲۶ ادارۀ پناهندگی اتحادیۀ اروپا را بخوانید",
+          "ps": "د اروپايي ټولنې د پناه ادارې د ۲۰۲۶ کال لارښود ولولئ"
+        },
+        {
+          "href": "https://www.consilium.europa.eu/en/policies/asylum-border-procedures/",
+          "en": "Check rights to an interpreter and legal help",
+          "zh": "查看口译与法律援助权利",
+          "prs": "حقوق مربوط به ترجمان و کمک حقوقی را ببینید",
+          "ps": "د ژباړن او حقوقي مرستې په اړه خپل حقونه وګورئ"
+        }
+      ]
+    },
+    {
+      "id": "in-another-country",
+      "href": "https://help.unhcr.org/",
+      "checked": "2026-11-29",
+      "en": ["Another country", "Choose the country you are in to find current asylum procedures and contacts for protection or legal help. Services and languages vary by country.", "Find your country’s help page"],
+      "zh": ["其他国家", "选择你现在所在的国家，查找最新庇护流程及保护或法律援助联系方式。可用服务与语言因国家而异。", "查找所在国家的求助页面"],
+      "prs": ["کشور دیگر", "کشوری را که اکنون در آن هستید انتخاب کنید تا روند جاری پناهندگی و راه‌های تماس برای حفاظت یا کمک حقوقی را بیابید. خدمات و زبان‌ها از کشوری تا کشور دیگر فرق می‌کند.", "صفحۀ کمک کشور محل اقامت خود را پیدا کنید"],
+      "ps": ["بل هېواد", "هغه هېواد وټاکئ چې اوس پکې یاست، څو د پناه غوښتنې تازه بهیر او د خوندیتوب یا حقوقي مرستې د اړیکې لارې ومومئ. خدمتونه او ژبې په هر هېواد کې توپیر لري.", "د خپل اوسني هېواد د مرستې پاڼه ومومئ"]
     }
   ],
   "support": [

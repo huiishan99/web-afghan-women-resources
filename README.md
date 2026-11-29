@@ -10,7 +10,7 @@ The Taliban have forced Afghan girls out of secondary school and women out of mo
 
 [![Website homepage with three sourced figures and direct navigation](docs/assets/site-preview.jpg)](https://huiishan99.github.io/web-afghan-women-resources/)
 
-**[Get help · 保护与求助](https://huiishan99.github.io/web-afghan-women-resources/safety/) · [Asylum · 庇护与安置](https://huiishan99.github.io/web-afghan-women-resources/safety/#asylum) · [How to help · 可以怎样帮忙](https://huiishan99.github.io/web-afghan-women-resources/support/) · [Policy timeline · 政策时间线](https://huiishan99.github.io/web-afghan-women-resources/rights/#timeline)**
+**[Get help · 保护与求助](https://huiishan99.github.io/web-afghan-women-resources/safety/) · [Protection by country · 按所在地找庇护](https://huiishan99.github.io/web-afghan-women-resources/safety/#asylum) · [Family reunion & study · 出境与移居途径](https://huiishan99.github.io/web-afghan-women-resources/safety/#pathways) · [How to help · 可以怎样帮忙](https://huiishan99.github.io/web-afghan-women-resources/support/) · [Policy timeline · 政策时间线](https://huiishan99.github.io/web-afghan-women-resources/rights/#timeline)**
 
 <details>
 <summary>资源卡、中文首页与达里语手机预览</summary>

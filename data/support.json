@@ -196,5 +196,135 @@
       "scope": "支持阿富汗和美国的项目",
       "action": "查看捐款方式"
     }
+  },
+  {
+    "id": "herstory-education",
+    "category": "learn",
+    "url": "https://www.herstory-af.org/resources",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "HerStory Education Directory",
+      "summary": "Search scholarships, online classes and other learning opportunities for Afghan women and girls. Use the provider’s page to confirm eligibility and the next deadline.",
+      "scope": "Afghan women and girls · Eligibility varies by listing",
+      "action": "Browse scholarships and courses"
+    },
+    "zh": {
+      "name": "HerStory 教育机会目录",
+      "summary": "查找面向阿富汗女性和女孩的奖学金、网课和其他学习机会。申请条件和下一批截止日期以项目方页面为准。",
+      "scope": "阿富汗女性和女孩 · 申请条件因项目而异",
+      "action": "查看奖学金和课程"
+    }
+  },
+  {
+    "id": "women-for-afghan-women-resources",
+    "category": "help",
+    "url": "https://womenforafghanwomen.org/waw-resources/",
+    "languages": [
+      "en",
+      "prs",
+      "ps"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Women for Afghan Women Resource Library",
+      "summary": "Find New York and Virginia community-center contacts and materials on domestic violence, mental health and rights. Selected guides are in Dari and Pashto. Check the date on immigration materials.",
+      "scope": "United States · New York and Virginia centers",
+      "action": "Find contacts and guides"
+    },
+    "zh": {
+      "name": "Women for Afghan Women 求助资料库",
+      "summary": "查找纽约和弗吉尼亚社区中心的联系方式，以及家庭暴力、心理健康和权利方面的资料。部分指南有达里语和普什图语版本。阅读移民材料时请查看发布日期。",
+      "scope": "美国 · 纽约和弗吉尼亚社区中心",
+      "action": "查找联系方式和指南"
+    }
+  },
+  {
+    "id": "aewa-education-directory",
+    "category": "learn",
+    "url": "https://aewa.org.af/directory-of-education-programs-for-afghan-women-and-girls/",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "AEWA Education Program Directory",
+      "summary": "The Alliance for the Education of Women in Afghanistan lists member schools and programs, including secondary learning, English, vocational training and mentoring. Check enrollment and qualifications with each provider.",
+      "scope": "Afghan women and girls · Multiple study levels",
+      "action": "Find schools and learning programs"
+    },
+    "zh": {
+      "name": "阿富汗女性教育联盟项目目录（AEWA）",
+      "summary": "查询联盟的成员学校和项目，涵盖中学课程、英语、职业培训和学习辅导。招生安排和所授资质可向各项目方确认。",
+      "scope": "阿富汗女性和女孩 · 多个学习阶段",
+      "action": "查找学校和学习项目"
+    }
+  },
+  {
+    "id": "empowerher-mentorship",
+    "category": "learn",
+    "url": "https://www.empowerher-initiative.org/mentorship",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "EmpowerHer Mentorship",
+      "summary": "Free online workshops and mentoring in areas such as writing and leadership. The program requires intermediate or advanced English and gives preference to applicants aged 14 and older. Check the workshop page for applications.",
+      "scope": "Afghan girls in Afghanistan, the Middle East and Central Asia",
+      "action": "Check workshop eligibility and availability"
+    },
+    "zh": {
+      "name": "EmpowerHer 线上工作坊和导师项目",
+      "summary": "提供写作、领导力等方面的免费线上工作坊和导师辅导。要求中级或高级英语，优先考虑 14 岁及以上申请者。各工作坊页面列有申请方式。",
+      "scope": "居住在阿富汗、中东和中亚的阿富汗女孩",
+      "action": "查看申请条件和招生安排"
+    }
+  },
+  {
+    "id": "rights-in-exile-legal-aid",
+    "category": "help",
+    "url": "https://rightsinexile.org/legal-assistance-by-country/",
+    "languages": [
+      "en"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "Rights in Exile Legal Aid Directory",
+      "summary": "Choose the country where you are now to look for free legal aid and other refugee support. Some country pages have few providers. Check availability with the listed organization.",
+      "scope": "Refugees and asylum seekers worldwide",
+      "action": "Find legal help by country"
+    },
+    "zh": {
+      "name": "Rights in Exile 各国法律援助目录",
+      "summary": "选择目前所在的国家，查找免费法律援助和其他难民服务。部分国家可联系的机构较少，请向所列机构确认能否提供协助。",
+      "scope": "全球难民及寻求庇护者",
+      "action": "按所在国家查找法律援助"
+    }
+  },
+  {
+    "id": "irap-afghan-legal-resources",
+    "category": "help",
+    "url": "https://refugeerights.org/news-resources/legal-resources-for-afghans",
+    "languages": [
+      "en",
+      "prs",
+      "ps"
+    ],
+    "checked": "2026-11-29",
+    "en": {
+      "name": "IRAP Legal Resources for Afghans",
+      "summary": "Read legal information in English, Dari or Pashto about U.S. Special Immigrant Visas, family reunification and other options. IRAP explains how to request free direct legal help and which requests it can consider.",
+      "scope": "Afghan refugees and displaced people",
+      "action": "Read the legal resources"
+    },
+    "zh": {
+      "name": "IRAP 阿富汗人法律指南",
+      "summary": "用英语、达里语或普什图语了解美国特别移民签证、家庭团聚及其他途径。国际难民援助项目（IRAP）也说明如何申请免费法律援助，以及可受理的申请类型。",
+      "scope": "阿富汗难民和流离失所者",
+      "action": "查看法律指南"
+    }
   }
 ]

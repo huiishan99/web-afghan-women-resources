@@ -555,8 +555,21 @@ main { min-block-size: 44vh; }
   padding-block: .85rem .45rem;
   border-block-start: 1px solid var(--rule);
 }
+.guide-card[id] { scroll-margin-block-start: 1rem; }
+.guide-card:target { border-block-start-color: var(--rust); }
 .guide-card p { color: var(--muted); }
-.guide-card a { margin-block-start: auto; padding-block: .32rem; font-weight: 700; }
+.guide-card-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-inline-size: 0;
+  margin-block-start: auto;
+}
+.guide-card-links a { padding-block: .32rem; font-weight: 700; }
+.guide-card .guide-source-checked { font-size: .875rem; }
+.guide-subsection { margin-block-start: 1.75rem; scroll-margin-block-start: 1rem; }
+.guide-subsection > h3 { font-size: clamp(1.25rem, 2vw, 1.65rem); }
+.guide-subsection .guide-card h4 { font: 700 1.2rem/1.35 var(--heading); }
 .guide-links {
   display: flex;
   flex-wrap: wrap;

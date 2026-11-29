@@ -222,5 +222,75 @@
     "kind": "cover",
     "credit": "Two Lines Press",
     "note": "The publisher page shows the cover for this edition. The cover is kept as a source reference."
+  },
+  "bahar-collective": {
+    "source": "https://thebaharcollective.com/resources",
+    "original": "https://thebaharcollective.com/__l5e/assets-v1/041fabe2-7864-497c-a4eb-7aa261c9f450/bahar-logo-share.png",
+    "kind": "logo",
+    "credit": "The Bahar Collective",
+    "note": "Official monogram from the resource directory's social sharing metadata. Source reference only."
+  },
+  "herstory-education": {
+    "source": "https://www.herstory-af.org/resources",
+    "original": "https://static.wixstatic.com/media/e3c676_2726c4618d1a425781523a02082167c1~mv2.png",
+    "kind": "logo",
+    "credit": "HerStory Initiative Society",
+    "note": "Official logo from the education directory footer. Source reference only."
+  },
+  "women-for-afghan-women-resources": {
+    "source": "https://womenforafghanwomen.org/waw-resources/",
+    "original": "https://womenforafghanwomen.org/wp-content/uploads/2026/02/WAW-Logo-Suite-25th_Artboard-2-1024x173.png",
+    "kind": "logo",
+    "credit": "Women for Afghan Women",
+    "note": "Official anniversary masthead from the resource library. Source reference only."
+  },
+  "afghanistan-justice-archive": {
+    "source": "https://genderapartheid.afghanistanjustice.org/",
+    "original": "https://genderapartheid.afghanistanjustice.org/social-preview.png",
+    "kind": "screen",
+    "credit": "Afghanistan Justice Archive",
+    "note": "Official social preview for the interactive research linked from the archive. Source reference only."
+  },
+  "aewa-education-directory": {
+    "source": "https://aewa.org.af/directory-of-education-programs-for-afghan-women-and-girls/",
+    "original": "https://aewa.org.af/wp-content/uploads/2025/05/aewa_logo-1.png",
+    "kind": "logo",
+    "credit": "Alliance for the Education of Women in Afghanistan",
+    "note": "Official member-directory masthead. Source reference only."
+  },
+  "femena-afghanistan-edicts": {
+    "source": "https://femena.net/2025/06/11/taliban-imposed-edicts-and-authors/",
+    "original": "https://femena.net/wp-content/uploads/2025/04/femen-logo-red.png",
+    "kind": "logo",
+    "credit": "Femena",
+    "note": "Official masthead on the edicts tracker. Source reference only."
+  },
+  "empowerher-mentorship": {
+    "source": "https://www.empowerher-initiative.org/mentorship",
+    "original": "https://www.empowerher-initiative.org/logo.png",
+    "kind": "logo",
+    "credit": "EmpowerHer Initiative",
+    "note": "Official program-site logo. Source reference only."
+  },
+  "rights-in-exile-legal-aid": {
+    "source": "https://rightsinexile.org/legal-assistance-by-country/",
+    "original": "https://rightsinexile.org/wp-content/uploads/2021/09/ASYLEX-alargado-no-background-e1720406199147.png",
+    "kind": "logo",
+    "credit": "Rights in Exile / AsyLex",
+    "note": "Original masthead graphic used in the directory's header. Source reference only."
+  },
+  "irap-afghan-legal-resources": {
+    "source": "https://refugeerights.org/news-resources/legal-resources-for-afghans",
+    "original": "https://e1.nmcdn.io/assets/irap/wp-content/themes/nmc_irap/assets/logo.svg",
+    "kind": "logo",
+    "credit": "International Refugee Assistance Project",
+    "note": "Official logo from the legal resource page. Source reference only."
+  },
+  "ravizan": {
+    "source": "https://ravizan.com/en/",
+    "original": "https://ravizan.com/en/wp-content/uploads/sites/2/2023/09/raavii.png",
+    "kind": "logo",
+    "credit": "RaviZan",
+    "note": "Official masthead on the newsroom's English edition. Source reference only."
   }
 }
