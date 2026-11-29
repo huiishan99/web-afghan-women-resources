@@ -53,4 +53,6 @@ node scripts/build.mjs
 node scripts/build.mjs --check
 ```
 
+The site serves [Inter Latin](https://fonts.googleapis.com/css2?family=Inter:wght@100..900) and [a subset of Noto Sans SC](https://github.com/google/fonts/tree/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc) from its own origin. Both [SIL Open Font License notices](docs/assets/fonts/) ship with the fonts. To refresh the Chinese subset after editing Chinese copy, build the site, download the variable TTF from the linked revision, and run `python scripts/subset-chinese-font.py "path/to/NotoSansSC[wght].ttf"` with FontTools and Brotli installed.
+
 The homepage and previews show [an Afghan woman looking out of a bus at Iran’s Dogharoun border crossing in July 2025](https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%88%D8%AC_%D8%A7%D8%AA%D8%A8%D8%A7%D8%B9_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2_-_%D9%85%D8%B1%D8%B2_%D8%AF%D9%88%D8%BA%D8%A7%D8%B1%D9%88%D9%86_15.jpg). Photo by Mohammad Berno / Avash Media, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The photo is resized and cropped for display.

@@ -347,7 +347,7 @@ function renderPage(locale, route) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${html(text.description)}">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="theme-color" content="#f7f6f2">
   <title>${html(title)}</title>
   <meta property="og:type" content="website">
