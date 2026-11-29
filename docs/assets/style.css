@@ -500,18 +500,28 @@ img.card-preview { block-size: auto; aspect-ratio: 16 / 7; }
 .rights-stat a { font-weight: 750; line-height: 1.36; }
 .rights-stat p, .guide-review { color: var(--muted); font-size: .875rem; line-height: 1.48; }
 .guide-review { margin-block-start: .76rem; }
+.evidence-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-block-start: .8rem; }
+.evidence-links a { padding-block: .15rem; font-weight: 700; }
 .policy-timeline { max-inline-size: 65rem; }
 .policy-timeline li {
   display: grid;
   grid-template-columns: 10rem minmax(0, 1fr);
   gap: .22rem 1.4rem;
-  padding-block: .89rem;
+  padding-block: 1.2rem;
   border-block-start: 1px solid var(--rule);
 }
+.policy-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; }
+.policy-meta span { color: var(--muted); font-size: .82rem; }
 .policy-timeline time { color: var(--rust-dark); font-weight: 720; }
-.policy-timeline h3 { max-inline-size: 66ch; }
-.policy-timeline p { margin-block-start: .2rem; color: var(--muted); }
-.policy-timeline a { display: inline-block; margin-block-start: .28rem; font-size: .9375rem; font-weight: 650; }
+.policy-timeline h3 { max-inline-size: 66ch; font-size: clamp(1.15rem, 2vw, 1.4rem); }
+.policy-impact { max-inline-size: 74ch; margin-block-start: .35rem; font-weight: 620; }
+.policy-rule { max-inline-size: 74ch; margin-block-start: .3rem; color: var(--muted); }
+.policy-sources { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; margin-block-start: .4rem; }
+.policy-timeline a, .evidence-records a { font-size: .9375rem; font-weight: 650; }
+.evidence-section { border-block-start: 1px solid var(--rule); }
+.evidence-records { max-inline-size: 62rem; list-style: none; margin: 1.15rem 0 0; padding: 0; }
+.evidence-records li { border-block-start: 1px solid var(--rule); padding-block: .9rem; }
+.evidence-records li p { max-inline-size: 78ch; margin-block: .26rem; }
 .site-footer { border-block-start: 1px solid var(--rule); background: var(--surface); }
 .footer-inner {
   display: grid;
@@ -541,6 +551,7 @@ img.card-preview { block-size: auto; aspect-ratio: 16 / 7; }
   .directory-heading { display: grid; gap: .85rem; }
   .search { inline-size: 100%; }
   .policy-timeline li { grid-template-columns: minmax(0, 1fr); }
+  .policy-meta { flex-direction: row; align-items: baseline; column-gap: .75rem; }
 }
 @media (max-width: 36rem) {
   .header-inner { padding-block: .65rem .45rem; }

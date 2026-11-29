@@ -1,10 +1,10 @@
 # Afghan Women Resource Guide · 阿富汗女性资源指南
 
-**Find protection. Defend the right to learn. Support Afghan women’s work.**
+**Help, asylum information and evidence in four languages.**
 
-The Taliban have barred Afghan girls from secondary school and imposed restrictions on women’s work, movement and public life. This guide brings together practical help, a sourced timeline of those policies, and concrete ways to support Afghan women and girls. [Read the human rights evidence](https://huiishan99.github.io/web-afghan-women-resources/rights/).
+When Afghan secondary schools reopened for boys in 2021, the Taliban told girls in grades seven to twelve to stay home. This guide traces the bans that followed and points to services people can use today. [Read the human rights evidence](https://huiishan99.github.io/web-afghan-women-resources/rights/).
 
-塔利班禁止阿富汗女孩上中学，并限制女性工作、出行及参与公共生活。首页展示有出处的数据，导航可直达求助、庇护、人权时间线、现状、行动和书单。 [查看中文人权与时间线栏目](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/)。
+2021 年，阿富汗中学让男生返校，塔利班要求七至十二年级的女生留在家里。这份四语指南记录后来发生的事，也列出今天能查到的求助渠道。 [查看中文版](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [公开处刑与体罚记录](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/#punishment) · [女性的姓名](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/#names)
 
 **[English](https://huiishan99.github.io/web-afghan-women-resources/) · [简体中文](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [دری](https://huiishan99.github.io/web-afghan-women-resources/dari/) · [پښتو](https://huiishan99.github.io/web-afghan-women-resources/pashto/)**
 

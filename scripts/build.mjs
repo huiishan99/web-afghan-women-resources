@@ -324,7 +324,7 @@ function renderPage(locale, route) {
   const linkTo = id => {
     const item = catalog.find(entry => `resource-${entry.id}` === id)
     const target = item ? (item.category === 'books' ? 'books' : 'resources')
-      : ({ asylum: 'safety', timeline: 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
+      : ({ asylum: 'safety', timeline: 'rights', names: 'rights', punishment: 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
     return `${target === route ? '' : `${local}${routes[target]}`}#${id}`
   }
   const nav = Object.entries(routes).map(([name, destination]) =>

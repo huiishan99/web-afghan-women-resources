@@ -2,15 +2,19 @@ import { readFile } from 'node:fs/promises'
 
 const guideFiles = new URL('../data/guides/', import.meta.url)
 const actionSections = ['safety', 'asylum', 'support']
-const guideAnchors = ['rights', 'timeline', 'situation', ...actionSections]
+const rightsTopics = ['punishment', 'names']
+const eventKinds = ['order', 'law', 'announcement', 'enforcement', 'justice']
+const guideAnchors = ['rights', 'timeline', 'situation', ...rightsTopics, ...actionSections]
 
 export async function loadGuides(locales, anchors) {
-  const [labels, rights, paths] = await Promise.all(['labels', 'rights', 'paths'].map(async name =>
+  const [labels, rights, paths, punishment, names] = await Promise.all(['labels', 'rights', 'paths', ...rightsTopics].map(async name =>
     JSON.parse(await readFile(new URL(`${name}.json`, guideFiles), 'utf8')),
   ))
   const allAnchors = new Set([...anchors, ...guideAnchors])
   const localeIds = Object.keys(locales)
-  const requiredLabels = ['navigation', 'rights', 'shortRights', 'rightsLead', 'treaty', 'safety', 'safetyLead', 'asylum', 'asylumLead', 'support', 'shortSupport', 'timeline', 'timelineLead', 'situation', 'situationLead', 'reviewed', 'seeRights']
+  const requiredLabels = ['navigation', 'rights', 'shortRights', 'rightsLead', 'treaty', 'safety', 'safetyLead', 'asylum', 'asylumLead', 'support', 'shortSupport', 'timeline', 'timelineLead', 'situation', 'situationLead', 'reviewed', 'seeRights', ...eventKinds,
+    ...rightsTopics.flatMap(id => [id, `${id}Lead`, `${id}Short`]),
+  ]
   const requireText = (...values) => {
     if (values.some(value => typeof value !== 'string' || !value.trim())) {
       throw new Error('Guide contains missing text')
@@ -39,18 +43,28 @@ export async function loadGuides(locales, anchors) {
   for (const locale of localeIds) requireText(...requiredLabels.map(key => labels[locale]?.[key]))
   checkLink(rights.rightsUrl)
   checkDate(rights.date)
-  for (const [key, size] of [['stats', 2], ['timeline', 3], ['monitoring', 3]]) {
-    if (!Array.isArray(rights[key]) || rights[key].length === 0) throw new Error(`Guide requires ${key}`)
-    for (const item of rights[key]) {
+  const dossiers = { punishment, names }
+  const lists = { ...rights, ...dossiers }
+  for (const [key, size] of [['stats', 2], ['timeline', 4], ['monitoring', 3], ...rightsTopics.map(id => [id, 3])]) {
+    if (!Array.isArray(lists[key]) || lists[key].length === 0) throw new Error(`Guide requires ${key}`)
+    for (const item of lists[key]) {
       checkLink(item.url)
       checkCopy(item, size, key)
     }
   }
   for (const item of rights.stats) requireText(item.value)
   let previousDate = ''
-  for (const { date } of rights.timeline) {
+  for (const { date, kind, precision, extra } of rights.timeline) {
     checkDate(date)
     if (date < previousDate || date > rights.date) throw new Error(`Timeline date out of order: ${date}`)
+    if (!eventKinds.includes(kind)) throw new Error(`Unknown timeline event kind on ${date}: ${kind}`)
+    if (precision !== undefined && (precision !== 'month' || !date.endsWith('-01'))) {
+      throw new Error(`Invalid date precision on ${date}`)
+    }
+    if (extra) {
+      checkLink(extra.url)
+      requireText(...localeIds.map(locale => extra[locale]))
+    }
     previousDate = date
   }
   for (const section of actionSections) {
@@ -66,14 +80,17 @@ export async function loadGuides(locales, anchors) {
       }
     }
   }
-  return { labels, rights, paths }
+  return { labels, rights, paths, dossiers }
 }
 
 export function renderGuides(guides, locale, language, route, linkTo, html) {
-  const { rights, paths } = guides
+  const { rights, paths, dossiers } = guides
   const labels = guides.labels[locale]
   const formatter = new Intl.DateTimeFormat(language, { dateStyle: 'medium', timeZone: 'UTC', calendar: 'gregory' })
-  const date = value => `<time datetime="${value}">${html(formatter.format(new Date(value)))}</time>`
+  const monthFormatter = new Intl.DateTimeFormat(language, { month: 'long', year: 'numeric', timeZone: 'UTC', calendar: 'gregory' })
+  const date = (value, precision) => precision === 'month'
+    ? `<time datetime="${value.slice(0, 7)}">${html(monthFormatter.format(new Date(value)))}</time>`
+    : `<time datetime="${value}">${html(formatter.format(new Date(value)))}</time>`
   const link = (href, label) => href.startsWith('#')
     ? `<a href="${html(linkTo(href.slice(1)))}">${html(label)}</a>`
     : `<a href="${html(href)}" rel="noreferrer">${html(label)}</a>`
@@ -104,13 +121,14 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
         </li>`
   }).join('\n        ')
   const timeline = rights.timeline.map(item => {
-    const [title, impact, source] = item[locale]
-    return `<li>
-          ${date(item.date)}
+    const [title, rule, source, impact] = item[locale]
+    return `<li data-kind="${item.kind}">
+          <div class="policy-meta">${date(item.date, item.precision)} <span>${html(labels[item.kind])}</span></div>
           <div>
             <h3>${html(title)}</h3>
-            <p>${html(impact)}</p>
-            ${link(item.url, source)}
+            <p class="policy-impact">${html(impact)}</p>
+            <p class="policy-rule">${html(rule)}</p>
+            <p class="policy-sources">${link(item.url, source)}${item.extra ? ` ${link(item.extra.url, item.extra[locale])}` : ''}</p>
           </div>
         </li>`
   }).join('\n        ')
@@ -122,11 +140,33 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
           ${stats}
         </ul>
         <p class="guide-review">${html(labels.reviewed)} · ${date(rights.date)}</p>`
+  const rightsLinks = `<nav class="evidence-links" aria-label="${html(labels.navigation)}">
+        ${link('#timeline', labels.seeRights)}
+        ${rightsTopics.map(id => link(`#${id}`, labels[`${id}Short`])).join('\n        ')}
+      </nav>`
+  const evidenceSections = rightsTopics.map(id => {
+    const rows = dossiers[id].map(item => {
+      const [title, summary, source] = item[locale]
+      return `<li>
+          <h3>${html(title)}</h3>
+          <p>${html(summary)}</p>
+          ${link(item.url, source)}
+        </li>`
+    }).join('\n        ')
+    return `<section class="evidence-section guide-section shell" id="${id}" tabindex="-1" aria-labelledby="${id}-heading">
+      <h2 id="${id}-heading">${html(labels[id])}</h2>
+      <p class="guide-intro">${html(labels[`${id}Lead`])}</p>
+      <ul class="evidence-records">
+        ${rows}
+      </ul>
+    </section>`
+  }).join('\n    ')
   const rightsSection = `<section class="rights-band" id="rights" tabindex="-1" aria-labelledby="rights-heading">
       <div class="shell guide-section">
         <h2 id="rights-heading">${html(labels.rights)}</h2>
         <p class="rights-lead">${html(labels.rightsLead)}</p>
-        <p class="guide-links">${link(rights.rightsUrl, labels.treaty)} ${link('#timeline', labels.seeRights)}</p>
+        <p class="guide-links">${link(rights.rightsUrl, labels.treaty)}</p>
+        ${rightsLinks}
         ${statList}
       </div>
     </section>
@@ -136,7 +176,8 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
       <ol class="policy-timeline">
         ${timeline}
       </ol>
-    </section>`
+    </section>
+    ${evidenceSections}`
   const situationSection = `<section class="guide-section shell" id="situation" tabindex="-1" aria-labelledby="situation-heading">
       <h2 id="situation-heading">${html(labels.situation)}</h2>
       <p class="guide-intro">${html(labels.situationLead)}</p>
@@ -145,7 +186,7 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
       </ul>
     </section>`
   return {
-    home: statList,
+    home: `${statList}\n      ${rightsLinks}`,
     safety: `${actions.safety}\n    ${actions.asylum}`,
     rights: rightsSection,
     situation: situationSection,
