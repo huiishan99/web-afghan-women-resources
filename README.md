@@ -25,12 +25,13 @@ The Taliban have forced Afghan girls out of secondary school and women out of mo
 
 | Start here | Direct links to |
 | --- | --- |
-| [Get help · 寻求帮助](https://huiishan99.github.io/web-afghan-women-resources/resources/#help) | Humanitarian hotlines, refugee information, and protection support |
+| [Hotlines & aid · 热线与援助](https://huiishan99.github.io/web-afghan-women-resources/resources/#help) | Humanitarian hotlines, refugee information, and protection support |
+| [Courses & learning · 课程与学习资料](https://huiishan99.github.io/web-afghan-women-resources/resources/#learn) | Free courses, videos, and digital libraries |
 | [Donate · 捐款](https://huiishan99.github.io/web-afghan-women-resources/resources/#donate) | Official giving pages and where the funds are intended to go |
 | [Volunteer · 志愿服务](https://huiishan99.github.io/web-afghan-women-resources/resources/#volunteer) | Remote teaching, translation, and local community roles |
-| [Education · 教育资源](https://huiishan99.github.io/web-afghan-women-resources/resources/#learn) | Free courses, videos, and digital libraries |
-| [News · 新闻](https://huiishan99.github.io/web-afghan-women-resources/resources/#news) | Reporting by Afghan-led newsrooms |
-| [Information · 信息渠道](https://huiishan99.github.io/web-afghan-women-resources/resources/#information) | Radio, research, and advocacy materials |
+| [Advocacy · 权益倡议](https://huiishan99.github.io/web-afghan-women-resources/resources/#advocacy) | Resources for defending the right to education |
+| [Afghan news · 新闻报道](https://huiishan99.github.io/web-afghan-women-resources/resources/#news) | Reporting by Afghan-led newsrooms |
+| [Radio & data · 广播与数据](https://huiishan99.github.io/web-afghan-women-resources/resources/#information) | Broadcasts and national data |
 | [Books · 书单](https://huiishan99.github.io/web-afghan-women-resources/books/) | Diaries, memoirs, short stories and poetry by Afghan women |
 | [Follow the situation · 追踪现状](https://huiishan99.github.io/web-afghan-women-resources/situation/) | UN monitoring, research reports and Afghan women-led journalism |
 

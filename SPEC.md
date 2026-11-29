@@ -6,6 +6,8 @@ Help Afghan women and girls find relevant services for their location and give s
 
 The directory does not collect payments, volunteer applications, reports of abuse, or personal details. It provides referrals and context. It does not offer emergency response, legal advice, or guarantees of eligibility, funding, safety, availability, or access from a specific country.
 
+The homepage distinguishes readers seeking help, people offering help, and readers looking for evidence. Each path names the destination and what readers will find there. The directory groups its categories under the same three purposes. One set of category links controls the displayed resources and result count when scripting is enabled and works as section jumps without scripting. Direct links to categories and individual resources remain usable. Cards lead with the service scope, purpose, and destination link, with media and provenance below.
+
 ## Architecture decision
 
 Generate complete static HTML pages from the versioned catalog in `data/`. English starts at the root, with Simplified Chinese at `/zh/`, Dari at `/dari/`, and Pashto at `/pashto/`. Each locale has the same page structure, direct URLs and equivalent navigation. Language switches open the same section in the new language. Dari and Pashto render right to left. Publish only `docs/` from GitHub Pages. Keep output portable through relative URLs and a zero-dependency Node build. Build-time validation rejects invalid entries and missing translations. `--check` detects stale generated HTML. A small same-origin browser script progressively enhances the directory. Legacy links to homepage anchors lead to their new destinations, with explicit destination links available without scripting.
@@ -22,7 +24,7 @@ The check date indicates a review of the linked official page and listing detail
 
 ## Invariants and risks
 
-- The application loads its own static files. Visitor searches, filter choices, and eligibility information are neither stored nor sent. Hosting requests and site visits can still leave traces outside application control. External links suppress referrers and providers set their own privacy practices.
+- The application loads its own static files. The selected public category can appear as a URL fragment for bookmarks and browser history. The application sends no category selections, search terms, or eligibility information and uses no browser storage for them. Hosting requests and site visits can still leave traces outside application control. External links suppress referrers and providers set their own privacy practices.
 - No links to private groups, personal contact details, unverified payment handles, or unpublished sites. Use public official information and application or donation pages. Avoid exposing learners, service recipients, or rooms and locations they use.
 - Recheck time-sensitive opportunities before making claims about availability. Remove a listing where the destination changes ownership, where published guidance contradicts the listing, or where the directory would expose someone to harm.
 - Use rights language anchored in documented policies and treaties. Distinguish warrants from convictions and dated indicators from real-time counts. Never tag a person in a photo with an unverified experience.

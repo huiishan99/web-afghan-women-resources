@@ -4,7 +4,13 @@
   const reset = document.querySelector('[data-reset]')
   const empty = document.querySelector('[data-empty]')
   const status = document.querySelector('[role="status"]')
-  const filter = document.querySelector('#category-filter')
+  const allFragment = '#directory'
+  const categoryLinks = [...document.querySelectorAll('[data-category-link]')]
+  const categoryFragments = new Set(categoryLinks.map(link => link.hash))
+  const languageLinks = [...document.querySelectorAll('.language-switch a')].map(link => ({
+    link,
+    href: link.getAttribute('href'),
+  }))
   const formatCount = new Intl.NumberFormat(document.documentElement.lang)
   const groups = [...document.querySelectorAll('[data-category]')].map(section => ({
     section,
@@ -14,9 +20,10 @@
     })),
   }))
   const total = groups.reduce((sum, group) => sum + group.cards.length, 0)
+  let activeFragment = allFragment
+  let currentFragment
 
   for (const element of document.querySelectorAll('[data-controls]')) element.hidden = false
-  filter.addEventListener('change', update)
   search.addEventListener('input', update)
   clear.addEventListener('click', () => {
     search.value = ''
@@ -24,17 +31,41 @@
     search.focus()
   })
   reset.addEventListener('click', () => {
-    resetFilters()
+    selectCategory(categoryLinks.length ? allFragment : location.hash)
     search.focus()
   })
-  for (const link of document.querySelectorAll('[data-category-jump]')) {
-    link.addEventListener('click', resetFilters)
+  for (const link of categoryLinks) {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+      event.preventDefault()
+      selectCategory(link.hash)
+    })
   }
-  update()
+  window.addEventListener('popstate', syncLocation)
+  window.addEventListener('hashchange', syncLocation)
+  syncLocation()
 
-  function resetFilters() {
+  function selectCategory(fragment) {
+    if (fragment !== location.hash) history.pushState(null, '', fragment)
+    resetSearch()
+  }
+
+  function syncLocation() {
+    if (currentFragment !== location.hash) resetSearch()
+  }
+
+  function resetSearch() {
     search.value = ''
-    filter.value = 'all'
+    currentFragment = location.hash
+    activeFragment = categoryFragments.has(currentFragment) ? currentFragment : allFragment
+    for (const link of categoryLinks) {
+      if (link.hash === activeFragment) link.setAttribute('aria-current', 'true')
+      else link.removeAttribute('aria-current')
+    }
+    const resource = currentFragment.startsWith('#resource-') &&
+      document.getElementById(currentFragment.slice(1))?.matches('[data-search]')
+    const languageFragment = categoryFragments.has(currentFragment) || resource ? currentFragment : ''
+    for (const { link, href } of languageLinks) link.setAttribute('href', href + languageFragment)
     update()
   }
 
@@ -42,7 +73,7 @@
     const terms = normalize(search.value).split(/\s+/).filter(Boolean)
     let visible = 0
     for (const { section, cards } of groups) {
-      const categoryMatches = filter.value === 'all' || filter.value === section.dataset.category
+      const categoryMatches = activeFragment === allFragment || activeFragment === `#${section.id}`
       let sectionMatches = false
       for (const { element, text } of cards) {
         const matches = categoryMatches && terms.every(term => text.includes(term))
