@@ -1,0 +1,212 @@
+/* Programme listings */
+.catalogue-projects {
+  display: grid;
+  grid-template-columns: minmax(11rem, 13.5rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.6rem clamp(2rem, 5vw, 5rem);
+  padding-block: 1.75rem clamp(2rem, 6vw, 5rem);
+}
+.project-index { min-inline-size: 0; }
+.project-index nav > p, .category-picker > summary {
+  font-size: .92rem;
+  font-weight: 720;
+}
+.project-index nav > p { margin-block-end: .6rem; }
+.project-index nav > a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem;
+  min-block-size: 2.75rem;
+  padding-block: .55rem;
+  border-block-start: 1px solid var(--rule);
+  color: var(--ink);
+  font-size: .94rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.project-index nav > a:hover span { text-decoration: underline; }
+.project-index nav bdi { color: var(--muted); font-variant-numeric: tabular-nums; }
+.project-privacy {
+  margin-block-start: 1rem;
+  padding-inline-start: .75rem;
+  border-inline-start: 2px solid var(--strong-rule);
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.52;
+}
+.project-sections, .project-description, .project-enrolment { min-inline-size: 0; }
+.catalogue-projects .project-group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.catalogue-projects .project-group + .project-group { margin-block-start: clamp(2.8rem, 6vw, 5rem); }
+.project-group > h2 {
+  max-inline-size: none;
+  margin-block-end: .65rem;
+  font-size: clamp(1.45rem, 2.45vw, 2.1rem);
+}
+.catalogue-projects .project-grid { display: block; margin: 0; }
+.project-group .project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: .65rem clamp(1.2rem, 3vw, 2.8rem);
+  padding-block: clamp(1.1rem, 2.8vw, 2rem);
+  border-block-start: 1px solid var(--rule);
+}
+.project-group .project-card:first-child { border-color: var(--strong-rule); }
+.project-group .project-card:target { border-color: var(--rust); }
+.project-description h3 { font-size: clamp(1.2rem, 1.7vw, 1.45rem); }
+.project-description > p { margin-block-start: .45rem; }
+.project-eligibility, .project-terms, .project-paperwork dl { margin: 0; }
+.project-card dd { margin: 0; overflow-wrap: anywhere; }
+.project-card dt {
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 680;
+}
+.project-eligibility, .project-paperwork dl { margin-block-start: .55rem; }
+.project-terms > div + div { margin-block-start: .55rem; }
+.project-paperwork { margin-block-start: .45rem; }
+.project-paperwork summary {
+  min-block-size: 2.55rem;
+  padding-block: .55rem;
+  color: var(--rust-dark);
+  cursor: pointer;
+  font-weight: 660;
+  line-height: 1.45;
+}
+.project-paperwork summary:hover { text-decoration: underline; }
+.project-paperwork[open] { padding-block-end: .45rem; }
+.project-enrolment .project-actions { margin-block-start: .75rem; }
+.project-enrolment .guide-source-checked { margin-block-start: .42rem; }
+#projects-watch .project-action {
+  padding-inline: 0;
+  background: transparent;
+  color: var(--rust-dark);
+  text-decoration: underline;
+}
+
+/* Search and category navigation share one set of public fragment links. */
+.directory-layout {
+  grid-template-areas: "picker tools" "picker entries";
+  align-items: start;
+  row-gap: .85rem;
+}
+.directory-books { grid-template-areas: "tools" "entries"; }
+.directory-tools { grid-area: tools; align-self: start; padding-block-end: .8rem; }
+.directory-tools .search { inline-size: min(100%, 33rem); }
+.directory-results { grid-area: entries; }
+.category-picker { grid-area: picker; min-inline-size: 0; }
+.category-picker > summary {
+  min-block-size: 2.75rem;
+  padding: .65rem .7rem;
+  border-block: 1px solid var(--strong-rule);
+  line-height: 1.4;
+  cursor: pointer;
+}
+.category-picker > summary:hover { background: var(--wash); }
+[data-selected-category]:not(:empty)::before { content: " · "; }
+[data-selected-category] { color: var(--rust-dark); }
+.category-picker .category-links { position: static; display: block; }
+.category-links a { text-decoration: none; }
+.category-links a:hover { text-decoration: underline; }
+.directory .category { margin-block-start: 0; }
+.directory .category:not([hidden]) ~ .category { margin-block-start: clamp(2.4rem, 5vw, 4rem); }
+.directory .category[hidden] + .category:not([hidden]) { margin-block-start: 0; }
+.directory .card-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.directory .card {
+  min-inline-size: 0;
+  padding-block: clamp(1.1rem, 2.6vw, 1.7rem);
+  border-block-start: 1px solid var(--rule);
+}
+.directory .card.with-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 24%);
+  align-items: start;
+  column-gap: 1.5rem;
+}
+.directory .card-body { min-inline-size: 0; padding: 0; }
+.directory .card :is(h2,h3) {
+  margin: 0;
+  font-size: clamp(1.2rem, 1.8vw, 1.58rem);
+  line-height: 1.28;
+  text-wrap: pretty;
+}
+.directory .card-scope { margin-block-start: .22rem; color: var(--muted); font-weight: 550; }
+.directory .card-summary { max-inline-size: 68ch; margin-block-start: .4rem; }
+.resource-destinations, .book-editions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .05rem .95rem;
+}
+.directory .card-action, .directory .book-editions a {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .6rem;
+  min-block-size: 2.65rem;
+  margin: 0;
+  padding: .55rem 0;
+  border: 0;
+  background: transparent;
+  font-size: .94rem;
+}
+.directory .card-action span, .directory .book-editions a { text-decoration: underline; }
+.directory .card-action small { overflow-wrap: anywhere; }
+.directory .book-editions { margin: 0; }
+.directory .card-preview { margin: 0; }
+.directory .card-preview img { block-size: auto; max-block-size: 8.5rem; }
+.directory .card-preview-logo img { block-size: 5rem; }
+.directory .card-preview figcaption { padding: .28rem .4rem; font-size: .75rem; }
+.directory .card-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .75rem;
+  border: 0;
+  padding: .15rem 0 0;
+}
+.directory .card-meta { display: flex; flex-wrap: wrap; gap: .1rem .8rem; font-size: .8125rem; }
+.directory-books .card-body {
+  display: grid;
+  grid-template-columns: minmax(12rem, .9fr) minmax(0, 1.4fr);
+  grid-template-areas: "title blurb" "scope blurb" "destinations destinations";
+  align-items: start;
+  gap: .2rem clamp(1rem, 5vw, 4rem);
+}
+.directory-books .card-body h2 { grid-area: title; }
+.directory-books .card-body .card-scope { grid-area: scope; margin: 0; }
+.directory-books .card-body .card-summary { grid-area: blurb; margin: 0; }
+.directory-books .resource-destinations { grid-area: destinations; margin-block-start: .25rem; }
+.directory-books .with-preview .card-body { display: block; }
+
+@media (min-width: 52.01rem) and (min-height: 37rem) {
+  .category-picker, .project-index { position: sticky; inset-block-start: 1rem; }
+  .category-picker { max-block-size: calc(100vh - 2rem); overflow-y: auto; }
+}
+@media (max-width: 52rem) {
+  .catalogue-projects { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-block-start: 1.1rem; }
+  .project-index nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
+  .project-index nav > p { grid-column: 1 / -1; margin-block-end: .3rem; }
+  .project-privacy { max-inline-size: 65ch; margin-block-start: .6rem; }
+  .directory-layout { grid-template-areas: "tools" "picker" "entries"; }
+  .directory-books { grid-template-areas: "tools" "entries"; }
+  .category-picker .category-link-group + .category-link-group { border-inline-start: 0; }
+  .category-picker > summary { background: var(--surface); }
+}
+@media (max-width: 40rem) {
+  .project-group .project-card { grid-template-columns: minmax(0, 1fr); }
+  .project-card dt { display: inline; margin-inline-end: .45rem; }
+  .project-card dd { display: inline; }
+  .project-terms > div + div { margin-block-start: .3rem; }
+  .project-enrolment .project-actions { margin-block-start: .6rem; }
+  .directory .card.with-preview { grid-template-columns: minmax(0, 1fr); }
+  .directory .card-preview { max-inline-size: 14rem; margin-block: .15rem .5rem; }
+  .directory-books .card-body { display: flex; flex-direction: column; }
+  .directory-books .card-body .card-summary { margin-block-start: .22rem; }
+  .directory-books .resource-destinations { margin-block: .12rem; }
+}

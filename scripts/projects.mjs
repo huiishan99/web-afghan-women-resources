@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises'
 const groups = ['apply', 'learn', 'help', 'watch']
 const details = ['eligibility', 'materials', 'cost', 'timing']
 const fields = ['title', 'summary', ...details, 'action']
-const labelFields = [...groups, ...details, 'navigation', 'checked', 'source', 'privacy']
+const labelFields = [...groups, ...details, 'navigation', 'checked', 'source', 'privacy', 'details']
 
 export async function loadProjects(locales) {
   const [entries, labels] = await Promise.all(['projects', 'project-labels'].map(async file =>
@@ -51,6 +51,7 @@ export async function loadProjects(locales) {
 export function renderProjects(projects, locale, language, html) {
   const labels = projects.labels[locale]
   const formatDate = new Intl.DateTimeFormat(language, { dateStyle: 'medium', timeZone: 'UTC', calendar: 'gregory' })
+  const number = new Intl.NumberFormat(language)
   const sections = groups.map(id => [id, projects.entries.filter(entry => entry.status === id)]).filter(([, entries]) => entries.length)
   const external = (href, label, className) =>
     `<a${className ? ` class="${className}"` : ''} href="${html(href)}" rel="noreferrer">${html(label)}</a>`
@@ -61,25 +62,45 @@ export function renderProjects(projects, locale, language, html) {
     const href = entry.localizedUrls?.[locale] ?? entry.href
     const source = href === entry.source ? '' : ` · ${external(entry.source, labels.source)}`
     return `<article class="project-card" id="${id}" aria-labelledby="${id}-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="${id}-title">${html(copy.title)}</h3>
-          <p>${html(copy.summary)}</p>
-          <dl class="project-details">
-            ${details.map(key => `<div><dt>${html(labels[key])}</dt><dd>${html(copy[key])}</dd></div>`).join('\n            ')}
+          ${entry.status === 'help' ? `<p>${html(copy.summary)}</p>` : ''}
+          <dl class="project-eligibility">
+            <dt>${html(labels.eligibility)}</dt>
+            <dd>${html(copy.eligibility)}</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>${html(entry.status === 'help' ? labels.materials : labels.details)}</summary>
+            ${entry.status === 'help' ? '' : `<p>${html(copy.summary)}</p>`}
+            <dl><dt>${html(labels.materials)}</dt><dd>${html(copy.materials)}</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
+            ${['cost', 'timing'].map(key => `<div><dt>${html(labels[key])}</dt><dd>${html(copy[key])}</dd></div>`).join('\n            ')}
           </dl>
           <div class="project-actions">
             ${external(href, copy.action, 'project-action')}${links ? `\n            <div class="guide-card-links">\n              ${links}\n            </div>` : ''}
           </div>
           <p class="guide-source-checked">${html(labels.checked)} · <time datetime="${entry.checked}">${html(formatDate.format(new Date(entry.checked)))}</time>${source}</p>
-        </article>`
+        </div>
+      </article>`
   }
-  return `<div class="shell project-index">
-      <nav class="guide-nav" aria-label="${html(labels.navigation)}">${sections.map(([id]) => `<a href="#projects-${id}">${html(labels[id])}</a>`).join(' ')}</nav>
-      <p class="guide-advice">${html(labels.privacy)}</p>
+  return `<div class="shell catalogue-projects">
+    <div class="project-index">
+      <nav aria-labelledby="project-navigation">
+        <p id="project-navigation">${html(labels.navigation)}</p>
+        ${sections.map(([id, entries]) => `<a href="#projects-${id}"><span>${html(labels[id])}</span><bdi>${number.format(entries.length)}</bdi></a>`).join('\n        ')}
+      </nav>
+      <p class="project-privacy">${html(labels.privacy)}</p>
     </div>
-    ${sections.map(([id, entries]) => `<section class="shell guide-section" id="projects-${id}" aria-labelledby="projects-${id}-title" tabindex="-1">
+    <div class="project-sections">
+    ${sections.map(([id, entries]) => `<section class="guide-section project-group" id="projects-${id}" aria-labelledby="projects-${id}-title" tabindex="-1">
       <h2 id="projects-${id}-title">${html(labels[id])}</h2>
       <div class="project-grid">
         ${entries.map(renderEntry).join('\n        ')}
       </div>
-    </section>`).join('\n    ')}`
+    </section>`).join('\n    ')}
+    </div>
+  </div>`
 }

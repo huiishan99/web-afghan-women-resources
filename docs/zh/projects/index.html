@@ -6,13 +6,13 @@
   <meta name="description" content="如果你现在在阿富汗，可以在这里查上学、职业培训、奖学金和求助项目。每项写明谁能参加、需要什么材料、何时受理，以及去哪里申请。">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
-  <meta name="theme-color" content="#f7f6f2">
+  <meta name="theme-color" content="#fbfaf7">
   <title>可申请项目 · 阿富汗女性资源指南</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="可申请项目 · 阿富汗女性资源指南">
   <meta property="og:description" content="如果你现在在阿富汗，可以在这里查上学、职业培训、奖学金和求助项目。每项写明谁能参加、需要什么材料、何时受理，以及去哪里申请。">
   <meta property="og:url" content="https://huiishan99.github.io/web-afghan-women-resources/zh/projects/">
-  <meta property="og:image" content="https://huiishan99.github.io/web-afghan-women-resources/assets/site-preview.jpg?v=9295c1977e76">
+  <meta property="og:image" content="https://huiishan99.github.io/web-afghan-women-resources/assets/site-preview.jpg?v=24fe42831c54">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="Afghan Women Resource Guide with sourced data on rights violations">
@@ -24,7 +24,9 @@
   <link rel="alternate" hreflang="ps" href="https://huiishan99.github.io/web-afghan-women-resources/pashto/projects/">
   <link rel="alternate" hreflang="x-default" href="https://huiishan99.github.io/web-afghan-women-resources/projects/">
   <link rel="icon" type="image/png" href="../../assets/icon.png">
-  <link rel="stylesheet" href="../../assets/style.css?v=9295c1977e76">
+  <link rel="stylesheet" href="../../assets/style.css?v=64c5afb2c8fb">
+  <link rel="stylesheet" href="../../assets/catalog.css?v=191a0436f486">
+  <script src="../../assets/menu.js?v=fa1017f671ff" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至正文</a>
@@ -33,44 +35,70 @@
       <a class="brand" href="../">
         <span class="brand-text"><strong>阿富汗女性</strong><small>资源指南</small></span>
       </a>
-      <nav class="language-switch" aria-label="网站语言">
-        <a href="../../projects/" lang="en" hreflang="en">English</a>
+      <nav class="site-navigation" aria-label="网站导航">
+        <div class="primary-links"><a href="../projects/" aria-current="page">可申请项目</a>
+        <a href="../safety/">求助与庇护</a>
+        <a href="../support/">捐款与志愿</a>
+        <a href="../situation/">现状与报道</a></div>
+        <details class="header-menu" name="masthead">
+          <summary><span class="wide-only">更多栏目</span><span class="compact-only">菜单</span></summary>
+          <div class="menu-links"><a href="../">首页</a>
+            <a href="../safety/" class="compact-only">求助与庇护</a>
+            <a href="../projects/" class="compact-only" aria-current="page">可申请项目</a>
+            <a href="../support/" class="compact-only">捐款与志愿</a>
+            <a href="../situation/" class="compact-only">现状与报道</a>
+            <a href="../rights/">人权时间线</a>
+            <a href="../books/">书单</a>
+            <a href="../resources/">全部资源</a></div>
+        </details>
+      </nav>
+      <details class="language-menu" name="masthead">
+        <summary aria-label="网站语言 · 简体中文"><span lang="zh-Hans">简体中文</span></summary>
+        <nav class="language-switch menu-links" aria-label="网站语言">
+          <a href="../../projects/" lang="en" hreflang="en">English</a>
         <a href="../../zh/projects/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
         <a href="../../dari/projects/" lang="fa-AF" hreflang="fa-AF">دری</a>
         <a href="../../pashto/projects/" lang="ps" hreflang="ps">پښتو</a>
-      </nav>
+        </nav>
+      </details>
     </div>
-    <nav class="site-navigation" aria-label="网站导航">
-      <div class="shell">
-        <a href="../">首页</a>
-        <a href="../safety/">求助与庇护</a>
-        <a href="../projects/" aria-current="page">可申请项目</a>
-        <a href="../support/">捐款与志愿</a>
-        <a href="../situation/">现状与报道</a>
-        <a href="../rights/">人权时间线</a>
-        <a href="../books/">书单</a>
-        <a href="../resources/">全部资源</a>
-      </div>
-    </nav>
   </header>
   <main id="main-content" tabindex="-1">
     <header class="shell page-intro" id="projects">
       <h1>可申请项目</h1>
       <p>如果你现在在阿富汗，可以在这里查上学、职业培训、奖学金和求助项目。每项写明谁能参加、需要什么材料、何时受理，以及去哪里申请。</p>
     </header>
-    <div class="shell project-index">
-      <nav class="guide-nav" aria-label="按受理状态查看项目"><a href="#projects-apply">有申请入口</a> <a href="#projects-learn">现在可以开始学</a> <a href="#projects-help">直接联系求助</a> <a href="#projects-watch">已截止或等待新一轮</a></nav>
-      <p class="guide-advice">提交个人信息前，先核对表单由谁发布。如果上传证件可能危及你的安全，先向项目方询问替代材料。</p>
+    <div class="shell catalogue-projects">
+    <div class="project-index">
+      <nav aria-labelledby="project-navigation">
+        <p id="project-navigation">按受理状态查看项目</p>
+        <a href="#projects-apply"><span>有申请入口</span><bdi>6</bdi></a>
+        <a href="#projects-learn"><span>现在可以开始学</span><bdi>4</bdi></a>
+        <a href="#projects-help"><span>直接联系求助</span><bdi>3</bdi></a>
+        <a href="#projects-watch"><span>已截止或等待新一轮</span><bdi>7</bdi></a>
+      </nav>
+      <p class="project-privacy">提交个人信息前，先核对表单由谁发布。如果上传证件可能危及你的安全，先向项目方询问替代材料。</p>
     </div>
-    <section class="shell guide-section" id="projects-apply" aria-labelledby="projects-apply-title" tabindex="-1">
+    <div class="project-sections">
+    <section class="guide-section project-group" id="projects-apply" aria-labelledby="projects-apply-title" tabindex="-1">
       <h2 id="projects-apply-title">有申请入口</h2>
       <div class="project-grid">
         <article class="project-card" id="project-learn-afghan-secondary" aria-labelledby="project-learn-afghan-secondary-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-learn-afghan-secondary-title">LEARN Afghan · 7 至 12 年级入学申请</h3>
-          <p>申请达里语或普什图语免费中学课程。学校审核后通知结果，录取后分配年级与班级。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>适合希望继续读 7 至 12 年级的阿富汗女孩。先选年级和授课语言，系统才会显示目前受理的学校。</dd></div>
-            <div><dt>要准备什么</dt><dd>必填姓名、邮箱、年级、授课语言、学校和密码。电话、出生日期、过往学业和监护人信息为选填。当前表单未列出上传证件的栏目。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>适合希望继续读 7 至 12 年级的阿富汗女孩。先选年级和授课语言，系统才会显示目前受理的学校。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>申请达里语或普什图语免费中学课程。学校审核后通知结果，录取后分配年级与班级。</p>
+            <dl><dt>要准备什么</dt><dd>必填姓名、邮箱、年级、授课语言、学校和密码。电话、出生日期、过往学业和监护人信息为选填。当前表单未列出上传证件的栏目。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免费。</dd></div>
             <div><dt>受理时间</dt><dd>公开申请表可打开，未公布固定截止日。以表中可选学校为准。</dd></div>
           </dl>
@@ -81,13 +109,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://courses.learnafghan.org/admissions" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-herat-online-school" aria-labelledby="project-herat-online-school-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-herat-online-school-title">赫拉特在线学校 · 免费波斯语课程</h3>
-          <p>Afghanistan Education Action 提供数学、语言、艺术等线上课程。先看校规，再填写达里语学生表。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向无法接受正规教育的阿富汗学生，尤其是女孩和年轻女性。未满 18 岁须确认父母、监护人或负责照顾的人知晓报名及身份核验。公开表未列出具体年龄或年级限制。</dd></div>
-            <div><dt>要准备什么</dt><dd>填写实名、化名、父母姓名、出生及现居信息、邮箱、电话、Telegram 账号和负责人的联系方式。表内 Tazkira 号码选填。随后使用 Didit 核验身份证件及自拍，可用 Tazkira 或护照；无法使用该方式时，可向学校咨询替代核验。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向无法接受正规教育的阿富汗学生，尤其是女孩和年轻女性。未满 18 岁须确认父母、监护人或负责照顾的人知晓报名及身份核验。公开表未列出具体年龄或年级限制。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>Afghanistan Education Action 提供数学、语言、艺术等线上课程。先看校规，再填写达里语学生表。</p>
+            <dl><dt>要准备什么</dt><dd>填写实名、化名、父母姓名、出生及现居信息、邮箱、电话、Telegram 账号和负责人的联系方式。表内 Tazkira 号码选填。随后使用 Didit 核验身份证件及自拍，可用 Tazkira 或护照；无法使用该方式时，可向学校咨询替代核验。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免费。</dd></div>
             <div><dt>受理时间</dt><dd>机构表示每天接收新生，公开表未设截止日。</dd></div>
           </dl>
@@ -98,13 +137,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://www.afghanistaneducationaction.org/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-zan-times-journalism-fellowship" aria-labelledby="project-zan-times-journalism-fellowship-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-zan-times-journalism-fellowship-title">Zan Times · 2027 年带津贴新闻研修</h3>
-          <p>招收 12 人，提供十个月的线上新闻训练、编辑会议和导师辅导。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>居住在阿富汗的女性或女孩。须能读写、使用电脑和互联网、参加在线会议、进行团队合作，并熟练使用达里语或普什图语。优先考虑有新闻经验、或居住在女性记者无法工作的地区的申请者。公告未列最低年龄。</dd></div>
-            <div><dt>要准备什么</dt><dd>表单要求姓名、年龄、电邮、WhatsApp 号码、所在省份和教育程度，以及原创书面练习、两项报道构想和可投入时间。作品样本可选。申请答案须由本人独立完成。表单未列护照上传项。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>居住在阿富汗的女性或女孩。须能读写、使用电脑和互联网、参加在线会议、进行团队合作，并熟练使用达里语或普什图语。优先考虑有新闻经验、或居住在女性记者无法工作的地区的申请者。公告未列最低年龄。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>招收 12 人，提供十个月的线上新闻训练、编辑会议和导师辅导。</p>
+            <dl><dt>要准备什么</dt><dd>表单要求姓名、年龄、电邮、WhatsApp 号码、所在省份和教育程度，以及原创书面练习、两项报道构想和可投入时间。作品样本可选。申请答案须由本人独立完成。表单未列护照上传项。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>入选者每月获 250 美元津贴。公告未列报名费。</dd></div>
             <div><dt>受理时间</dt><dd>2026 年 12 月 15 日截止，2027 年 2 月开始。</dd></div>
           </dl>
@@ -116,13 +166,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-afso-academic-bridge" aria-labelledby="project-afso-academic-bridge-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-afso-academic-bridge-title">AFSO · 在线大学预备课程</h3>
-          <p>为留在阿富汗境内的女性提供大学预备课程、英语课和导师辅导。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>居住在阿富汗的女性，完成 12 年级或同等课程，英语达到 A2，且有能上网的设备。持替代教育项目证书，可先向招生团队确认。</dd></div>
-            <div><dt>要准备什么</dt><dd>准备清晰的阿富汗国民身份证（Tazkira）或国家身份证件，以及 12 年级结业证书或文凭的电子版。其他学业记录可选。表单需要登录 Google。如有疑问，请联系 transitions@afsousa.org。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>居住在阿富汗的女性，完成 12 年级或同等课程，英语达到 A2，且有能上网的设备。持替代教育项目证书，可先向招生团队确认。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>为留在阿富汗境内的女性提供大学预备课程、英语课和导师辅导。</p>
+            <dl><dt>要准备什么</dt><dd>准备清晰的阿富汗国民身份证（Tazkira）或国家身份证件，以及 12 年级结业证书或文凭的电子版。其他学业记录可选。表单需要登录 Google。如有疑问，请联系 transitions@afsousa.org。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免学费。</dd></div>
             <div><dt>受理时间</dt><dd>滚动收件，有名额时按申请顺序审理。项目未承诺回复日期。</dd></div>
           </dl>
@@ -133,13 +194,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-osce-human-rights-ma" aria-labelledby="project-osce-human-rights-ma-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-osce-human-rights-ma-title">欧安组织学院 · 人权与可持续发展硕士</h3>
-          <p>为有本科背景的人开设的 18 个月硕士项目。第一年在比什凯克，后续到合作院校继续学习。入围者须现场参加笔试。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>接受阿富汗公民。要求相关专业本科（240 欧洲学分或同等学历）、专家文凭或本科末年在读，具备高级英语及相关工作或研究兴趣。</dd></div>
-            <div><dt>要准备什么</dt><dd>用个人邮箱注册。准备学业记录、个人陈述和推荐信。如有学术类雅思 6.5 分或托福网考 90 分的成绩可提交。无成绩的入围者须参加学院英语考试。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>接受阿富汗公民。要求相关专业本科（240 欧洲学分或同等学历）、专家文凭或本科末年在读，具备高级英语及相关工作或研究兴趣。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>为有本科背景的人开设的 18 个月硕士项目。第一年在比什凯克，后续到合作院校继续学习。入围者须现场参加笔试。</p>
+            <dl><dt>要准备什么</dt><dd>用个人邮箱注册。准备学业记录、个人陈述和推荐信。如有学术类雅思 6.5 分或托福网考 90 分的成绩可提交。无成绩的入围者须参加学院英语考试。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免学费。录取者每月获 450 欧元资助，符合条件者有基本医疗保险和按校规提供的经济舱往返交通。申请人的赴考交通和住宿自理。</dd></div>
             <div><dt>受理时间</dt><dd>2027 年 1 月 31 日比什凯克时间 23:00 截止。入围者在 2027 年 3 至 4 月参加考试。</dd></div>
           </dl>
@@ -151,13 +223,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://osce-academy.net/admission-2/apply-to-ma-in-human-rights-and-sustainability-mahrs/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-auw-undergraduate-sponsored" aria-labelledby="project-auw-undergraduate-sponsored-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-auw-undergraduate-sponsored-title">亚洲女子大学 · 自费或第三方资助入学</h3>
-          <p>在孟加拉国吉大港线下就读本科或预科。招生门户仍接受可以自费或已获得第三方资助的阿富汗申请者，并可加快审理。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>通常要求女性申请者完成 12 年教育，且符合校方列出的 22 岁年龄限制。10、12 年级成绩通常须达到 60% 或同等水平，英语和数学单科也须各达到 60%。</dd></div>
-            <div><dt>要准备什么</dt><dd>准备学业成绩、个人陈述及课外或社区活动信息。入围后参加英语、数学考试及面试。人在阿富汗时，先向招生部门确认考试地点和资助证明要求。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>通常要求女性申请者完成 12 年教育，且符合校方列出的 22 岁年龄限制。10、12 年级成绩通常须达到 60% 或同等水平，英语和数学单科也须各达到 60%。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>在孟加拉国吉大港线下就读本科或预科。招生门户仍接受可以自费或已获得第三方资助的阿富汗申请者，并可加快审理。</p>
+            <dl><dt>要准备什么</dt><dd>准备学业成绩、个人陈述及课外或社区活动信息。入围后参加英语、数学考试及面试。人在阿富汗时，先向招生部门确认考试地点和资助证明要求。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>招生部门公告称目前没有提供给阿富汗申请者的校方奖学金。申请前先核对学费及第三方资助范围。</dd></div>
             <div><dt>受理时间</dt><dd>门户接受符合资金条件的申请。公告未列出阿富汗申请者本轮截止日期。</dd></div>
           </dl>
@@ -169,18 +252,29 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
       </div>
     </section>
-    <section class="shell guide-section" id="projects-learn" aria-labelledby="projects-learn-title" tabindex="-1">
+    <section class="guide-section project-group" id="projects-learn" aria-labelledby="projects-learn-title" tabindex="-1">
       <h2 id="projects-learn-title">现在可以开始学</h2>
       <div class="project-grid">
         <article class="project-card" id="project-solax-secondary" aria-labelledby="project-solax-secondary-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-solax-secondary-title">SOLAx · 用手机继续中学课程</h3>
-          <p>给课程机器人发消息，选达里语、普什图语或英语，再从年级课程中选课。可按自己的节奏学习，通过考核后领取课程结业证书。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>阿富汗境内外的阿富汗女孩均可参加。课程面向 7 至 12 年级，官网未公布注册年龄限制。</dd></div>
-            <div><dt>要准备什么</dt><dd>需要智能手机、基础网络，以及 WhatsApp 或 Telegram。SOLAx 会收集姓名和出生日期，公开注册步骤未列出证件上传要求。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>阿富汗境内外的阿富汗女孩均可参加。课程面向 7 至 12 年级，官网未公布注册年龄限制。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>给课程机器人发消息，选达里语、普什图语或英语，再从年级课程中选课。可按自己的节奏学习，通过考核后领取课程结业证书。</p>
+            <dl><dt>要准备什么</dt><dd>需要智能手机、基础网络，以及 WhatsApp 或 Telegram。SOLAx 会收集姓名和出生日期，公开注册步骤未列出证件上传要求。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免费。</dd></div>
             <div><dt>受理时间</dt><dd>注册后即可选课，官网未公布截止日。</dd></div>
           </dl>
@@ -192,13 +286,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://www.solax.org/en/howitworks" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-begum-academy-secondary" aria-labelledby="project-begum-academy-secondary-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-begum-academy-secondary-title">Begum Academy · 免费中学视频课</h3>
-          <p>可以用达里语或普什图语学习阿富汗中学课程。看完本年级课程视频并通过测验和期末考试，可获结业证书。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向学习 7 至 12 年级课程的学生，包括阿富汗境内的女孩。公开注册页未公布年龄上限。</dd></div>
-            <div><dt>要准备什么</dt><dd>网站账户表填写姓名、用户名、邮箱和密码。报名参加考试另需 Tazkira 等身份证件。提交证件前，请查看机构考试及隐私说明。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向学习 7 至 12 年级课程的学生，包括阿富汗境内的女孩。公开注册页未公布年龄上限。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>可以用达里语或普什图语学习阿富汗中学课程。看完本年级课程视频并通过测验和期末考试，可获结业证书。</p>
+            <dl><dt>要准备什么</dt><dd>网站账户表填写姓名、用户名、邮箱和密码。报名参加考试另需 Tazkira 等身份证件。提交证件前，请查看机构考试及隐私说明。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>课程免费，符合条件的结业证书免费。</dd></div>
             <div><dt>受理时间</dt><dd>可直接注册或先浏览课程。考试另有日程，按机构官网公告查看。</dd></div>
           </dl>
@@ -210,13 +315,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://begum-academy.org/en/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-darakht-english-for-beginners" aria-labelledby="project-darakht-english-for-beginners-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-darakht-english-for-beginners-title">Darakht-e Danesh · 零基础英语</h3>
-          <p>加拿大女王大学开设的线上课，学基础会话和语法。项目方预计约六周可学完。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>适合英语初学者。官网未列年龄或居住地限制。</dd></div>
-            <div><dt>要准备什么</dt><dd>用姓名、用户名、密码和邮箱创建 DD Courses 账号。公开登记表未显示证件上传项。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>适合英语初学者。官网未列年龄或居住地限制。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>加拿大女王大学开设的线上课，学基础会话和语法。项目方预计约六周可学完。</p>
+            <dl><dt>要准备什么</dt><dd>用姓名、用户名、密码和邮箱创建 DD Courses 账号。公开登记表未显示证件上传项。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免费，含结课证书。</dd></div>
             <div><dt>受理时间</dt><dd>按自己的进度学习。点击课程页的 Access the Course，登录后选课。</dd></div>
           </dl>
@@ -224,13 +340,24 @@
             <a class="project-action" href="https://darakhtdanesh.org/en/english-for-beginners/" rel="noreferrer">打开零基础英语课程</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://darakhtdanesh.org/en/courses/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-darakht-be-safe-online" aria-labelledby="project-darakht-be-safe-online-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-darakht-be-safe-online-title">Darakht-e Danesh · 上网安全课</h3>
-          <p>学习保护账号和隐私、应对网上骚扰。有达里语、普什图语和英语版。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>使用手机或电脑的人都可以学，包括女性和女孩。课程页未列最低年龄。</dd></div>
-            <div><dt>要准备什么</dt><dd>用姓名、用户名、密码和邮箱创建 DD Courses 账号。请使用可以安全学习的设备。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>使用手机或电脑的人都可以学，包括女性和女孩。课程页未列最低年龄。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>学习保护账号和隐私、应对网上骚扰。有达里语、普什图语和英语版。</p>
+            <dl><dt>要准备什么</dt><dd>用姓名、用户名、密码和邮箱创建 DD Courses 账号。请使用可以安全学习的设备。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>免费。</dd></div>
             <div><dt>受理时间</dt><dd>按自己的进度学习。点击课程页的 Access the Course，登录后选课。</dd></div>
           </dl>
@@ -238,18 +365,29 @@
             <a class="project-action" href="https://darakhtdanesh.org/en/be-safe-online/" rel="noreferrer">打开上网安全课</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://righttolearn.ca/protecting-yourself-from-scams/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
       </div>
     </section>
-    <section class="shell guide-section" id="projects-help" aria-labelledby="projects-help-title" tabindex="-1">
+    <section class="guide-section project-group" id="projects-help" aria-labelledby="projects-help-title" tabindex="-1">
       <h2 id="projects-help-title">直接联系求助</h2>
       <div class="project-grid">
         <article class="project-card" id="project-awaaz-humanitarian-referral" aria-labelledby="project-awaaz-humanitarian-referral-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-awaaz-humanitarian-referral-title">Awaaz 410 · 查询当地援助与转介</h3>
           <p>在阿富汗境内拨 410，可保密咨询当地人道援助与转介。有女性和男性接线员，支持达里语、普什图语、乌尔都语、英语等。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>覆盖阿富汗 34 个省。具体服务资格由提供服务的合作机构评估。</dd></div>
-            <div><dt>要准备什么</dt><dd>首次来电未公布证件清单。可先问转介需要什么，并告知对方以什么方式联系你才安全。</dd></div>
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>覆盖阿富汗 34 个省。具体服务资格由提供服务的合作机构评估。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>要准备什么</summary>
+
+            <dl><dt>要准备什么</dt><dd>首次来电未公布证件清单。可先问转介需要什么，并告知对方以什么方式联系你才安全。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>拨打免费。</dd></div>
             <div><dt>受理时间</dt><dd>每天当地时间 07:00 至 19:00。</dd></div>
           </dl>
@@ -257,13 +395,24 @@
             <a class="project-action" href="https://awaazaf.org/WhoWeAre/AboutUs" rel="noreferrer">查看 410 热线官方说明</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://help.unhcr.org/afghanistan/topics/contact/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-waw-womens-protection" aria-labelledby="project-waw-womens-protection-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-waw-womens-protection-title">WAW · 女性保护与心理社会支持</h3>
           <p>Women for Afghan Women 与联合国难民署合作，透过妇女社区中心提供心理社会支持和转介。可拨 0790691746、0704996168 或 0791990225，先向难民署问当地的保护或辅导渠道，可要求用达里语或普什图语与女性工作人员交谈。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向需要支持的女性和女孩。WAW 列出的妇女保护项目覆盖南部、中部高地、东南、东部、北部及东北。请先确认所在地能使用哪项服务。</dd></div>
-            <div><dt>要准备什么</dt><dd>WAW 未公开此项目的申请表或证件清单。先向保护机构确认需要哪些信息，再决定如何提供。</dd></div>
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向需要支持的女性和女孩。WAW 列出的妇女保护项目覆盖南部、中部高地、东南、东部、北部及东北。请先确认所在地能使用哪项服务。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>要准备什么</summary>
+
+            <dl><dt>要准备什么</dt><dd>WAW 未公开此项目的申请表或证件清单。先向保护机构确认需要哪些信息，再决定如何提供。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>联合国难民署服务免费。</dd></div>
             <div><dt>受理时间</dt><dd>向保护机构查询当天的可用服务。</dd></div>
           </dl>
@@ -271,13 +420,24 @@
             <a class="project-action" href="https://help.unhcr.org/afghanistan/support/help-for-women-children-and-people-with-specific-needs/" rel="noreferrer">查看联合国难民署保护联系方式</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://womenforafghanwomen.org/afghanistan/" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-noor-e-hayat-counselling" aria-labelledby="project-noor-e-hayat-counselling-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-noor-e-hayat-counselling-title">Noor-e-Hayat · 免费线上心理辅导</h3>
           <p>Afghan Women Support 提供线上心理辅导。可选择心理咨询师并预约，项目页列有会讲达里语的咨询师。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向住在阿富汗的阿富汗女性。机构未公布最低年龄。替未成年人预约前，可先确认年龄要求再提供个人信息。</dd></div>
-            <div><dt>要准备什么</dt><dd>项目页未列证件要求。继续前先核对预约日历需要填写的信息。可发电邮给 mentalhealth@afghanwomensupport.ch 咨询。</dd></div>
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向住在阿富汗的阿富汗女性。机构未公布最低年龄。替未成年人预约前，可先确认年龄要求再提供个人信息。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>要准备什么</summary>
+
+            <dl><dt>要准备什么</dt><dd>项目页未列证件要求。继续前先核对预约日历需要填写的信息。可发电邮给 mentalhealth@afghanwomensupport.ch 咨询。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>阿富汗境内的阿富汗女性可免费使用。</dd></div>
             <div><dt>受理时间</dt><dd>按心理咨询师的预约日历选择可用时间。</dd></div>
           </dl>
@@ -285,18 +445,29 @@
             <a class="project-action" href="https://www.afghanwomensupport.ch/projects/mental-health-support" rel="noreferrer">到项目页选择心理咨询师</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
       </div>
     </section>
-    <section class="shell guide-section" id="projects-watch" aria-labelledby="projects-watch-title" tabindex="-1">
+    <section class="guide-section project-group" id="projects-watch" aria-labelledby="projects-watch-title" tabindex="-1">
       <h2 id="projects-watch-title">已截止或等待新一轮</h2>
       <div class="project-grid">
         <article class="project-card" id="project-charmaghz-grade-ten" aria-labelledby="project-charmaghz-grade-ten-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-charmaghz-grade-ten-title">Charmaghz · 10 年级线上班</h3>
-          <p>有教师授课的线上中学课程，完成后由 Charmaghz 发放结业证书。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>上一轮面向 15 至 22 岁、居住在阿富汗或周边国家、已有部分初中教育经历的阿富汗女孩。主要授课语言为达里语。</dd></div>
-            <div><dt>要准备什么</dt><dd>上一轮先填表，入围者参加面试。未满 18 岁的申请者另有成年家属受邀参加面试。下一轮材料要求待公布。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>上一轮面向 15 至 22 岁、居住在阿富汗或周边国家、已有部分初中教育经历的阿富汗女孩。主要授课语言为达里语。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>有教师授课的线上中学课程，完成后由 Charmaghz 发放结业证书。</p>
+            <dl><dt>要准备什么</dt><dd>上一轮先填表，入围者参加面试。未满 18 岁的申请者另有成年家属受邀参加面试。下一轮材料要求待公布。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>上一轮免费，下一轮费用待公布。</dd></div>
             <div><dt>受理时间</dt><dd>上一轮于 2026 年 6 月 5 日截止。尚未核实新的招生日期。</dd></div>
           </dl>
@@ -307,13 +478,24 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://charmaghz.org/faqs" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-afghanistan-digital-school" aria-labelledby="project-afghanistan-digital-school-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-afghanistan-digital-school-title">Afghanistan Digital School · 7 至 12 年级</h3>
-          <p>提供达里语、普什图语和英语授课的线上中学。官网公布的上一轮申请期已经结束。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>上一轮面向 7 至 12 年级的阿富汗女孩，包括仍在阿富汗、流离失所或居住海外的女孩。</dd></div>
-            <div><dt>要准备什么</dt><dd>上一轮表单询问学生和监护人信息、过往学业和上网学习条件。已有的文件可选填上传。提交资料前先确认下一轮要求。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>上一轮面向 7 至 12 年级的阿富汗女孩，包括仍在阿富汗、流离失所或居住海外的女孩。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>提供达里语、普什图语和英语授课的线上中学。官网公布的上一轮申请期已经结束。</p>
+            <dl><dt>要准备什么</dt><dd>上一轮表单询问学生和监护人信息、过往学业和上网学习条件。已有的文件可选填上传。提交资料前先确认下一轮要求。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>尚未核实本轮收费条件。</dd></div>
             <div><dt>受理时间</dt><dd>官网列出的上一轮为 2026 年 6 月 1 日至 7 月 31 日。尚未核实下一轮。</dd></div>
           </dl>
@@ -321,13 +503,24 @@
             <a class="project-action" href="https://afghanistandigitalschool.org/en/contact" rel="noreferrer">向学校询问下一轮招生</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://afghanistandigitalschool.org/en/admissions" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-empowerher-workshops" aria-labelledby="project-empowerher-workshops-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-empowerher-workshops-title">EmpowerHer · 七项线上导师工作坊</h3>
-          <p>七项分别为简历与个人陈述、创意写作与故事表达、领导力与个人发展、网页开发、创意艺术、文化交流与语言学习、沟通与公众演讲。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向住在阿富汗或中东、中亚其他国家的阿富汗女孩，要求中级或高级英语。机构优先考虑 14 岁及以上申请者，未设硬性年龄下限。</dd></div>
-            <div><dt>要准备什么</dt><dd>重开后，通过对应工作坊的表单独立申请。项目年度报告称，原创书面回答是评审重点。请以新一轮该工作坊的表单为准。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向住在阿富汗或中东、中亚其他国家的阿富汗女孩，要求中级或高级英语。机构优先考虑 14 岁及以上申请者，未设硬性年龄下限。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>七项分别为简历与个人陈述、创意写作与故事表达、领导力与个人发展、网页开发、创意艺术、文化交流与语言学习、沟通与公众演讲。</p>
+            <dl><dt>要准备什么</dt><dd>重开后，通过对应工作坊的表单独立申请。项目年度报告称，原创书面回答是评审重点。请以新一轮该工作坊的表单为准。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>工作坊和导师辅导免费。</dd></div>
             <div><dt>受理时间</dt><dd>核对时七份表单均已关闭。下一轮开放日期尚未公布，可发邮件至 info@empowerher-initiative.org 咨询。</dd></div>
           </dl>
@@ -335,13 +528,24 @@
             <a class="project-action" href="https://www.empowerher-initiative.org/mentorship" rel="noreferrer">到工作坊官网查看下一轮招生</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-auaf-online-undergraduate" aria-labelledby="project-auaf-online-undergraduate-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-auaf-online-undergraduate-title">阿富汗美国大学 · 2027 年秋季线上本科</h3>
-          <p>提供线上本科课程。招生页把 2027 年秋季本科表单标为尚未开放。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向有中学学业记录的本科申请者。学业或英语分数要求、替代证明能否使用，可向招生办公室确认。</dd></div>
-            <div><dt>要准备什么</dt><dd>官网列出 AUAF 申请表、阿富汗身份证（Tazkira）和如有的护照、中学成绩单及毕业证、托福网考、雅思、纸笔托福或多邻国英语测试成绩。招生部门可能发邮件要求补充材料。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向有中学学业记录的本科申请者。学业或英语分数要求、替代证明能否使用，可向招生办公室确认。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>提供线上本科课程。招生页把 2027 年秋季本科表单标为尚未开放。</p>
+            <dl><dt>要准备什么</dt><dd>官网列出 AUAF 申请表、阿富汗身份证（Tazkira）和如有的护照、中学成绩单及毕业证、托福网考、雅思、纸笔托福或多邻国英语测试成绩。招生部门可能发邮件要求补充材料。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>提交申请会自动纳入奖学金评估。学费和可能的费用请向招生部门核对。</dd></div>
             <div><dt>受理时间</dt><dd>招生页尚未公布 2027 年秋季本科的可用申请表和截止日期。</dd></div>
           </dl>
@@ -349,13 +553,24 @@
             <a class="project-action" href="https://www.auaf.edu.af/admissions" rel="noreferrer">查看下一轮本科申请公告</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-passage-afghan-program" aria-labelledby="project-passage-afghan-program-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-passage-afghan-program-title">Passage 阿富汗项目 · 赴加拿大高校学习</h3>
-          <p>为入选的阿富汗女性匹配加拿大高校课程及资金。本轮已经关闭。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>面向阿富汗女性。等下一轮官方公告核对居住地、年龄和学业要求。学习许可由加拿大主管部门决定。</dd></div>
-            <div><dt>要准备什么</dt><dd>订阅开招通知只需邮箱。下一轮申请材料清单尚未公布。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>面向阿富汗女性。等下一轮官方公告核对居住地、年龄和学业要求。学习许可由加拿大主管部门决定。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>为入选的阿富汗女性匹配加拿大高校课程及资金。本轮已经关闭。</p>
+            <dl><dt>要准备什么</dt><dd>订阅开招通知只需邮箱。下一轮申请材料清单尚未公布。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>项目为入选者对接资金。官网尚未公布下一轮覆盖范围和资金条款。</dd></div>
             <div><dt>受理时间</dt><dd>本轮已关闭。下一轮开放日期尚未公布。</dd></div>
           </dl>
@@ -363,13 +578,24 @@
             <a class="project-action" href="https://www.passage.com/students/afghan-program" rel="noreferrer">找到官网的下一轮开招通知表</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-sahar-thrive-coursera" aria-labelledby="project-sahar-thrive-coursera-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-sahar-thrive-coursera-title">Sahar Education · Thrive 网课</h3>
-          <p>Sahar 的项目为阿富汗女性和女孩提供 Coursera 的语言、计算机和商业课程。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>主要面向阿富汗境内女性和女孩，境外的阿富汗难民和移民也可能符合条件。</dd></div>
-            <div><dt>要准备什么</dt><dd>Sahar 未公布当前申请表或材料清单。等项目方公布受理方式后再提交个人文件。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>主要面向阿富汗境内女性和女孩，境外的阿富汗难民和移民也可能符合条件。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>Sahar 的项目为阿富汗女性和女孩提供 Coursera 的语言、计算机和商业课程。</p>
+            <dl><dt>要准备什么</dt><dd>Sahar 未公布当前申请表或材料清单。等项目方公布受理方式后再提交个人文件。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>通过该项目参加的课程免费。</dd></div>
             <div><dt>受理时间</dt><dd>Sahar 的实际招生页写明已关闭，未公布下一轮。</dd></div>
           </dl>
@@ -377,13 +603,24 @@
             <a class="project-action" href="https://www.sahareducation.org/join-a-program" rel="noreferrer">查看 Sahar 招生公告</a>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://www.sahareducation.org/thrive" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
         <article class="project-card" id="project-uopeople-afghan-scholarship" aria-labelledby="project-uopeople-afghan-scholarship-title" tabindex="-1">
+        <div class="project-description">
           <h3 id="project-uopeople-afghan-scholarship-title">University of the People · 阿富汗女性奖学金</h3>
-          <p>学校设有供阿富汗境内女性攻读线上学士学位的奖学金。交费前先请招生办公室确认有没有名额、哪些费用能减免。</p>
-          <dl class="project-details">
-            <div><dt>谁可以参加</dt><dd>人在阿富汗，并符合该校本科录取条件的女性。</dd></div>
-            <div><dt>要准备什么</dt><dd>按普通本科要求准备学业材料及所需英语证明。奖学金页没有独立申请表。</dd></div>
+
+          <dl class="project-eligibility">
+            <dt>谁可以参加</dt>
+            <dd>人在阿富汗，并符合该校本科录取条件的女性。</dd>
+          </dl>
+          <details class="project-paperwork">
+            <summary>项目内容与所需材料</summary>
+            <p>学校设有供阿富汗境内女性攻读线上学士学位的奖学金。交费前先请招生办公室确认有没有名额、哪些费用能减免。</p>
+            <dl><dt>要准备什么</dt><dd>按普通本科要求准备学业材料及所需英语证明。奖学金页没有独立申请表。</dd></dl>
+          </details>
+        </div>
+        <div class="project-enrolment">
+          <dl class="project-terms">
             <div><dt>费用</dt><dd>普通申请收取 60 美元申请费，另有课程考核费。资助覆盖哪些费用，先向招生办公室确认。</dd></div>
             <div><dt>受理时间</dt><dd>2027 年 1 月 28 日开学的普通批次于 1 月 7 日截止。奖学金页未公布当前名额。</dd></div>
           </dl>
@@ -394,9 +631,12 @@
             </div>
           </div>
           <p class="guide-source-checked">来源核对日期 · <time datetime="2026-11-29">2026年11月29日</time> · <a href="https://catalog.uopeople.edu/ug_term1_item/undergraduate-admissions/application-deadlines" rel="noreferrer">官方来源</a></p>
-        </article>
+        </div>
+      </article>
       </div>
     </section>
+    </div>
+  </div>
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner">

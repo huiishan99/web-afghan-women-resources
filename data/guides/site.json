@@ -10,8 +10,8 @@
     "situation": "Current situation & reporting",
     "support": "Donate & volunteer",
     "books": "Books",
-    "headline": "The Taliban’s persecution of Afghan women and girls",
-    "lead": "The Taliban bar girls from secondary school and women from university and most paid jobs. Restrictions on movement and a growing shortage of female health workers also put medical care out of reach for many women. The Taliban must repeal these bans and restore the rights they took away.",
+    "headline": "The Taliban have shut Afghan girls out of secondary school",
+    "lead": "Women are barred from universities and most paid jobs. Across Afghanistan, women still teach, care for patients and document the abuses they face.",
     "actions": "Get help or lend support",
     "actionLead": "If you need protection or information on seeking asylum, start with services where you are. If you can give time or money, back work led by Afghan women.",
     "pathHelp": "I need help",
@@ -33,7 +33,13 @@
     "sourceImage": "Image source",
     "openImage": "View original image",
     "openCover": "View original cover",
-    "independent": "This guide links to original reporting and services, and to work led by Afghan women."
+    "independent": "This guide links to original reporting and services, and to work led by Afghan women.",
+    "menu": "Menu",
+    "more": "More",
+    "findProjects": "Find programmes",
+    "findProtection": "Find protection or asylum",
+    "nationalFigures": "Afghanistan in figures",
+    "reading": "Reading and reporting"
   },
   "zh": {
     "navigation": "网站导航",
@@ -46,8 +52,8 @@
     "situation": "现状与报道",
     "support": "捐款与志愿",
     "books": "书单",
-    "headline": "塔利班对阿富汗女性和女孩的系统性迫害",
-    "lead": "塔利班禁止女孩上中学，禁止女性上大学，并将女性排除在大多数有薪岗位之外。出行限制和女性医务人员短缺，也让许多女性难以就医。塔利班必须撤销禁令，归还女性和女孩被夺走的权利。",
+    "headline": "塔利班把\n阿富汗女孩\n挡在中学校门外",
+    "lead": "女性也被禁止上大学，被排除在大多数有薪岗位之外。阿富汗女性仍在办课、照护病人、记录迫害。",
     "actions": "求助，或伸出援手",
     "actionLead": "需要安全保护或庇护信息，请先查你所在地的求助渠道。如果能贡献时间或捐款，请支持阿富汗女性主导的项目。",
     "pathHelp": "我需要帮助",
@@ -69,7 +75,13 @@
     "sourceImage": "图片来源",
     "openImage": "查看原图",
     "openCover": "查看原版封面",
-    "independent": "查阅原始报道和援助渠道，了解阿富汗女性主导的工作。"
+    "independent": "查阅原始报道和援助渠道，了解阿富汗女性主导的工作。",
+    "menu": "菜单",
+    "more": "更多栏目",
+    "findProjects": "找可申请的项目",
+    "findProtection": "找保护与庇护",
+    "nationalFigures": "阿富汗的全国数据",
+    "reading": "了解禁令与女性的生活"
   },
   "prs": {
     "navigation": "راهنمای بخش‌های وب‌سایت",
@@ -82,8 +94,8 @@
     "situation": "وضعیت کنونی و گزارش‌ها",
     "support": "کمک مالی و کار داوطلبانه",
     "books": "کتاب‌ها",
-    "headline": "آزار و تعقیب نظام‌مند زنان و دختران افغان به‌دست طالبان",
-    "lead": "طالبان دختران را از مکتب‌های متوسطه و زنان را از دانشگاه و بیشتر کارهای با معاش محروم کرده‌اند. محدودیت رفت‌وآمد و کمبود روزافزون کارکنان صحی زن، دسترسی بسیاری از زنان به خدمات صحی را نیز دشوار کرده است. طالبان باید این ممنوعیت‌ها را لغو کنند و حقوق زنان و دختران را بازگردانند.",
+    "headline": "طالبان دروازه‌های مکتب‌های متوسطه را به روی دختران افغان بسته‌اند",
+    "lead": "زنان از دانشگاه‌ها و بیشتر کارهای بامعاش محروم شده‌اند. در سراسر افغانستان، زنان هنوز درس می‌دهند، از بیماران مراقبت می‌کنند و موارد نقض حقوق‌شان را ثبت می‌کنند.",
     "actions": "کمک بگیرید یا کمک کنید",
     "actionLead": "اگر به حفاظت یا معلومات پناهندگی نیاز دارید، راه‌های کمک را در محل خود بیابید. اگر می‌توانید وقت یا پول بدهید، از کارهایی پشتیبانی کنید که زنان افغان رهبری می‌کنند.",
     "pathHelp": "به کمک نیاز دارم",
@@ -105,7 +117,13 @@
     "sourceImage": "منبع تصویر",
     "openImage": "دیدن تصویر اصلی",
     "openCover": "دیدن جلد کتاب در وب‌سایت ناشر",
-    "independent": "گزارش‌های اصلی، راه‌های دریافت کمک و کارهایی را بیابید که زنان افغان رهبری می‌کنند."
+    "independent": "گزارش‌های اصلی، راه‌های دریافت کمک و کارهایی را بیابید که زنان افغان رهبری می‌کنند.",
+    "menu": "فهرست",
+    "more": "بخش‌های دیگر",
+    "findProjects": "یافتن برنامه‌ها",
+    "findProtection": "یافتن حمایت و پناهندگی",
+    "nationalFigures": "افغانستان در آمار",
+    "reading": "مطالعه و گزارش‌ها"
   },
   "ps": {
     "navigation": "د ویبپاڼې برخې",
@@ -118,8 +136,8 @@
     "situation": "اوسنی وضعیت او راپورونه",
     "support": "بسپنه او رضاکاري",
     "books": "کتابونه",
-    "headline": "طالبان افغان ښځې او نجونې په منظمه توګه ځوروي",
-    "lead": "طالبانو نجونې له ثانوي زده‌کړو او ښځې له پوهنتونونو او ډېرو معاش لرونکو دندو منع کړې دي. پر تګ راتګ بندیزونو او د ښځینه روغتیايي کارکوونکو زیاتېدونکي کمښت ډېرو ښځو ته روغتیايي خدمتونو ته رسېدل هم ستونزمن کړي دي. طالبان باید دا بندیزونه لغوه او د ښځو او نجونو حقونه بېرته ورکړي.",
+    "headline": "طالبانو د افغان نجونو پر مخ د ثانوي ښوونځیو دروازې تړلې دي",
+    "lead": "ښځې له پوهنتونونو او ډېرو معاش لرونکو دندو منع شوې دي. په ټول افغانستان کې ښځې لا هم درس ورکوي، د ناروغانو پالنه کوي او د خپلو حقونو سرغړونې ثبتوي.",
     "actions": "مرسته ترلاسه کړئ یا مرسته وکړئ",
     "actionLead": "که خوندیتوب یا د پناه غوښتنې معلوماتو ته اړتیا لرئ، له خپلې سیمې پیل وکړئ. که وخت یا پیسې ورکولای شئ، د هغو کارونو ملاتړ وکړئ چې افغان ښځې یې مشري کوي.",
     "pathHelp": "مرستې ته اړتیا لرم",
@@ -141,6 +159,12 @@
     "sourceImage": "د انځور سرچینه",
     "openImage": "اصلي انځور وګورئ",
     "openCover": "د خپرندوی له خوا د کتاب پوښ وګورئ",
-    "independent": "اصلي راپورونه، د مرستې لارې او هغه کارونه ومومئ چې افغان ښځې یې مشري کوي."
+    "independent": "اصلي راپورونه، د مرستې لارې او هغه کارونه ومومئ چې افغان ښځې یې مشري کوي.",
+    "menu": "غورنۍ",
+    "more": "نورې برخې",
+    "findProjects": "پروګرامونه ومومئ",
+    "findProtection": "خوندیتوب او پناه ومومئ",
+    "nationalFigures": "افغانستان په شمېرو کې",
+    "reading": "لوستل او راپورونه"
   }
 }

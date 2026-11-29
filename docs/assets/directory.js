@@ -5,6 +5,9 @@
   const empty = document.querySelector('[data-empty]')
   const status = document.querySelector('[role="status"]')
   const allFragment = '#directory'
+  const picker = document.querySelector('.category-picker')
+  const selectedCategory = picker?.querySelector('[data-selected-category]')
+  const wideLayout = window.matchMedia('(min-width: 52.01rem)')
   const categoryLinks = [...document.querySelectorAll('[data-category-link]')]
   const categoryFragments = new Set(categoryLinks.map(link => link.hash))
   const languageLinks = [...document.querySelectorAll('.language-switch a')].map(link => ({
@@ -23,6 +26,10 @@
   let activeFragment = allFragment
   let currentFragment
 
+  if (picker) {
+    picker.open = wideLayout.matches
+    wideLayout.addEventListener('change', event => { picker.open = event.matches })
+  }
   for (const element of document.querySelectorAll('[data-controls]')) element.hidden = false
   search.addEventListener('input', update)
   clear.addEventListener('click', () => {
@@ -39,6 +46,10 @@
       if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
       event.preventDefault()
       selectCategory(link.hash)
+      if (picker && !wideLayout.matches) {
+        picker.open = false
+        picker.querySelector('summary').focus()
+      }
     })
   }
   window.addEventListener('popstate', syncLocation)
@@ -61,6 +72,10 @@
     for (const link of categoryLinks) {
       if (link.hash === activeFragment) link.setAttribute('aria-current', 'true')
       else link.removeAttribute('aria-current')
+    }
+    if (selectedCategory) {
+      selectedCategory.textContent = activeFragment === allFragment ? ''
+        : categoryLinks.find(link => link.hash === activeFragment).textContent
     }
     const resource = currentFragment.startsWith('#resource-') &&
       document.getElementById(currentFragment.slice(1))?.matches('[data-search]')

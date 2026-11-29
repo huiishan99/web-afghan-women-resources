@@ -1,0 +1,198 @@
+.report-opening,
+.rights-opening,
+.action-section:has(> h1) {
+  padding-block: clamp(1.65rem, 4.4vw, 4rem) clamp(1.5rem, 3.4vw, 3rem);
+}
+
+.report-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr);
+  align-items: center;
+  column-gap: clamp(2rem, 6vw, 5.75rem);
+}
+
+.report-lede h1,
+.rights-opening h1,
+.action-section > h1 {
+  margin: 0;
+  max-inline-size: 25ch;
+  font: 720 clamp(2.3rem, 4.1vw, 3.75rem)/1.13 var(--heading);
+  letter-spacing: var(--heading-tracking);
+  text-wrap: balance;
+}
+
+:is(.report-lede, .rights-opening, .action-section) > h1:lang(zh-Hans) {
+  max-inline-size: 19em;
+  line-height: 1.22;
+}
+
+.report-lede > p:last-child,
+.rights-opening .rights-lead {
+  max-inline-size: 58ch;
+  margin-block-start: 1rem;
+  font-size: clamp(1rem, 1.4vw, 1.17rem);
+  line-height: 1.7;
+}
+
+.report-date {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .85rem;
+  margin-block-end: .75rem;
+  color: var(--muted);
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+.report-date strong { color: var(--rust-dark); }
+
+.lead-indicator {
+  min-inline-size: 0;
+  display: grid;
+  align-content: center;
+  gap: .48rem;
+  padding: clamp(1.15rem, 2.8vw, 2.25rem);
+  border-inline-start: 3px solid var(--rust);
+  background: var(--safety);
+}
+
+.lead-indicator .stat-value {
+  grid-row: auto;
+  color: var(--rust-dark);
+  font-size: clamp(2.75rem, 5vw, 4.65rem);
+}
+
+.lead-indicator .stat-label { font-size: 1.1rem; line-height: 1.45; }
+.lead-indicator p { font-size: .94rem; line-height: 1.58; }
+.lead-indicator .stat-citation,
+.overview-stats .rights-stat .stat-citation {
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.5;
+  font-weight: 550;
+  justify-self: start;
+  overflow-wrap: anywhere;
+}
+
+.report-section {
+  border-block-start: 1px solid var(--strong-rule);
+  padding-block: clamp(1.4rem, 3.5vw, 2.9rem);
+}
+
+.report-section h2 {
+  margin-block-end: clamp(.95rem, 2vw, 1.55rem);
+  font: 710 clamp(1.45rem, 2.55vw, 2.1rem)/1.27 var(--heading);
+}
+
+.situation-report .overview-stats {
+  margin: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2.2rem);
+}
+
+.situation-report .overview-stats .rights-stat {
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: 0;
+  border-block-start: 0;
+  row-gap: .47rem;
+}
+
+.situation-report .overview-stats .stat-value {
+  grid-row: auto;
+  color: var(--ink);
+  font-size: clamp(1.85rem, 3.25vw, 2.65rem);
+}
+
+.situation-report .overview-stats .stat-label { line-height: 1.45; }
+.report-list { padding: 0; margin: 0; list-style: none; }
+.report-list li {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.65fr);
+  gap: .45rem clamp(2rem, 5vw, 4.5rem);
+  padding-block: 1.12rem;
+  border-block-start: 1px solid var(--rule);
+}
+.report-list li:first-child { padding-block-start: 0; border: 0; }
+.report-list h3 { font: 680 clamp(1.05rem, 1.5vw, 1.22rem)/1.42 var(--heading); }
+.report-list p { max-inline-size: 64ch; }
+.report-list a { display: inline-block; margin-block-start: .3rem; font-size: .9rem; }
+
+.evidence-contents {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem 1.35rem;
+  margin-block-start: 1rem;
+  font-size: .94rem;
+}
+.evidence-contents a { padding-block: .38rem; font-weight: 650; }
+.report-section .evidence-contents,
+.action-section .support-directory { border-block-start: 1px solid var(--rule); padding-block-start: .65rem; }
+
+.rights-opening { padding-block-end: 0; }
+.rights-opening h1 { max-inline-size: 29ch; }
+.guide-section.chronology { padding-block-start: 1.35rem; }
+.chronology .policy-timeline {
+  margin: 0;
+  max-inline-size: 65rem;
+  padding-inline-start: .38rem;
+}
+.chronology .policy-timeline li {
+  position: relative;
+  grid-template-columns: minmax(6rem, 10rem) minmax(0, 1fr);
+  gap: .38rem clamp(1rem, 3vw, 2.4rem);
+  padding-block: 1rem 1.5rem;
+  padding-inline-start: clamp(1.05rem, 2.5vw, 2.05rem);
+  border-block-start: 0;
+  border-inline-start: 1px solid var(--strong-rule);
+}
+.chronology .policy-timeline li::before {
+  position: absolute;
+  inset-inline-start: -.3rem;
+  inset-block-start: 1.6rem;
+  inline-size: .54rem;
+  block-size: .54rem;
+  border-radius: 100%;
+  background: var(--rust);
+  content: "";
+}
+.chronology .policy-timeline li:last-child { padding-block-end: 0; }
+.chronology .policy-impact { max-inline-size: 65ch; font-weight: 500; }
+.chronology .policy-rule { max-inline-size: 66ch; }
+.chronology .policy-sources { margin-block-start: .5rem; }
+.rights-accountability .guide-links { max-inline-size: 65rem; }
+
+.action-section .guide-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.25rem, 4.5vw, 3.5rem);
+}
+.action-section .guide-grid .guide-card { padding-block-start: 1rem; }
+.action-section .guide-grid .guide-card > :is(h2,h3,h4) {
+  max-inline-size: none;
+  font: 700 clamp(1.13rem, 1.6vw, 1.4rem)/1.36 var(--heading);
+}
+.action-section .guide-grid .guide-card p { max-inline-size: 60ch; }
+.action-section .guide-card-links { margin-block-start: .2rem; }
+.action-section .guide-intro { max-inline-size: 65ch; }
+.action-section .guide-nav { gap: 0 1.2rem; }
+.action-section .guide-nav a {
+  padding: .35rem 0;
+  border: 0;
+  background: transparent;
+}
+
+@media (max-width: 48rem) {
+  .report-opening { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .situation-report .overview-stats { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+  .situation-report .overview-stats .rights-stat + .rights-stat {
+    padding-block-start: .9rem;
+    border-block-start: 1px solid var(--rule);
+  }
+  .report-list li { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 40rem) {
+  .report-lede h1, .rights-opening h1, .action-section > h1 { font-size: clamp(2rem, 7.5vw, 2.55rem); }
+  .chronology .policy-timeline li, .action-section .guide-grid { grid-template-columns: minmax(0, 1fr); }
+  .action-section .guide-grid { gap: .75rem; }
+}

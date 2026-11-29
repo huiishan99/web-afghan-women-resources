@@ -48,7 +48,7 @@ The directory publishes provider links with scope, resource languages, and a rev
 
 Update directory entries in `data/`, directory translations in `data/locales/`, and sourced guides and timeline in `data/guides/`. The [image manifest](data/guides/resource-media.json) records each original visual, its credit and reuse basis, and the local thumbnail where one is used. Honor restrictions in the original source, retain credit and license notices, and link to originals whose reuse has not been established.
 
-Regenerate all four pages and commit them together. GitHub Pages serves `main:/docs`. See the [specification](SPEC.md) for editorial and verification requirements.
+Regenerate the eight pages in all four languages and commit them together. GitHub Pages serves `main:/docs`. See the [specification](SPEC.md) for editorial and verification requirements.
 
 ```sh
 node scripts/build.mjs
