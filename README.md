@@ -2,9 +2,9 @@
 
 **Help, asylum information and evidence in four languages.**
 
-When Afghan secondary schools reopened for boys in 2021, the Taliban told girls in grades seven to twelve to stay home. This guide traces the bans that followed and points to services people can use today. [Read the human rights evidence](https://huiishan99.github.io/web-afghan-women-resources/rights/).
+The Taliban have forced Afghan girls out of secondary school and women out of most paid jobs. They must repeal these bans. Find help, read the evidence, and support the work Afghan women are leading to keep students learning, reach patients and document abuses. [Read the human rights evidence](https://huiishan99.github.io/web-afghan-women-resources/rights/).
 
-2021 年，阿富汗中学让男生返校，塔利班要求七至十二年级的女生留在家里。这份四语指南记录后来发生的事，也列出今天能查到的求助渠道。 [查看中文版](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [公开处刑与体罚记录](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/#punishment) · [女性的姓名](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/#names)
+塔利班禁止阿富汗女孩上中学，也把女性排除在大多数有薪岗位之外。这些禁令必须废除。这里记录女性和女孩失去的权利、饥饿与医疗中断的规模，以及今天能找到的求助渠道。 [查看中文版](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [查看全国现状](https://huiishan99.github.io/web-afghan-women-resources/zh/situation/) · [查看人权证据](https://huiishan99.github.io/web-afghan-women-resources/zh/rights/)
 
 **[English](https://huiishan99.github.io/web-afghan-women-resources/) · [简体中文](https://huiishan99.github.io/web-afghan-women-resources/zh/) · [دری](https://huiishan99.github.io/web-afghan-women-resources/dari/) · [پښتو](https://huiishan99.github.io/web-afghan-women-resources/pashto/)**
 

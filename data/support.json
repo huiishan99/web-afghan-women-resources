@@ -87,13 +87,13 @@
     "checked": "2026-11-29",
     "en": {
       "name": "SOLAx",
-      "summary": "Free self-paced courses for grades 7 to 12, designed for Afghan girls. Learners register through WhatsApp or Telegram and need a smartphone and internet access.",
+      "summary": "Free self-paced courses for Afghan girls, with a curriculum designed for grades 7 to 12. Check the courses available through WhatsApp or Telegram. A smartphone and internet access are required.",
       "scope": "Afghan girls worldwide",
       "action": "Explore SOLAx courses"
     },
     "zh": {
       "name": "SOLAx 在线课程",
-      "summary": "面向阿富汗女孩的免费七至十二年级自主学习课程。学习者需要智能手机和网络，并通过 WhatsApp 或 Telegram 注册。",
+      "summary": "面向阿富汗女孩的免费自主学习课程，课程体系按七至十二年级设计。可通过 WhatsApp 或 Telegram 查看已开放的课程，需要智能手机和网络。",
       "scope": "全球阿富汗女孩",
       "action": "查看 SOLAx 课程"
     }

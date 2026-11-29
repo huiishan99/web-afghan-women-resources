@@ -4,15 +4,16 @@ const guideFiles = new URL('../data/guides/', import.meta.url)
 const actionSections = ['safety', 'asylum', 'support']
 const rightsTopics = ['punishment', 'names']
 const eventKinds = ['order', 'law', 'announcement', 'enforcement', 'justice']
-const guideAnchors = ['rights', 'timeline', 'situation', ...rightsTopics, ...actionSections]
+const guideAnchors = ['rights', 'timeline', 'situation', 'case-counts', ...rightsTopics, ...actionSections]
 
 export async function loadGuides(locales, anchors) {
-  const [labels, rights, paths, punishment, names] = await Promise.all(['labels', 'rights', 'paths', ...rightsTopics].map(async name =>
+  const [labels, rights, paths, crisis, punishment, names] = await Promise.all(['labels', 'rights', 'paths', 'crisis', ...rightsTopics].map(async name =>
     JSON.parse(await readFile(new URL(`${name}.json`, guideFiles), 'utf8')),
   ))
   const allAnchors = new Set([...anchors, ...guideAnchors])
   const localeIds = Object.keys(locales)
   const requiredLabels = ['navigation', 'rights', 'shortRights', 'rightsLead', 'treaty', 'safety', 'safetyLead', 'asylum', 'asylumLead', 'support', 'shortSupport', 'timeline', 'timelineLead', 'situation', 'situationLead', 'reviewed', 'seeRights', ...eventKinds,
+    'nationalOverview', 'caseCounts', 'caseCountsLead', 'accountability', 'accountabilitySource', 'advocateSource', 'supportLead',
     ...rightsTopics.flatMap(id => [id, `${id}Lead`, `${id}Short`]),
   ]
   const requireText = (...values) => {
@@ -42,17 +43,20 @@ export async function loadGuides(locales, anchors) {
 
   for (const locale of localeIds) requireText(...requiredLabels.map(key => labels[locale]?.[key]))
   checkLink(rights.rightsUrl)
+  checkLink(rights.accountabilityUrl)
+  checkLink(rights.advocateUrl)
   checkDate(rights.date)
   const dossiers = { punishment, names }
-  const lists = { ...rights, ...dossiers }
-  for (const [key, size] of [['stats', 2], ['timeline', 4], ['monitoring', 3], ...rightsTopics.map(id => [id, 3])]) {
+  const lists = { ...rights, ...dossiers, crisis }
+  for (const [key, size] of [['crisis', 2], ['caseStats', 2], ['timeline', 4], ['monitoring', 3], ...rightsTopics.map(id => [id, 3])]) {
     if (!Array.isArray(lists[key]) || lists[key].length === 0) throw new Error(`Guide requires ${key}`)
     for (const item of lists[key]) {
       checkLink(item.url)
       checkCopy(item, size, key)
     }
   }
-  for (const item of rights.stats) requireText(item.value)
+  for (const item of [...crisis, ...rights.caseStats]) requireText(item.value, item.zhValue ?? item.value)
+  if (crisis.filter(item => item.featured === true).length !== 3) throw new Error('Homepage requires three nationwide indicators')
   let previousDate = ''
   for (const { date, kind, precision, extra } of rights.timeline) {
     checkDate(date)
@@ -80,11 +84,11 @@ export async function loadGuides(locales, anchors) {
       }
     }
   }
-  return { labels, rights, paths, dossiers }
+  return { labels, rights, paths, dossiers, crisis }
 }
 
 export function renderGuides(guides, locale, language, route, linkTo, html) {
-  const { rights, paths, dossiers } = guides
+  const { rights, paths, dossiers, crisis } = guides
   const labels = guides.labels[locale]
   const formatter = new Intl.DateTimeFormat(language, { dateStyle: 'medium', timeZone: 'UTC', calendar: 'gregory' })
   const monthFormatter = new Intl.DateTimeFormat(language, { month: 'long', year: 'numeric', timeZone: 'UTC', calendar: 'gregory' })
@@ -106,16 +110,18 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
       return actionCard(title, summary, item.localizedUrls?.[locale] ?? item.href, label)
     }).join('\n        ')
     return [id, `<section class="guide-section shell" id="${id}" tabindex="-1" aria-labelledby="${id}-heading">
-      <h2 id="${id}-heading">${html(labels[id])}</h2>${lead ? `\n      <p class="guide-advice">${html(lead)}</p>` : ''}
+      <h2 id="${id}-heading">${html(labels[id])}</h2>
+      <p class="${id === 'support' ? 'guide-intro' : 'guide-advice'}">${html(lead)}</p>
       <ul class="guide-grid">
         ${cards}
       </ul>
     </section>`]
   }))
-  const stats = rights.stats.slice(0, route === 'home' ? 3 : rights.stats.length).map(item => {
+  const statCards = records => records.map(item => {
     const [name, note] = item[locale]
+    const value = locale === 'zh' ? item.zhValue ?? item.value : item.value
     return `<li class="rights-stat">
-          <bdi class="stat-value">${html(item.value)}</bdi>
+          <bdi class="stat-value">${html(value)}</bdi>
           ${link(item.url, name)}
           <p>${html(note)}</p>
         </li>`
@@ -136,13 +142,14 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
     const [title, summary, source] = item[locale]
     return actionCard(title, summary, item.url, source)
   }).join('\n        ')
-  const statList = `<ul class="rights-stats">
-          ${stats}
+  const statList = `<ul class="rights-stats${route === 'home' ? '' : ' overview-stats'}">
+          ${statCards(route === 'home' ? crisis.filter(item => item.featured) : crisis)}
         </ul>
         <p class="guide-review">${html(labels.reviewed)} · ${date(rights.date)}</p>`
   const rightsLinks = `<nav class="evidence-links" aria-label="${html(labels.navigation)}">
         ${link('#timeline', labels.seeRights)}
         ${rightsTopics.map(id => link(`#${id}`, labels[`${id}Short`])).join('\n        ')}
+        ${link(route === 'home' ? '#situation' : '#case-counts', route === 'home' ? labels.nationalOverview : labels.caseCounts)}
       </nav>`
   const evidenceSections = rightsTopics.map(id => {
     const rows = dossiers[id].map(item => {
@@ -165,8 +172,10 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
       <div class="shell guide-section">
         <h2 id="rights-heading">${html(labels.rights)}</h2>
         <p class="rights-lead">${html(labels.rightsLead)}</p>
-        <p class="guide-links">${link(rights.rightsUrl, labels.treaty)}</p>
+        <p class="rights-lead">${html(labels.accountability)}</p>
+        <p class="guide-links">${link(rights.accountabilityUrl, labels.accountabilitySource)} ${link(rights.advocateUrl, labels.advocateSource)} ${link(rights.rightsUrl, labels.treaty)}</p>
         ${rightsLinks}
+        <h3 class="overview-heading">${html(labels.nationalOverview)}</h3>
         ${statList}
       </div>
     </section>
@@ -177,10 +186,18 @@ export function renderGuides(guides, locale, language, route, linkTo, html) {
         ${timeline}
       </ol>
     </section>
-    ${evidenceSections}`
+    ${evidenceSections}
+    <section class="evidence-section guide-section shell" id="case-counts" tabindex="-1" aria-labelledby="case-counts-heading">
+      <h2 id="case-counts-heading">${html(labels.caseCounts)}</h2>
+      <p class="guide-intro">${html(labels.caseCountsLead)}</p>
+      <ul class="rights-stats case-stats">
+          ${statCards(rights.caseStats)}
+      </ul>
+    </section>`
   const situationSection = `<section class="guide-section shell" id="situation" tabindex="-1" aria-labelledby="situation-heading">
       <h2 id="situation-heading">${html(labels.situation)}</h2>
       <p class="guide-intro">${html(labels.situationLead)}</p>
+      ${statList}
       <ul class="guide-grid">
         ${monitoring}
       </ul>

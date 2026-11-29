@@ -112,9 +112,9 @@ const copy = {
     empty: 'No resources match your search.',
     reset: 'Reset filters',
     about: 'About this directory',
-    aboutText: 'This independent guide links to public information from each provider. Check the official page for current eligibility and availability. The guide does not provide emergency response or handle donations or applications.',
+    aboutText: 'Contact the providers on their official pages for services, applications and donations. The safety guide lists contacts by location.',
     privacy: 'Privacy',
-    privacyText: 'Search runs in your browser. The directory uses no accounts, tracking scripts, or forms. Visits can still appear in browser or network records. GitHub hosts this site and external providers set their own privacy practices.',
+    privacyText: 'Search stays in your browser. Your browser or network may keep a record of pages you visit. GitHub hosts the guide and each linked provider has its own privacy policy.',
     source: 'Website source',
     skip: 'Skip to resources',
     languageSelection: 'Site language',
@@ -143,9 +143,9 @@ const copy = {
     empty: '没有找到符合条件的资源。',
     reset: '重置筛选',
     about: '关于本目录',
-    aboutText: '这是一个独立整理的目录，链接指向资源提供方公开发布的信息。申请条件和服务状态请以官网为准。本站不提供紧急救援，也不经手捐款或申请。',
+    aboutText: '求助、申请与捐款，请通过相应机构的官网办理。安全与庇护指南按你所在地列出联系方式。',
     privacy: '隐私',
-    privacyText: '搜索在你的浏览器内运行。本站没有账户、追踪脚本或表单。访问仍可能留下浏览器或网络记录。本站由 GitHub 托管，外部机构适用各自的隐私政策。',
+    privacyText: '搜索在你的浏览器内完成。浏览器和网络可能记录你访问的页面。GitHub 托管本指南，各机构官网适用各自的隐私政策。',
     source: '网站源码',
     skip: '跳至资源目录',
     languageSelection: '网站语言',
@@ -324,7 +324,7 @@ function renderPage(locale, route) {
   const linkTo = id => {
     const item = catalog.find(entry => `resource-${entry.id}` === id)
     const target = item ? (item.category === 'books' ? 'books' : 'resources')
-      : ({ asylum: 'safety', timeline: 'rights', names: 'rights', punishment: 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
+      : ({ asylum: 'safety', timeline: 'rights', names: 'rights', punishment: 'rights', 'case-counts': 'rights', directory: 'resources' }[id] ?? (Object.hasOwn(routes, id) ? id : 'resources'))
     return `${target === route ? '' : `${local}${routes[target]}`}#${id}`
   }
   const nav = Object.entries(routes).map(([name, destination]) =>
@@ -424,16 +424,16 @@ function renderHome(locale, assets, linkTo, evidence) {
   return `<section class="shell home-evidence" aria-labelledby="home-heading">
       <h1 id="home-heading">${html(site.headline)}</h1>
       <p class="rights-lead">${html(site.lead)}</p>
+      <div class="hero-actions home-actions">
+        <a class="primary-action" href="${linkTo('safety')}">${html(text.help)}</a>
+        <a class="secondary-action" href="${linkTo('support')}">${html(site.support)}</a>
+      </div>
       ${evidence}
     </section>
     <div class="shell home-hero">
       <section class="home-intro" aria-labelledby="home-action-heading">
         <h2 id="home-action-heading">${html(site.actions)}</h2>
         <p>${html(site.actionLead)}</p>
-        <div class="hero-actions">
-          <a class="primary-action" href="${linkTo('safety')}">${html(text.help)}</a>
-          <a class="secondary-action" href="${linkTo('support')}">${html(site.support)}</a>
-        </div>
       </section>
       <figure class="hero-figure">
         <img class="hero-photo" src="${assets}${heroPhoto.file}" width="${heroPhoto.width}" height="${heroPhoto.height}" alt="${html(photo.alt)}" decoding="async">
@@ -527,7 +527,7 @@ function renderCard(entry, locale, assets) {
                 <figcaption><a href="${html(preview.source)}" rel="noreferrer">${html(siteCopy[locale].sourceImage)}<span aria-hidden="true"> · </span><bdi>${html(preview.credit)}</bdi></a>${preview.license ? ` · <a href="${html(preview.license)}" rel="noreferrer">CC BY 4.0</a>` : ''}</figcaption>
               </figure>` : ''
   const mediaLink = preview.file ? '' : `
-                <a class="card-media-link" href="${html(preview.original)}" rel="noreferrer">${html(siteCopy[locale][preview.kind === 'cover' ? 'openCover' : 'openImage'])}</a>`
+                <a class="card-media-link" href="${html(preview.original)}" rel="noreferrer">${html(siteCopy[locale][entry.category === 'books' ? 'openCover' : 'openImage'])}</a>`
 
   return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}" tabindex="-1">${figure}
               <div class="card-body">

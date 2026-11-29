@@ -500,6 +500,10 @@ img.card-preview { block-size: auto; aspect-ratio: 16 / 7; }
 .rights-stat a { font-weight: 750; line-height: 1.36; }
 .rights-stat p, .guide-review { color: var(--muted); font-size: .875rem; line-height: 1.48; }
 .guide-review { margin-block-start: .76rem; }
+.overview-heading { margin-block-start: 1.5rem; }
+@media (min-width: 36.01rem) {
+  .overview-stats, .case-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .evidence-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-block-start: .8rem; }
 .evidence-links a { padding-block: .15rem; font-weight: 700; }
 .policy-timeline { max-inline-size: 65rem; }

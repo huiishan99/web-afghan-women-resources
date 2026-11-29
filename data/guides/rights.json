@@ -1,54 +1,40 @@
 {
   "date": "2026-11-29",
   "rightsUrl": "https://www.un.org/womenwatch/daw/cedaw/cedaw.htm",
-  "stats": [
-    {
-      "value": "2,600,000+",
-      "url": "https://www.unicef.org/stories/five-years-girls-afghanistan-are-still-locked-out-learning",
-      "en": ["Girls denied secondary schooling", "UNICEF’s five-year estimate covers the period since 2021."],
-      "zh": ["失去中学就读机会的女孩", "联合国儿童基金会对 2021 年以来五年间的估计。"],
-      "prs": ["دختران محروم از آموزش متوسطه", "برآورد پنج‌سالهٔ یونیسف دورهٔ پس از سال ۲۰۲۱ را در بر می‌گیرد."],
-      "ps": ["له ثانوي زده‌کړو بې‌برخې نجونې", "د یونیسف پنځه کلن اټکل له ۲۰۲۱ کال راهیسې موده رانغاړي."]
-    },
+  "accountabilityUrl": "https://www.un.org/sexualviolenceinconflict/statement/keynote-remarks-of-srsg-patten-at-the-2026-hearus-summit-afghan-womens-leadership-in-achieving-justice-and-peace-through-accountability-23-november-2026-madrid/",
+  "advocateUrl": "https://www.institut-fuer-menschenrechte.de/en/in-focus/afghanistan-is-the-worst-womens-rights-crisis-in-the-world",
+  "caseStats": [
     {
       "value": "332+",
       "url": "https://www.info-res.org/app/uploads/2024/11/The-Erasure-of-Women.pdf",
-      "en": ["Women and girls reported killed in gender-based violence", "Afghan Witness counted publicly reported cases in Afghanistan from 1 January 2022 to 30 June 2024. The reports named various alleged perpetrators, including family members."],
-      "zh": ["据报死于性别暴力的女性和女孩", "阿富汗见证项目统计了 2022 年 1 月 1 日至 2024 年 6 月 30 日阿富汗公开报道的个案。报道指称的施害者包括家庭成员等不同人员。"],
-      "prs": ["زنان و دخترانی که بنا بر گزارش‌ها بر اثر خشونت جنسیتی کشته شدند", "پروژهٔ شاهد افغانستان موارد گزارش‌شده در منابع عمومی افغانستان را از ۱ جنوری ۲۰۲۲ تا ۳۰ جون ۲۰۲۴ ثبت کرد. گزارش‌ها افراد مختلفی، از جمله اعضای خانواده، را به ارتکاب این خشونت‌ها متهم کردند."],
-      "ps": ["هغه ښځې او نجونې چې د راپورونو له مخې د جنسیت پر بنسټ د تاوتریخوالي له امله وژل شوې دي", "د افغان شاهد پروژې د ۲۰۲۲ کال د جنورۍ له ۱مې د ۲۰۲۴ کال د جون تر ۳۰مې په افغانستان کې په عامه سرچینو کې راپور شوې پېښې ثبت کړې. په راپورونو کې د کورنۍ د غړو په ګډون بېلابېل کسان په دې تاوتریخوالي تورن شوي دي."]
+      "en": ["Women and girls reported killed in gender-based violence", "Afghan Witness documented at least 840 victims in published reports from January 2022 to June 2024. Its researchers say unreported violence makes the actual toll likely much higher."],
+      "zh": ["公开报道中死于性别暴力的女性和女孩", "2022 年 1 月至 2024 年 6 月，阿富汗见证项目从公开报道中记录了至少 840 名性别暴力受害者。许多暴力案件没有被报道，研究者判断实际伤害远超记录。"],
+      "prs": ["زنان و دخترانی که بنا بر گزارش‌ها بر اثر خشونت جنسیتی کشته شدند", "پروژهٔ شاهد افغانستان از جنوری ۲۰۲۲ تا جون ۲۰۲۴ دست‌کم ۸۴۰ قربانی را در گزارش‌های علنی ثبت کرد. پژوهشگران می‌گویند خشونت‌های گزارش‌نشده احتمالاً شمار واقعی قربانیان را بسیار بالاتر می‌برد."],
+      "ps": ["هغه ښځې او نجونې چې د راپورونو له مخې د جنسیت پر بنسټ د تاوتریخوالي له امله وژل شوې دي", "د افغان شاهد پروژې د ۲۰۲۲ کال له جنورۍ تر ۲۰۲۴ کال جون پورې په خپرو شوو راپورونو کې لږ تر لږه ۸۴۰ قربانیان ثبت کړل. څېړونکي وايي هغه پېښې چې راپور شوې نه دي، ښايي د زیان اصلي کچه ډېره لوړه کړي."]
     },
     {
       "value": "52+",
       "url": "https://unama.unmissions.org/en/press-releases/unama-expresses-concern-over-de-facto-authority-arrests-of-afghan-women-and",
-      "en": ["Women arrested or detained in Herat and Kabul", "UNAMA verified these cases in July–September 2026, and one involving a girl. Reasons given included having visible hair or wearing a colourful scarf."],
-      "zh": ["在赫拉特和喀布尔遭逮捕或拘留的女性", "联合国核实了 2026 年 7 至 9 月的这些个案，另有一名女孩遭逮捕或拘留。有人因为露出头发或戴彩色头巾被拘留。"],
-      "prs": ["زنان بازداشت‌شده در هرات و کابل", "یوناما این موارد و بازداشت یک دختر را از جولای تا سپتمبر ۲۰۲۶ تأیید کرد. پیدا بودن مو یا پوشیدن روسری رنگه از دلیل‌های اعلام‌شده بود."],
-      "ps": ["په هرات او کابل کې نیول شوې یا توقیف شوې ښځې", "یوناما د ۲۰۲۶ کال له جولای څخه تر سپتمبر پورې دا پېښې او د یوې نجلۍ نیول یا توقیف تایید کړل. د وېښتانو ښکاره کېدل او رنګین ټیکری پر سر کول له یادو شویو لاملونو وو."]
-    },
-    {
-      "value": "25,000+",
-      "url": "https://www.unicef.org/afghanistan/press-releases/restrictions-girls-education-and-womens-employment-afghanistan-could-lead-loss-over",
-      "en": ["Female teachers and health workers potentially lost by 2030", "UNICEF’s projection assumes current restrictions continue."],
-      "zh": ["到 2030 年可能流失的女教师和女性医务人员", "联合国儿童基金会在现有限制持续的前提下作出的预测。"],
-      "prs": ["آموزگاران و کارکنان صحی زن که ممکن است تا ۲۰۳۰ از دست بروند", "این پیش‌بینی یونیسف بر فرض ادامهٔ محدودیت‌های کنونی استوار است."],
-      "ps": ["ښځینه ښوونکې او روغتیايي کارکوونکې چې تر ۲۰۳۰ کال پورې ښايي له لاسه ووځي", "د یونیسف دا وړاندوینه د اوسنیو محدودیتونو د دوام پر بنسټ ده."]
+      "en": ["Women arrested or detained in Herat and Kabul","UNAMA verified these cases in July–September 2026, and one involving a girl. Reasons given included having visible hair or wearing a colourful scarf."],
+      "zh": ["在赫拉特和喀布尔遭逮捕或拘留的女性","联合国核实了 2026 年 7 至 9 月的这些个案，另有一名女孩遭逮捕或拘留。有人因为露出头发或戴彩色头巾被拘留。"],
+      "prs": ["زنان بازداشت‌شده در هرات و کابل","یوناما این موارد و بازداشت یک دختر را از جولای تا سپتمبر ۲۰۲۶ تأیید کرد. پیدا بودن مو یا پوشیدن روسری رنگه از دلیل‌های اعلام‌شده بود."],
+      "ps": ["په هرات او کابل کې نیول شوې یا توقیف شوې ښځې","یوناما د ۲۰۲۶ کال له جولای څخه تر سپتمبر پورې دا پېښې او د یوې نجلۍ نیول یا توقیف تایید کړل. د وېښتانو ښکاره کېدل او رنګین ټیکری پر سر کول له یادو شویو لاملونو وو."]
     }
   ],
   "timeline": [
     {
       "date": "2021-09-18",
       "kind": "order",
-      "url": "https://afghanistan.un.org/en/199730-one-year-girls-being-excluded-high-school-%E2%80%93-renewed-call-they-be-enabled-return-classroom",
-      "en": ["Girls stayed home as boys returned to school", "When secondary schools reopened for boys, the Taliban authorities told girls in grades 7–12 to stay home.", "United Nations in Afghanistan", "The UN estimated that more than one million girls were kept out of secondary school in the first year."],
-      "zh": ["男生返校，女生被要求留在家中", "中学恢复男生入学时，塔利班当局要求七至十二年级的女生留在家中。", "联合国驻阿富汗机构", "联合国估计，禁令实施后的第一年，超过一百万名女孩无法上中学。"],
-      "prs": ["پسران به مکتب برگشتند و دختران در خانه ماندند", "وقتی مکتب‌های متوسطه به روی پسران باز شد، مقام‌های طالبان به دختران صنف‌های هفتم تا دوازدهم گفتند در خانه بمانند.", "ملل متحد در افغانستان", "ملل متحد برآورد کرد که در سال نخست این ممنوعیت بیش از یک میلیون دختر از آموزش متوسطه محروم ماندند."],
-      "ps": ["هلکان ښوونځي ته ستانه شول او نجونې په کور پاتې شوې", "کله چې ثانوي ښوونځي د هلکانو پر مخ بېرته پرانیستل شول، طالب چارواکو د اووم تر دولسم ټولګي نجونو ته وویل چې په کور کې پاتې شي.", "په افغانستان کې ملګري ملتونه", "ملګرو ملتونو اټکل وکړ چې د بندیز په لومړي کال کې تر یو میلیون ډېرې نجونې له ثانوي زده‌کړو بې‌برخې شوې."]
+      "url": "https://www.globalissues.org/news/2022/09/19/31910",
+      "en": ["Girls stayed home as boys returned to school", "When secondary schools reopened for boys, the Taliban authorities told girls in grades 7–12 to stay home.", "UN News", "The UN estimated that more than one million girls were kept out of secondary school in the first year."],
+      "zh": ["男生返校，女生被要求留在家中", "中学恢复男生入学时，塔利班当局要求七至十二年级的女生留在家中。", "联合国新闻", "联合国估计，禁令实施后的第一年，超过一百万名女孩无法上中学。"],
+      "prs": ["پسران به مکتب برگشتند و دختران در خانه ماندند", "وقتی مکتب‌های متوسطه به روی پسران باز شد، مقام‌های طالبان به دختران صنف‌های هفتم تا دوازدهم گفتند در خانه بمانند.", "اخبار سازمان ملل متحد", "ملل متحد برآورد کرد که در سال نخست این ممنوعیت بیش از یک میلیون دختر از آموزش متوسطه محروم ماندند."],
+      "ps": ["هلکان ښوونځي ته ستانه شول او نجونې په کور پاتې شوې", "کله چې ثانوي ښوونځي د هلکانو پر مخ بېرته پرانیستل شول، طالب چارواکو د اووم تر دولسم ټولګي نجونو ته وویل چې په کور کې پاتې شي.", "د ملګرو ملتونو خبرونه", "ملګرو ملتونو اټکل وکړ چې د بندیز په لومړي کال کې تر یو میلیون ډېرې نجونې له ثانوي زده‌کړو بې‌برخې شوې."]
     },
     {
       "date": "2022-03-23",
       "kind": "order",
-      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf#page=9",
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2022/08/ASA1159142022ENGLISH.pdf#page=7",
       "extra": {
         "url": "https://apimagesblog.com/blog/2022/8/13/afghan-girls-face-uncertain-future-after-1-year-of-no-school",
         "en": "Associated Press interview",
@@ -56,15 +42,15 @@
         "prs": "گفت‌وگوی آسوشیتد پرس",
         "ps": "د اسوشیټیډ پرېس مرکه"
       },
-      "en": ["Girls’ secondary school reopening was called off", "As the new school year began, the Taliban Ministry of Education said schools for girls above grade 6 would stay closed until further notice.", "UNAMA and UN Human Rights", "One girl told the Associated Press she arrived ready to start grade 10 that morning, and a teacher sent the class home."],
-      "zh": ["新学年开始，女生中学复课被叫停", "塔利班教育部宣布，七年级及以上的女校继续关闭，直至另行通知。", "联合国阿富汗援助团与联合国人权办公室", "一名女孩告诉美联社，她那天早上到校准备开始十年级的学习，老师却让全班回家。"],
-      "prs": ["بازگشایی مکتب‌های متوسطۀ دختران متوقف شد", "در آغاز سال تعلیمی، وزارت معارف طالبان اعلام کرد که مکتب‌های دخترانه بالاتر از صنف ششم تا اطلاع بعدی بسته می‌مانند.", "یوناما و دفتر حقوق بشر ملل متحد", "یک دختر به آسوشیتد پرس گفت که آن صبح برای آغاز صنف دهم به مکتب رفت، اما معلم همۀ شاگردان صنف را به خانه فرستاد."],
-      "ps": ["د نجونو ثانوي ښوونځي بېرته پرانیستل نه شول", "د نوي ښوونیز کال په پیل کې د طالبانو د پوهنې وزارت اعلان وکړ چې له شپږم ټولګي پورته د نجونو ښوونځي به تر بلې خبرتیا تړلي وي.", "یوناما او د ملګرو ملتونو د بشري حقونو دفتر", "یوې نجلۍ اسوشیټیډ پرېس ته وویل چې هغه سهار د لسم ټولګي د پیل لپاره ښوونځي ته ورغله، خو ښوونکي د ټولګي زده‌کوونکې کور ته ولېږلې."]
+      "en": ["The Taliban shut girls’ schools hours after reopening", "The Taliban reversed the reopening for girls above grade 6 and sent them home on the first day of the school year.", "Amnesty International field research", "One girl told the Associated Press she arrived ready to start grade 10 that morning, and a teacher sent the class home."],
+      "zh": ["开学当天，刚复课的女生被送回家", "新学年第一天，塔利班撤回七年级及以上女生的复课决定，让已经到校的女生回家。", "国际特赦组织实地调查", "一名女孩告诉美联社，她那天早上到校准备开始十年级的学习，老师却让全班回家。"],
+      "prs": ["طالبان چند ساعت پس از بازگشایی، مکتب‌های دختران را بستند", "طالبان در نخستین روز سال تعلیمی از بازگشایی مکتب‌ها به روی دخترانِ بالاتر از صنف ششم برگشتند و دختران را به خانه فرستادند.", "تحقیق میدانی عفو بین‌الملل", "یک دختر به آسوشیتد پرس گفت که آن صبح برای آغاز صنف دهم به مکتب رفت، اما معلم همۀ شاگردان صنف را به خانه فرستاد."],
+      "ps": ["طالبانو د نجونو ښوونځي له پرانیستلو څو ساعته وروسته وتړل", "طالبانو د ښوونیز کال په لومړۍ ورځ له شپږم ټولګي پورته د نجونو د ښوونځیو د پرانیستلو پرېکړه بېرته واخیسته او نجونې یې کورونو ته ولېږلې.", "د بښنې نړیوال سازمان ساحوي څېړنه", "یوې نجلۍ اسوشیټیډ پرېس ته وویل چې هغه سهار د لسم ټولګي د پیل لپاره ښوونځي ته ورغله، خو ښوونکي د ټولګي زده‌کوونکې کور ته ولېږلې."]
     },
     {
       "date": "2022-11-10",
       "kind": "order",
-      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf",
+      "url": "https://www.ecoi.net/en/file/local/2127627/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf#page=9",
       "extra": {
         "url": "https://rawadari.org/wp-content/uploads/2025/01/RW_MidYear2024_HRReport_ENG.pdf#page=30",
         "en": "Rawadari human rights report",
@@ -80,7 +66,7 @@
     {
       "date": "2022-12-20",
       "kind": "order",
-      "url": "https://unama.unmissions.org/sites/default/files/a77772-s2023151sg_report_on_afghanistan.pdf",
+      "url": "https://documents.un.org/doc/undoc/gen/n23/051/23/pdf/n2305123.pdf",
       "en": ["Women were barred from university", "The Taliban Ministry of Higher Education issued a letter announcing the cabinet’s suspension of women’s university education.", "UN Secretary-General’s report", "With girls already barred from secondary school, the decision closed the ordinary route from school to university."],
       "zh": ["女性被禁止上大学", "塔利班高等教育部发函，传达内阁暂停女性大学教育的决定。", "联合国秘书长报告", "此前中学已对女生关闭，这项决定又切断了她们从中学升入大学的常规途径。"],
       "prs": ["دانشگاه‌ها به روی زنان بسته شد", "وزارت تحصیلات عالی طالبان با صدور نامه‌ای تصمیم کابینه را برای تعلیق تحصیلات دانشگاهی زنان ابلاغ کرد.", "گزارش سرمنشی ملل متحد", "مکتب‌های متوسطه پیش از آن به روی دختران بسته شده بود و این تصمیم راه معمول از مکتب به دانشگاه را هم بست."],
@@ -89,7 +75,7 @@
     {
       "date": "2022-12-24",
       "kind": "order",
-      "url": "https://unama.unmissions.org/sites/default/files/a77772-s2023151sg_report_on_afghanistan.pdf",
+      "url": "https://documents.un.org/doc/undoc/gen/n23/051/23/pdf/n2305123.pdf",
       "en": ["Afghan women were barred from NGO jobs", "The Taliban Ministry of Economy ordered domestic and international NGOs to stop employing Afghan women.", "UN Secretary-General’s report", "Many aid organizations suspended work, disrupting assistance especially for women and girls."],
       "zh": ["阿富汗女性被禁止在非政府组织工作", "塔利班经济部发函，要求国内和国际非政府组织停止雇用阿富汗女性。", "联合国秘书长报告", "许多援助机构被迫暂停工作，妇女和女童尤其受到影响。"],
       "prs": ["زنان افغان از کار در نهادهای غیردولتی منع شدند", "وزارت اقتصاد طالبان در نامه‌ای به نهادهای غیردولتی داخلی و بین‌المللی دستور داد استخدام زنان افغان را متوقف کنند.", "گزارش سرمنشی ملل متحد", "بسیاری از نهادهای امدادی فعالیت‌شان را متوقف کردند و کمک‌رسانی به‌ویژه برای زنان و دختران مختل شد."],
@@ -98,17 +84,17 @@
     {
       "date": "2023-04-05",
       "kind": "order",
-      "url": "https://unama.unmissions.org/en/news/un-protests-order-from-taliban-de-facto-authorities-prohibiting-afghan-women-from",
-      "en": ["Afghan women were barred from working for the UN", "The Taliban’s de facto foreign ministry notified the United Nations that the ban on Afghan women working for the UN in Afghanistan took effect immediately.", "UNAMA", "The UN told its Afghan staff, women and men, to stay away from their offices until further notice."],
-      "zh": ["阿富汗女性被禁止在本国为联合国工作", "塔利班外交部通知联合国，这项就业禁令即刻生效。", "联合国阿富汗援助团", "联合国随后通知所有阿富汗籍工作人员暂停到办公室上班。"],
-      "prs": ["زنان افغان از کار برای ملل متحد منع شدند", "وزارت خارجۀ طالبان به ملل متحد اطلاع داد که منع کار زنان افغان برای این سازمان در افغانستان فوراً اجرا می‌شود.", "یوناما", "ملل متحد به تمام کارکنان افغان خود، زن و مرد، گفت تا اطلاع بعدی به دفتر نیایند."],
-      "ps": ["افغان ښځې د ملګرو ملتونو لپاره له کاره منع شوې", "د طالبانو د بهرنیو چارو وزارت ملګرو ملتونو ته خبر ورکړ چې په افغانستان کې د دې ادارې لپاره د افغان ښځو د کار بندیز سمدستي نافذېږي.", "یوناما", "ملګرو ملتونو خپلو ټولو افغان کارکوونکو، ښځو او نارینه‌وو ته وویل چې تر بلې خبرتیا دفترونو ته لاړ نه شي."]
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2F77%2F914&t=pdf",
+      "en": ["The Taliban barred Afghan women from UN jobs", "The Taliban notified the UN that restrictions on its Afghan women staff took immediate effect, with exemptions only in health and primary education.", "UN Secretary-General’s report", "The UN told its Afghan staff to stay away from its offices, with limited exceptions for critical tasks."],
+      "zh": ["塔利班禁止阿富汗女性为联合国工作", "塔利班通知联合国，对其阿富汗籍女性工作人员的限制即刻生效，仅卫生和初等教育岗位可获豁免。", "联合国秘书长报告", "联合国随后要求阿富汗籍工作人员暂时不要到办公室上班，仅为关键任务保留少数例外。"],
+      "prs": ["طالبان زنان افغان را از کار برای ملل متحد منع کردند", "طالبان به ملل متحد اطلاع دادند که محدودیت کار زنان افغان در این سازمان فوراً اجرا می‌شود و معافیت فقط در بخش‌های صحت و آموزش ابتدایی اعمال می‌شود.", "گزارش دبیرکل سازمان ملل متحد", "ملل متحد از کارکنان افغان خود خواست به دفترهای این سازمان نیایند و فقط برای وظایف حیاتی استثناهای محدودی در نظر گرفت."],
+      "ps": ["طالبانو افغان ښځې د ملګرو ملتونو له دندو منع کړې", "طالبانو ملګرو ملتونو ته خبر ورکړ چې پر افغان ښځینه کارکوونکو محدودیت سمدستي نافذېږي او یوازې روغتیا او لومړنۍ زده‌کړې ترې مستثنا دي.", "د ملګرو ملتونو د سرمنشي راپور", "ملګرو ملتونو له خپلو افغان کارکوونکو وغوښتل چې دفترونو ته ور نه شي او د حیاتي دندو لپاره یې محدودې استثناوې وټاکلې."]
     },
     {
       "date": "2024-03-01",
       "precision": "month",
       "kind": "announcement",
-      "url": "https://docs.un.org/en/CEDAW/C/AFG/CO/4",
+      "url": "https://documents.un.org/doc/undoc/gen/n25/184/19/pdf/n2518419.pdf",
       "en": ["Taliban leader endorsed stoning women to death", "The Taliban’s supreme leader announced support for publicly flogging and stoning women to death for alleged offences, particularly adultery.", "UN Committee on the Elimination of Discrimination against Women", "In 2025, the committee reported more than 37 stoning sentences against women over the preceding three years."],
       "zh": ["塔利班最高领导人宣布支持对女性施以石刑", "他宣布认可公开鞭打女性及以石刑处死女性，尤其针对被指控通奸的人。", "联合国消除对妇女歧视委员会", "委员会在 2025 年报告，过去三年中有超过 37 项针对女性的石刑判决。"],
       "prs": ["رهبر طالبان از سنگسار زنان تا مرگ حمایت کرد", "رهبر طالبان اعلام کرد که از شلاق‌زدن علنی و سنگسار زنان تا مرگ برای اتهام‌هایی به‌ویژه زنا حمایت می‌کند.", "کمیتۀ رفع تبعیض علیه زنان ملل متحد", "کمیته در سال ۲۰۲۵ گزارش داد که در سه سال پیش از آن بیش از ۳۷ حکم سنگسار علیه زنان صادر شده بود."],
@@ -117,7 +103,7 @@
     {
       "date": "2024-08-21",
       "kind": "law",
-      "url": "https://unama.unmissions.org/en/node/63865",
+      "url": "https://www.ecoi.net/en/file/local/2123932/pvpv_report_final_10_aprill_2025.pdf",
       "en": ["New rules restricted women’s dress and voice in public", "The Taliban authorities published the Law on the Propagation of Virtue and Prevention of Vice. It requires women to cover their bodies and faces in public and restricts activities such as singing or reciting aloud.", "UNAMA report on enforcement", "UNAMA found that enforcement restricted women’s access to public spaces and their ability to travel without a male guardian."],
       "zh": ["女性在公共场合的着装和发声受到新限制", "塔利班当局公布《劝善惩恶法》，要求女性在公共场合遮盖身体和面部，并限制唱歌或高声朗诵等行为。", "联合国阿富汗援助团执行情况报告", "联合国记录到，执法进一步限制了女性进入公共场所和在没有男性监护人陪同的情况下出行。"],
       "prs": ["پوشش و صدای زنان در مکان‌های عمومی محدودتر شد", "مقام‌های طالبان قانون امر به معروف و نهی از منکر را منتشر کردند. این قانون پوشاندن بدن و چهرۀ زنان را در انظار عمومی الزامی می‌سازد و آوازخوانی یا خواندن با صدای بلند را محدود می‌کند.", "گزارش یوناما دربارۀ اجرای قانون", "یوناما دریافت که اجرای قانون دسترسی زنان به مکان‌های عمومی و رفت‌وآمد بدون محرم را محدود کرد."],
@@ -126,7 +112,7 @@
     {
       "date": "2024-12-02",
       "kind": "order",
-      "url": "https://unama.unmissions.org/sites/default/files/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf",
+      "url": "https://www.ecoi.net/en/file/local/2127627/human_rights_situation_in_afghanistan_october_-_december_2024_-_english_0.pdf#page=2",
       "extra": {
         "url": "https://rukhshana.com/en/shattered-hopes-afghan-women-react-to-the-talibans-ban-on-medical-studies/",
         "en": "Rukhshana Media interview",
@@ -142,7 +128,7 @@
     {
       "date": "2025-09-07",
       "kind": "enforcement",
-      "url": "https://unama.unmissions.org/sites/default/files/2026-01/ENGLISH%20-%20UNAMA%20HRS%20Update%20on%20human%20rights%20in%20Afghanistan%20July-Sept%202025_0.pdf",
+      "url": "https://www.ecoi.net/en/file/local/2132988/english_-_unama_hrs_update_on_human_rights_in_afghanistan_july-sept_2025.pdf#page=2",
       "en": ["Afghan women were turned away from UN premises", "Taliban security forces started blocking Afghan women, including UN staff, contractors and visitors, from entering UN compounds across the country.", "UNAMA human rights update", "UNAMA reported that its Afghan women staff had to work from home."],
       "zh": ["阿富汗女性被挡在联合国办公区外", "塔利班安全部队开始在全国阻止阿富汗女性进入联合国办公区，工作人员、承包人员和访客均受影响。", "联合国阿富汗援助团人权简报", "联合国记录到，其阿富汗籍女性工作人员只能居家办公。"],
       "prs": ["زنان افغان را به محوطه‌های ملل متحد راه ندادند", "نیروهای امنیتی طالبان در سراسر کشور مانع ورود زنان افغان، از جمله کارمندان، قراردادی‌ها و مراجعان، به محوطه‌های ملل متحد شدند.", "گزارش تازۀ حقوق بشر یوناما", "یوناما گزارش داد که کارمندان زن افغان ملل متحد ناچار شدند از خانه کار کنند."],
@@ -160,20 +146,20 @@
     {
       "date": "2026-05-14",
       "kind": "law",
-      "url": "https://dppa.un.org/sites/default/files/2026-05/21_may_2026_-_unama_statement_on_afghanistans_de_facto_authorities_decree_no._18_code_on_judicial_separation_of_spouses_english.pdf",
-      "en": ["Women faced tighter court rules for leaving a marriage", "The Taliban Ministry of Justice published Decree No. 18, the Code on Judicial Separation of Spouses. Women can petition on limited grounds, while men retain the right to divorce unilaterally.", "UNAMA statement", "UNAMA warned that a married girl’s silence when she reaches puberty could be treated as consent to the marriage."],
-      "zh": ["女性向法院申请分居受到更多限制", "塔利班司法部公布第 18 号《夫妻司法分居法典》。女性只能凭法典列出的有限理由申请分居，男性仍可单方面离婚。", "联合国阿富汗援助团声明", "联合国指出，已婚女孩达到青春期时的沉默，可能被视为她同意这段婚姻。"],
-      "prs": ["زنان با شرایط سخت‌تری برای جدایی در محکمه روبه‌رو شدند", "وزارت عدلیۀ طالبان فرمان شمارۀ ۱۸، اصول‌نامۀ جدایی قضایی همسران، را منتشر کرد. زنان تنها بر اساس دلایل محدودی می‌توانند به محکمه درخواست بدهند و مردان همچنان حق طلاق یک‌جانبه دارند.", "بیانیۀ یوناما", "یوناما هشدار داد که خاموشی دختری که ازدواج کرده، هنگام رسیدن به بلوغ می‌تواند رضایت او به ازدواج پنداشته شود."],
-      "ps": ["له واده د وتلو لپاره پر ښځو سخت قضايي شرطونه ولګېدل", "د طالبانو عدلیې وزارت د مېرمنې او مېړه د قضايي بېلتون قانون، ۱۸مه ګڼه فرمان، خپور کړ. ښځې یوازې پر ټاکلو محدودو دلایلو محکمې ته عریضه کولای شي او نارینه لا هم د یو اړخیز طلاق حق لري.", "د یوناما اعلامیه", "یوناما خبرداری ورکړ چې بلوغ ته د واده شوې نجلۍ له رسېدو سره د هغې چوپتیا د واده لپاره رضایت ګڼل کېدای شي."]
+      "url": "https://www.ecoi.net/en/file/local/2144280/ENGLISH%20-%20Update%20on%20human%20rights%20in%20Afghanistan%20-%20April-June%202026.pdf#page=3",
+      "en": ["Women faced tighter court rules for leaving a marriage", "The Taliban Ministry of Justice published Decree No. 18, the Code on Judicial Separation of Spouses. Women can petition on limited grounds, while men retain the right to divorce unilaterally.", "UNAMA human rights update", "For some child marriages arranged by relatives, the decree treats a girl’s silence at puberty as grounds to deny her an annulment."],
+      "zh": ["女性向法院申请分居受到更多限制", "塔利班司法部公布第 18 号《夫妻司法分居法典》。女性只能凭法典列出的有限理由申请分居，男性仍可单方面离婚。", "联合国阿富汗援助团人权简报", "在部分由亲属安排的童婚中，法令把女孩达到青春期时的沉默视为拒绝撤销婚姻的理由。"],
+      "prs": ["زنان با شرایط سخت‌تری برای جدایی در محکمه روبه‌رو شدند", "وزارت عدلیۀ طالبان فرمان شمارۀ ۱۸، اصول‌نامۀ جدایی قضایی همسران، را منتشر کرد. زنان تنها بر اساس دلایل محدودی می‌توانند به محکمه درخواست بدهند و مردان همچنان حق طلاق یک‌جانبه دارند.", "گزارش حقوق بشر یوناما", "در برخی ازدواج‌های دوران کودکی که خویشاوندان ترتیب داده‌اند، این فرمان سکوت دختر هنگام بلوغ را مبنایی برای رد حق فسخ ازدواج می‌داند."],
+      "ps": ["له واده د وتلو لپاره پر ښځو سخت قضايي شرطونه ولګېدل", "د طالبانو عدلیې وزارت د مېرمنې او مېړه د قضايي بېلتون قانون، ۱۸مه ګڼه فرمان، خپور کړ. ښځې یوازې پر ټاکلو محدودو دلایلو محکمې ته عریضه کولای شي او نارینه لا هم د یو اړخیز طلاق حق لري.", "د یوناما د بشري حقونو راپور", "په ځینو هغو ودونو کې چې خپلوانو په ماشومتوب کې تنظیم کړي، دا فرمان د بلوغ پر مهال د نجلۍ چوپتیا د واده د فسخ کولو د حق د ردولو دلیل ګڼي."]
     },
     {
       "date": "2026-10-05",
       "kind": "justice",
       "url": "https://www.icc-cpi.int/news/icc-pre-trial-chamber-ii-unseals-four-arrest-warrants-situation-afghanistan",
-      "en": ["Four ICC warrants for alleged persecution became public", "The International Criminal Court’s Pre-Trial Chamber II unsealed four warrants issued on 8 July and 9 September 2025. They concern alleged crimes against humanity involving persecution on gender and political grounds.", "International Criminal Court", "The decision made the grounds for the warrants public. Any finding of guilt is for later proceedings."],
-      "zh": ["国际刑事法院公开四份有关迫害指控的逮捕令", "国际刑事法院第二预审分庭公开了 2025 年 7 月 8 日和 9 月 9 日签发的四份逮捕令。逮捕令所列的涉嫌危害人类罪，包括基于性别和政治理由实施的迫害。", "国际刑事法院", "公众由此可查阅逮捕令的依据。个人是否有罪须由法院在后续程序中认定。"],
-      "prs": ["چهار حکم بازداشت دربارۀ آزار و تعقیب ادعاشده علنی شد", "شعبۀ دوم پیش‌دادرسی دیوان کیفری بین‌المللی چهار حکم بازداشت صادرشده در ۸ جولای و ۹ سپتمبر ۲۰۲۵ را علنی کرد. موضوع آن‌ها اتهام جنایت علیه بشریت از طریق آزار و تعقیب بر مبنای جنسیت و دلایل سیاسی است.", "دیوان کیفری بین‌المللی", "دلایل صدور احکام به دسترس عموم قرار گرفت. تشخیص مجرمیت به مراحل بعدی رسیدگی مربوط است."],
-      "ps": ["د ادعا شوې ځورونې په تړاو د نیولو څلور حکمونه عام شول", "د نړیوالې جنايي محکمې د محاکمې مخکې دویمې څانګې څلور حکمونه عام کړل چې د ۲۰۲۵ کال د جولای پر ۸مه او د سپتمبر پر ۹مه صادر شوي وو. په حکمونو کې د جنسیت او سیاسي دلایلو پر بنسټ د ځورونې له لارې د بشریت ضد جرم ادعا شوې ده.", "نړیواله جنايي محکمه", "د حکمونو دلیلونه عامو خلکو ته څرګند شول. د جرم ثابتول د قضايي بهیر راتلونکو پړاوونو پورې اړه لري."]
+      "en": ["Four ICC warrants for alleged persecution became public", "The International Criminal Court’s Pre-Trial Chamber II made four arrest warrants public for the alleged crime against humanity of persecution on gender and political grounds.", "International Criminal Court", "Judges found reasonable grounds to believe that the four Taliban officials named in the warrants bore criminal responsibility."],
+      "zh": ["国际刑事法院公开四份有关迫害指控的逮捕令", "国际刑事法院第二预审分庭公开四份逮捕令，所涉指控为基于性别和政治理由实施迫害，构成涉嫌危害人类罪。", "国际刑事法院", "法官认定，有合理理由相信逮捕令所列四名塔利班官员负有刑事责任。"],
+      "prs": ["چهار حکم بازداشت دربارۀ آزار و تعقیب ادعاشده علنی شد", "شعبۀ دوم پیش‌دادرسی دیوان کیفری بین‌المللی چهار حکم بازداشت را به اتهام جنایت علیه بشریت از نوع آزار و تعقیب بر مبنای جنسیت و دلایل سیاسی علنی کرد.", "دیوان کیفری بین‌المللی", "قاضیان تشخیص دادند که دلایل معقولی برای باور به مسئولیت کیفری چهار مقام طالبانِ نام‌برده در حکم‌ها وجود دارد."],
+      "ps": ["د ادعا شوې ځورونې په تړاو د نیولو څلور حکمونه عام شول", "د نړیوالې جنايي محکمې د محاکمې مخکې دویمې څانګې د جنسیت او سیاسي دلایلو پر بنسټ د ځورونې په تور، چې د بشریت ضد جرم ګڼل کېږي، د نیولو څلور حکمونه خپاره کړل.", "نړیواله جنايي محکمه", "قاضیانو د معقولو دلایلو پر بنسټ وموندله چې ښايي په حکمونو کې څلور یاد شوي طالب چارواکي جزايي مسؤولیت ولري."]
     },
     {
       "date": "2026-11-05",
@@ -188,10 +174,10 @@
       "date": "2026-11-12",
       "kind": "enforcement",
       "url": "https://zantimes.com/2026/11/12/afghan-women-told-to-go-home-after-de-facto-ban-on-male-doctors-treating-them/",
-      "en": ["In Balkh, ‘Bibi’ in place of women patients’ names", "Zan Times reported on 12 November that local Taliban morality officials in Balkh ordered hospitals and clinics to use ‘Bibi’ instead of women patients’ names, even on prescriptions. The exact date of the order is unverified.", "Zan Times investigation", "Without the patient’s name, it may be harder to tell whose prescription it is."],
-      "zh": ["巴尔赫女性患者的姓名被「比比」取代", "《Zan Times》11 月 12 日报道，塔利班在巴尔赫负责道德监管的地方官员要求医院和诊所用「比比」（Bibi）代替女性患者姓名，处方也须这样写。指令下达的确切日期尚未核实。", "《Zan Times》调查", "处方上缺少姓名，可能让人更难确认它是开给谁的。"],
-      "prs": ["در بلخ «بی‌بی» به جای نام بیماران زن", "زن تایمز در ۱۲ نوامبر گزارش داد که مسئولان محلی امر به معروف طالبان در بلخ به شفاخانه‌ها و کلینیک‌ها دستور داده‌اند به جای نام بیماران زن، حتی در نسخه‌های طبی، «بی‌بی» بنویسند. تاریخ دقیق صدور دستور تأیید نشده است.", "گزارش تحقیقی زن تایمز", "اگر نام بیمار در نسخه نباشد، ممکن است تشخیص این‌که نسخه برای چه کسی است دشوارتر شود."],
-      "ps": ["په بلخ کې د ښځینه ناروغانو د نوم پر ځای «بي بي»", "زن ټایمز د نومبر پر ۱۲مه راپور ورکړ چې په بلخ کې د طالبانو د امر بالمعروف سیمه‌ییزو چارواکو روغتونونو او کلینیکونو ته امر کړی چې د ښځینه ناروغانو د نوم پر ځای «بي بي» ولیکي، ان په طبي نسخو کې. د امر د صادرېدو کره نېټه نه ده تایید شوې.", "د زن ټایمز څېړنیز راپور", "که په نسخه کې د ناروغې نوم نه وي، ښايي معلومول ګران شي چې نسخه د چا لپاره ده."]
+      "en": ["In Balkh, ‘Bibi’ in place of women patients’ names", "In Balkh, local Taliban morality officials ordered health providers to replace women patients’ names with ‘Bibi’, a generic form of address. Zan Times reported the order on 12 November.", "Zan Times investigation", "The order covered city hospitals, private practices and clinics, including their prescriptions."],
+      "zh": ["巴尔赫女性患者的姓名被「比比」取代", "塔利班在巴尔赫负责道德监管的地方官员下令，医疗机构须用泛称「比比」（Bibi）取代女性患者的姓名。《Zan Times》于 11 月 12 日报道了这项要求。", "《Zan Times》调查", "这项要求适用于当地的医院、私人诊所和其他诊所，连处方也须使用这个称呼。"],
+      "prs": ["در بلخ «بی‌بی» به جای نام بیماران زن", "مأموران محلی امر به معروف طالبان در بلخ دستور دادند که مراکز درمانی به جای نام بیماران زن از عنوان عمومی «بی‌بی» استفاده کنند. زن تایمز این دستور را در ۱۲ نوامبر گزارش داد.", "گزارش تحقیقی زن تایمز", "این دستور شفاخانه‌ها، معاینه‌خانه‌های خصوصی و کلینیک‌های شهر را در بر می‌گرفت و بر نسخه‌های طبی نیز تطبیق می‌شد."],
+      "ps": ["په بلخ کې د ښځینه ناروغانو د نوم پر ځای «بي بي»", "په بلخ کې د طالبانو د امر بالمعروف سیمه‌ییزو چارواکو روغتیايي مرکزونو ته امر وکړ چې د ښځینه ناروغانو د نومونو پر ځای د «بي بي» عامه کلمه وکاروي. زن ټایمز د نومبر پر ۱۲مه د دې امر په اړه راپور ورکړ.", "د زن ټایمز څېړنیز راپور", "دې امر د ښار روغتونونه، شخصي معاینه‌خانې او کلینیکونه رانغاړل او په طبي نسخو هم پلی کېده."]
     }
   ],
   "monitoring": [
@@ -211,10 +197,10 @@
     },
     {
       "url": "https://www.unicef.org/innocenti/reports/cost-of-inaction-afghanistan-2026",
-      "en": ["Education and employment evidence", "UNICEF models the effects of restrictions on school participation, essential services and the economy.", "UNICEF Innocenti"],
-      "zh": ["教育与就业研究", "联合国儿童基金会分析限制对入学、基本服务和经济的影响。", "联合国儿童基金会因诺琴蒂研究办公室"],
-      "prs": ["شواهد دربارهٔ آموزش و کار", "بخش پژوهشی یونیسف اثر محدودیت‌ها را بر رفتن به مکتب، خدمات ضروری و اقتصاد بررسی کرده است.", "مرکز پژوهشی اینوچنتی یونیسف"],
-      "ps": ["د زده‌کړو او کار په اړه څېړنه", "یونیسف ښوونځي ته پر تګ، اړینو خدمتونو او اقتصاد د محدودیتونو اغېزې څېړلې دي.", "د یونیسف انوچینتي څېړنیز مرکز"]
+      "en": ["The bans drain schools and clinics of staff", "If the bans on education and work continue, UNICEF estimates the country could lose up to 20,000 women teachers and 5,400 women health workers by 2030.", "UNICEF Innocenti’s 2026 study"],
+      "zh": ["禁令让学校和诊所失去女性教师与医护人员", "联合国儿童基金会预计，如果教育和就业禁令持续，到 2030 年可能流失多达 2 万名女教师和 5,400 名女性医护人员。", "联合国儿童基金会 2026 年研究"],
+      "prs": ["ممنوعیت‌ها مکتب‌ها و کلینیک‌ها را از کارمندان زن محروم می‌کند", "به برآورد یونیسف، اگر ممنوعیت‌های آموزش و کار ادامه یابد، تا سال ۲۰۳۰ ممکن است تا ۲۰ هزار آموزگار زن و ۵٬۴۰۰ کارمند صحی زن از دست بروند.", "پژوهش سال ۲۰۲۶ یونیسف"],
+      "ps": ["بندیزونه له ښوونځیو او کلینیکونو ښځینه کارکوونکې اخلي", "یونیسف اټکل کوي چې که د زده‌کړو او کار بندیزونه دوام وکړي، تر ۲۰۳۰ کال پورې افغانستان تر ۲۰ زرو ښځینه ښوونکې او ۵٬۴۰۰ ښځینه روغتیايي کارکوونکې له لاسه ورکولای شي.", "د یونیسف د ۲۰۲۶ کال څېړنه"]
     },
     {
       "url": "https://rukhshana.com/en/",
@@ -222,6 +208,20 @@
       "zh": ["阿富汗女性主导的报道", "鲁赫沙娜媒体报道各项政策怎样影响阿富汗女性和女孩的日常生活。", "鲁赫沙娜媒体"],
       "prs": ["گزارش‌گری به رهبری زنان افغان", "رسانهٔ رخشانه از اثر پالیسی‌ها بر زندگی روزمرهٔ زنان و دختران افغان گزارش می‌دهد.", "رسانهٔ رخشانه"],
       "ps": ["د افغان ښځو په مشرۍ خبریالي", "رخشانه رسنۍ راپور ورکوي چې پالیسۍ د افغان ښځو او نجونو پر ورځني ژوند څه اغېز لري.", "رخشانه رسنۍ"]
+    },
+    {
+      "url": "https://asiapacific.unwomen.org/sites/default/files/2026-09/af-20260505838-thematic-brief_five-years-on-afghan-womens-futures-at-a-crossroads_03.pdf#page=6",
+      "en": ["For half the women surveyed, leaving home was rare", "In UN Women’s April–May 2026 telephone survey, 52% of the Afghan women interviewed said they left home at most twice a month.", "UN Women’s survey findings"],
+      "zh": ["一半以上受访女性每月最多出门两次", "联合国妇女署在 2026 年 4 至 5 月的电话调查中，52% 的阿富汗女性受访者说，她们每月最多出门两次。", "联合国妇女署调查"],
+      "prs": ["بیش از نیمی از زنان مصاحبه‌شده حداکثر دو بار در ماه از خانه بیرون می‌رفتند", "در نظرسنجی تلفنی نهاد زنان ملل متحد در اپریل و می ۲۰۲۶، ۵۲ درصد زنان افغانِ مصاحبه‌شده گفتند حداکثر دو بار در ماه از خانه بیرون می‌روند.", "یافته‌های نظرسنجی نهاد زنان ملل متحد"],
+      "ps": ["له نیمایي زیاتو مرکه شوو ښځو په میاشت کې تر دوو ځلو زیات له کوره نه وتلې", "د ۲۰۲۶ کال په اپرېل او مې کې د ملګرو ملتونو د ښځو ادارې په ټیلیفوني سروې کې ۵۲ سلنه افغانو ښځو وویل چې په میاشت کې تر دوو ځلو ډېرې له کوره نه وځي.", "د ملګرو ملتونو د ښځو ادارې سروې"]
+    },
+    {
+      "url": "https://transcripts.un.org/en/briefing/geneva/2026-11-20",
+      "en": ["Survivors of violence are losing places to seek help", "In its 20 November 2026 briefing, UN Women said more than 193 service points for survivors of gender-based violence had closed, affecting more than one million girls.", "UN Women’s November briefing"],
+      "zh": ["受暴力伤害后，能求助的地方也在关闭", "联合国妇女署 2026 年 11 月 20 日通报，超过 193 个为性别暴力幸存者提供服务的站点已经关闭，影响逾 100 万名女孩。", "联合国妇女署 11 月通报"],
+      "prs": ["بازماندگان خشونت مراکز دریافت کمک را از دست می‌دهند", "نهاد زنان ملل متحد در ۲۰ نوامبر ۲۰۲۶ گفت بیش از ۱۹۳ مرکز کمک به بازماندگان خشونت جنسیتی بسته شده و بیش از یک میلیون دختر از آن متأثر شده‌اند.", "نشست خبری نوامبر نهاد زنان ملل متحد"],
+      "ps": ["له تاوتریخوالي ژغورل شوي کسان د مرستې مرکزونه له لاسه ورکوي", "د ملګرو ملتونو د ښځو ادارې د ۲۰۲۶ کال د نومبر پر ۲۰مه وویل چې د جنسیت پر بنسټ له تاوتریخوالي د ژغورل شویو کسانو له ۱۹۳ زیات مرستندویه مرکزونه تړل شوي او له یو میلیون زیاتې نجونې یې اغېزمنې کړې دي.", "د ملګرو ملتونو د ښځو ادارې د نومبر معلومات"]
     }
   ]
 }
