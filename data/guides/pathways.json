@@ -115,6 +115,22 @@
     ]
   },
   {
+    "id": "brazil-community-sponsorship",
+    "group": "destination-programmes",
+    "href": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/patrocinio-comunitario",
+    "checked": "2026-11-29",
+    "en": ["Brazil · Humanitarian visa through community sponsorship", "Check the approved sponsors. Only people they nominate can apply. This route covers Afghan nationals and stateless people who left Afghanistan on or after 15 August 2021, already have lawful but non-permanent status in Iran, Pakistan or Türkiye, and have not returned to Afghanistan in the previous 12 months. The current rules run through 30 June 2027. UNHCR and its partners charge nothing for referral.", "Read the official sponsorship programme information"],
+    "zh": ["巴西 · 通过社区担保申请人道主义签证", "先核对获批担保机构名单。只有获这些机构提名的人才能申请。适用对象为自 2021 年 8 月 15 日起离开阿富汗的阿富汗公民或无国籍人士，须已在伊朗、巴基斯坦或土耳其合法居留、没有当地永久居留权，且过去 12 个月未返回阿富汗。现行规定有效至 2027 年 6 月 30 日。联合国难民署及其合作机构的转介不收费。", "查看巴西官方社区担保说明"],
+    "prs": ["برازیل · ویزای بشردوستانه از راه حمایت اجتماعی", "فهرست نهادهای تأییدشده را ببینید. فقط کسانی می‌توانند درخواست بدهند که این نهادها آنان را معرفی کرده باشند. این مسیر برای شهروندان افغانستان و افراد بی‌تابعیتی است که از ۱۵ آگست ۲۰۲۱ به بعد افغانستان را ترک کرده‌اند، اکنون در ایران، پاکستان یا ترکیه اقامت قانونی غیر‌دایمی دارند و در ۱۲ ماه گذشته به افغانستان برنگشته‌اند. مقررات کنونی تا ۳۰ جون ۲۰۲۷ اعتبار دارد. کمیشنری عالی پناهندگان و شرکای آن برای ارجاع هزینه نمی‌گیرند.", "معلومات رسمی برنامۀ حمایت اجتماعی را بخوانید"],
+    "ps": ["برازیل · د ټولنې د ملاتړ له لارې بشري ویزه", "د تایید شویو ملاتړ کوونکو بنسټونو لېست وګورئ. یوازې هغه کسان غوښتنلیک ورکولای شي چې دغو بنسټونو ورپېژندلي وي. دا لار د هغو افغان وګړو او بې‌تابعیته کسانو لپاره ده چې د ۲۰۲۱ کال د اګست پر ۱۵مه یا تر هغې وروسته له افغانستانه وتلي وي، اوس په ایران، پاکستان یا ترکیه کې قانوني خو غیر دایمي استوګنه ولري او په تېرو ۱۲ میاشتو کې افغانستان ته نه وي ستانه شوي. اوسني مقررات د ۲۰۲۷ کال د جون تر ۳۰مې نافذ دي. د کډوالو عالي کمېشنري او شریکان یې د ورپېژندنې په بدل کې پیسې نه اخلي.", "د ټولنې د ملاتړ د پروګرام رسمي معلومات ولولئ"],
+    "links": [
+      {"href": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/patrocinio-comunitario/instituicoes-habilitadas", "en": "Check the official list of approved sponsors", "zh": "查看获批担保机构名单", "prs": "فهرست رسمی نهادهای تأییدشده را ببینید", "ps": "د تایید شویو ملاتړ کوونکو رسمي لېست وګورئ"},
+      {"href": "https://bibliotecadigital.mj.gov.br/bitstream/1/17422/1/PRI_GM_2026_66.html", "en": "Read Ordinance No. 66/2026", "zh": "查看第 66/2026 号法规", "prs": "مقررۀ شمارۀ ۶۶/۲۰۲۶ را بخوانید", "ps": "د ۶۶/۲۰۲۶ شمېرې مقرره ولولئ"},
+      {"href": "https://bibliotecadigital.mj.gov.br/bitstream/1/16477/1/PRI_MJSP_MRE_2025_60.html", "en": "Check required documents and written permission for minors", "zh": "核对申请材料及未成年人书面授权要求", "prs": "اسناد لازم و اجازۀ کتبی برای افراد زیر ۱۸ سال را بررسی کنید", "ps": "اړین اسناد او د کم‌عمره کسانو لیکلې اجازه وګورئ"},
+      {"href": "https://help.unhcr.org/brazil/en/informativos-para/populacao-afega/", "en": "Read UNHCR’s practical guide for Afghans", "zh": "查看难民署面向阿富汗人的实用指南", "prs": "رهنمود عملی کمیشنری پناهندگان برای افغان‌ها را بخوانید", "ps": "د افغانانو لپاره د کډوالو کمېشنرۍ عملي لارښود ولولئ"}
+    ]
+  },
+  {
     "id": "australia-special-humanitarian",
     "group": "destination-programmes",
     "href": "https://immi.homeaffairs.gov.au/what-we-do/refugee-and-humanitarian-program/the-special-humanitarian-program",
