@@ -82,8 +82,8 @@ const categories = {
   },
   books: {
     symbol: '▱',
-    en: ['Books', 'Read memoirs, fiction and short stories by Afghan women.', 'Memoirs and fiction'],
-    zh: ['书单', '阅读阿富汗女性写下的回忆录、小说与短篇故事。', '回忆录与小说'],
+    en: ['Books', 'Fiction about Afghan women and books in their own words.', 'Novels, diaries, memoirs and poetry'],
+    zh: ['书单', '阅读以阿富汗女性为主角的小说，以及她们亲笔写下的作品。', '小说、日记、回忆录与诗歌'],
   },
 }
 
@@ -172,8 +172,11 @@ const copy = {
 const catalog = await loadCatalog()
 const siteCopy = JSON.parse(await readFile(new URL('data/guides/site.json', root), 'utf8'))
 for (const locale of localeIds) {
-  for (const field of [...Object.keys(routes), ...Object.values(guideSummaries), 'pathHelp', 'pathHelpText', 'pathAct', 'pathActText', 'pathRead', 'pathReadText', 'navigation', 'headline', 'lead', 'browse', 'booksLead', 'sourceImage', 'openImage', 'openCover', 'independent', 'skip']) {
+  for (const field of [...Object.keys(routes), ...Object.values(guideSummaries), 'pathHelp', 'pathHelpText', 'pathAct', 'pathActText', 'pathRead', 'pathReadText', 'navigation', 'headline', 'lead', 'browse', 'booksLead', 'viewEdition', 'viewEditionCover', 'sourceImage', 'openImage', 'openCover', 'independent', 'skip']) {
     if (!hasText(siteCopy[locale]?.[field])) throw new Error(`Missing ${locale} site copy for ${field}`)
+  }
+  for (const field of ['viewEdition', 'viewEditionCover']) {
+    if (!siteCopy[locale][field].includes('{language}')) throw new Error(`Missing language placeholder: ${locale}.${field}`)
   }
 }
 const guides = await loadGuides(locales, [
@@ -267,6 +270,7 @@ async function loadCatalog() {
         entry.languages.some(language => !Object.hasOwn(languages, language))) {
       throw new Error(`Invalid resource languages for ${id}`)
     }
+    if (entry.editions !== undefined) validateBookEditions(entry, destination)
     for (const locale of ['en', 'zh']) {
       validateEntryCopy(locale, id, entry[locale])
     }
@@ -278,6 +282,26 @@ async function loadCatalog() {
     if (!populated.has(category)) throw new Error(`No entries in category: ${category}`)
   }
   return records
+}
+
+function validateBookEditions(entry, destination) {
+  const { id, category, editions, languages: availableLanguages } = entry
+  if (category !== 'books' || !Array.isArray(editions) || editions.length === 0) {
+    throw new Error(`Invalid editions for ${id}`)
+  }
+  const seenLanguages = new Set()
+  for (const edition of editions) {
+    if (!availableLanguages.includes(edition.language) || seenLanguages.has(edition.language)) {
+      throw new Error(`Invalid edition language for ${id}`)
+    }
+    for (const value of [edition.url, edition.cover]) {
+      const link = new URL(value)
+      if (link.protocol !== 'https:' || link.username || link.password || link.href === destination.href) {
+        throw new Error(`Invalid edition link for ${id}`)
+      }
+    }
+    seenLanguages.add(edition.language)
+  }
 }
 
 async function loadTranslation(locale) {
@@ -533,7 +557,8 @@ function renderCard(entry, locale, assets) {
   const item = entry[locale] ?? text.entries[entry.id]
   const destination = new URL(entry.localizedUrls?.[locale] ?? entry.url)
   const preview = media[entry.id]
-  const titleTag = entry.category === 'books' ? 'h2' : 'h3'
+  const isBook = entry.category === 'books'
+  const titleTag = isBook ? 'h2' : 'h3'
   const host = destination.hostname.replace(/^www\./, '')
   const { language, separator } = locales[locale]
   const labels = entry.languages.map(code => languageLabel(locale, code)).join(separator)
@@ -552,8 +577,14 @@ function renderCard(entry, locale, assets) {
                 <img src="${assets}previews/${preview.file}?v=${preview.version}" width="${preview.width}" height="${preview.height}" loading="lazy" decoding="async" alt="">
                 <figcaption><a href="${html(preview.source)}" rel="noreferrer">${html(siteCopy[locale].sourceImage)}<span aria-hidden="true"> · </span><bdi>${html(preview.credit)}</bdi></a>${preview.license ? ` · <a href="${html(preview.license)}" rel="noreferrer">CC BY 4.0</a>` : ''}</figcaption>
               </figure>` : ''
-  const mediaLink = preview.file ? '' : `
-                <a class="card-media-link" href="${html(preview.original)}" rel="noreferrer">${html(siteCopy[locale][entry.category === 'books' ? 'openCover' : 'openImage'])}</a>`
+  const site = siteCopy[locale]
+  const mediaLink = preview.file ? '' : `<a class="card-media-link" href="${html(preview.original)}" rel="noreferrer">${html(isBook ? site.openCover : site.openImage)}</a>`
+  const editionLinks = (entry.editions ?? []).map(edition => {
+    const language = languageLabel(locale, edition.language)
+    return `<a href="${html(edition.url)}" rel="noreferrer">${html(site.viewEdition.replace('{language}', language))}</a>
+                  <a href="${html(edition.cover)}" rel="noreferrer">${html(site.viewEditionCover.replace('{language}', language))}</a>`
+  })
+  const bookLinks = isBook ? [mediaLink, ...editionLinks].filter(Boolean) : []
 
   return `<article class="card" id="resource-${entry.id}" data-search="${html(searchText)}" tabindex="-1">
               <div class="card-body">
@@ -562,10 +593,10 @@ function renderCard(entry, locale, assets) {
                 <p class="card-summary">${html(item.summary)}</p>
                 <a class="card-action" href="${html(destination.href)}" rel="noreferrer" aria-label="${html(`${item.action} · ${item.name}`)}">
                   <span>${html(item.action)}</span><small><bdi>${html(host)}</bdi></small>
-                </a>
+                </a>${bookLinks.length ? `\n                <div class="book-editions">${bookLinks.join('\n                  ')}</div>` : ''}
               </div>${figure}
               <div class="card-footer">
-                <p class="card-meta">${html(text.sourceLanguages)} · ${html(labels)}<br>${html(text.checked)} · <time datetime="${entry.checked}">${html(date)}</time></p>${mediaLink}
+                <p class="card-meta">${html(text.sourceLanguages)} · ${html(labels)}<br>${html(text.checked)} · <time datetime="${entry.checked}">${html(date)}</time></p>${!isBook && mediaLink ? `\n                ${mediaLink}` : ''}
               </div>
             </article>`
 }

@@ -487,6 +487,22 @@ main { min-block-size: 44vh; }
 .card-action small { color: var(--muted); font-size: .8125rem; }
 .card-action:hover { border-color: var(--rust); background: var(--safety); }
 .card-action:hover span { text-decoration: underline; }
+.book-editions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block-start: .55rem;
+}
+.book-editions a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding: .35rem .6rem;
+  border: 1px solid var(--rule);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.book-editions a:hover { border-color: var(--rust); background: var(--wash); }
 .card-meta { color: var(--muted); font-size: .875rem; line-height: 1.5; }
 .card-footer {
   display: grid;

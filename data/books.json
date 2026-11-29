@@ -1,5 +1,31 @@
 [
   {
+    "id": "a-thousand-splendid-suns",
+    "category": "books",
+    "url": "https://www.penguinrandomhouse.com/books/391566/a-thousand-splendid-suns-by-khaled-hosseini/",
+    "checked": "2026-11-29",
+    "languages": ["en", "zh"],
+    "editions": [
+      {
+        "language": "zh",
+        "url": "https://read.douban.com/ebook/3052392/",
+        "cover": "https://pic.arkread.com/cover/ebook/f/3052392.1653713013.jpg!cover_default.jpg"
+      }
+    ],
+    "en": {
+      "name": "A Thousand Splendid Suns",
+      "summary": "Mariam and Laila, two Afghan women a generation apart, become allies as war and domestic violence reshape their lives in Kabul. Li Jihong translated the Simplified Chinese edition, published by Shanghai People’s Publishing House.",
+      "scope": "Novel · Khaled Hosseini",
+      "action": "View English edition"
+    },
+    "zh": {
+      "name": "灿烂千阳",
+      "summary": "玛丽雅姆和莱拉相差一代，在战火和家庭暴力中相遇，在喀布尔成了彼此的依靠。原书名为 A Thousand Splendid Suns，简体中文版由李继宏翻译、上海人民出版社出版。",
+      "scope": "小说 · 卡勒德·胡赛尼",
+      "action": "查看英文版"
+    }
+  },
+  {
     "id": "my-pen-wing-of-bird",
     "category": "books",
     "url": "https://www.hachettebookgroup.com/titles/afghan-women/my-pen-is-the-wing-of-a-bird/9781538726822/",

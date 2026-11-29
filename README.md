@@ -32,7 +32,7 @@ The Taliban have forced Afghan girls out of secondary school and women out of mo
 | [Advocacy · 权益倡议](https://huiishan99.github.io/web-afghan-women-resources/resources/#advocacy) | Resources for defending the right to education |
 | [Afghan news · 新闻报道](https://huiishan99.github.io/web-afghan-women-resources/resources/#news) | Reporting by Afghan-led newsrooms |
 | [Radio & data · 广播与数据](https://huiishan99.github.io/web-afghan-women-resources/resources/#information) | Broadcasts and national data |
-| [Books · 书单](https://huiishan99.github.io/web-afghan-women-resources/books/) | Diaries, memoirs, short stories and poetry by Afghan women |
+| [Books · 书单](https://huiishan99.github.io/web-afghan-women-resources/books/) | Novels about Afghan women, alongside the diaries, memoirs, stories and poetry they wrote |
 | [Follow the situation · 追踪现状](https://huiishan99.github.io/web-afghan-women-resources/situation/) | UN monitoring, research reports and Afghan women-led journalism |
 
 ## Help the directory reach more people · 一起完善目录
